@@ -1,0 +1,11 @@
+{
+  "scenario_id": "c83c6875-b677-439c-be86-61f0fbae3159",
+  "name": "Alex",
+  "agent": "group1",
+  "date": "2026-12-09 13:53",
+  "commit": "969c480",
+  "version": "v0.5.1",
+  "note": "voice chat, laptop speakers, kept talking (first scenario)",
+  "nr_of_turns": 29,
+  "day_file": "day_alex_group1_t0.7_20261209_1353.json"
+}

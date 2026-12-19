@@ -1,0 +1,11 @@
+{
+  "scenario_id": "9ef05cde-34f0-4882-8349-94ac42dd00f4",
+  "name": "Yan",
+  "agent": "group1",
+  "date": "2026-12-09 15:05",
+  "commit": "430c854",
+  "version": "v0.5.5",
+  "note": "live evaluation 9 Dec, professor on Leolani (voice), persona day13_jan_birdwatcher (as Yan)",
+  "nr_of_turns": 82,
+  "day_file": "day_yan_group1_t0.7_20261209_1504.json"
+}

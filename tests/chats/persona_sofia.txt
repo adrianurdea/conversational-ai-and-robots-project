@@ -1,0 +1,20 @@
+# Persona test: Sofia, a developer and mother (example day day4_sofia_developer). Many people, a correction, and
+# several activities per answer. Two photos at the start.
+GOLD day4_sofia_developer
+I'm Sofia, she/her.
+PHOTO: kitchen | A family with two young children eats breakfast at a busy kitchen table with bread and juice.
+PHOTO: terrace | A man kneels with a ring on a restaurant terrace by a river with a bridge in the background, at night.
+Rotterdam, Netherlands.
+That's breakfast at half past seven, with Mehmet, Luca and Yara at the kitchen table, about 20 minutes, it was chaos as always.
+And that's the big one: Mehmet proposed to me at ten past nine in the evening on the terrace of the restaurant at the Maas! I said yes. The staff and the other guests were clapping.
+I woke up at ten to seven, Luca jumped on our bed, Mehmet was there too. Then from seven I got the kids ready for half an hour.
+At ten past eight I brought Luca and Yara to school on the cargo bike, 25 minutes.
+At nine the daily stand-up with my team of six on a video call from my home office, 15 minutes, then I programmed until half past eleven.
+At half past eleven a code review with my colleague Pieter on a video call, 45 minutes. Sorry, it was 40 minutes.
+Lunch at twenty past twelve alone in the garden, and at quarter to one a short walk in the neighbourhood with my earbuds, 15 minutes.
+At one a client meeting with two people from the client and Anouk, our project manager, for an hour. Then programming again from five past two until quarter past three.
+At quarter past three I picked up the kids from school on the cargo bike, and from quarter to four snack and homework at the kitchen table.
+At quarter to five Luca's swimming lesson at the pool, an hour. At six I dropped the kids off at my mother Elena's apartment by car.
+At quarter to seven I got dressed up in the bedroom, and at half past seven dinner with Mehmet at the restaurant at the river, until the proposal.
+After the proposal we video called my mother and the kids outside on the quay, 15 minutes, and we walked home along the river at quarter past ten.
+That's everything.

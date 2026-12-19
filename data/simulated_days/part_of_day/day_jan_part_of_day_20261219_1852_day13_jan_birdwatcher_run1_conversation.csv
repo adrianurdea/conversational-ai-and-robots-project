@@ -1,0 +1,14 @@
+Turn;Turn nr.;Speaker;Response
+turn1;0;AGENT;Hi! I would like to hear about your day, part by part. You can type 'stop' at any time. What is your name?
+turn2;1;Jan;My name is Jan. Let's start with the first part of my day.
+turn3;2;AGENT;Nice to meet you, Jan. Should I refer to you as he, she or they?
+turn4;3;Jan;You can refer to me as he. How about we start with the first part of my day?
+turn5;4;AGENT;Where do you live? Please give the town and the country.
+turn6;5;Jan;I live in Alkmaar, Netherlands.
+turn7;6;AGENT;What did you do in the morning?
+turn8;7;Jan;From 06:45 to 07:15, I walked the dog Bruno. From 07:20 to 07:30, I drank coffee with my wife Elsa. From 07:30 to 08:00, we had breakfast together.
+turn9;8;AGENT;What did you do in the afternoon?
+turn10;9;Jan;In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the
+turn11;10;AGENT;What did you do in the evening?
+turn12;11;Jan;In the evening, from 18:00 to 18:45, we had dinner together. From 19:30 to 20:30, I posted a photo of a white-tailed eagle on a Facebook group for birders.
+turn13;12;AGENT;Thank you for telling me about your day! I saved 12 events to data/simulated_days/part_of_day/day_jan_part_of_day_20261219_1852.json

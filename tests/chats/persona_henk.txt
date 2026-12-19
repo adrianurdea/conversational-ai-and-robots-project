@@ -1,0 +1,20 @@
+# Persona test: Henk, a retiree (example day day3_henk_retiree). Long, chatty answers with side remarks, like an
+# older user. Two photos at the start.
+GOLD day3_henk_retiree
+Good morning. My name is Henk. He.
+PHOTO: hospital room | An older man holds a newborn baby in a hospital room, with family, gifts and a baby cot.
+PHOTO: dining room | An older man shows a woman photos on his phone at a dinner table next to their plates.
+We live in Zwolle, that is in the Netherlands.
+Oh that is my first granddaughter! We met her in the hospital in Deventer at twenty-five to three, with my wife Gerda and our son Jeroen. We stayed an hour and a half, I took a lot of pictures with my phone.
+And that one is dinner at six, Gerda and I at the dining table, I showed her all the photos of the baby again.
+Well, I woke up at quarter to seven, the radio goes on, Gerda was still in bed. At ten past seven I walked the dog Bobbie along the IJssel, about 40 minutes, with the leash and the bags of course.
+Breakfast at eight at the kitchen table with Gerda, half an hour. Then I read the newspaper in my armchair until quarter past nine, with my reading glasses.
+At quarter past nine I took my pills in the kitchen, and from half past nine I worked in the back garden, pruning the roses, for an hour and a quarter.
+At ten to eleven coffee with the neighbour Willem on his porch, half an hour.
+Then at twenty-five past eleven Jeroen called on the landline, the baby was born! After that, from twenty to twelve, I called my sister Annie and my brother Kees to tell them.
+Lunch at ten past twelve with Gerda in the kitchen, soup. At quarter to one we went into the city centre to buy a gift, for 45 minutes.
+At quarter to two we drove to the hospital in Deventer in our car, 45 minutes.
+We drove home at ten past four, almost an hour. At five past five I fed Bobbie and at twenty past five I cooked dinner in the kitchen, potatoes and beans.
+After dinner we watched TV in the living room from seven, for an hour and a half. At half past nine the evening walk with Bobbie in the park, with a flashlight.
+And I went to bed at quarter past ten.
+No, that was the whole day.

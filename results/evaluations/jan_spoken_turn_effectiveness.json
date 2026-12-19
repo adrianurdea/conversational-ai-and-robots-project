@@ -1,0 +1,41 @@
+{
+  "gold": "../data/live_gold/day13_jan_birdwatcher.json",
+  "system": "../conversations/2026-12-09_1505_yan_group1_v0.5.5/day.json",
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "nr_of_turns": 76,
+  "nr_of_agent_turns": 38,
+  "nr_of_user_turns": 38,
+  "counts": {
+    "nr_of_events": {
+      "total": 20.0,
+      "average_per_user_turn": 0.526,
+      "ratio_per_turn": 0.263
+    },
+    "nr_of_roles": {
+      "total": 101.0,
+      "average_per_user_turn": 2.658,
+      "ratio_per_turn": 1.329
+    },
+    "nr_of_correct_events_exact": {
+      "total": 5.0,
+      "average_per_user_turn": 0.132,
+      "ratio_per_turn": 0.066
+    },
+    "nr_of_correct_events_jaccard": {
+      "total": 6.0,
+      "average_per_user_turn": 0.158,
+      "ratio_per_turn": 0.079
+    },
+    "nr_of_correct_roles_exact": {
+      "total": 7.805,
+      "average_per_user_turn": 0.205,
+      "ratio_per_turn": 0.103
+    },
+    "nr_of_correct_roles_jaccard": {
+      "total": 12.076,
+      "average_per_user_turn": 0.318,
+      "ratio_per_turn": 0.159
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "gold": "../data/live_gold/day6_marieke_translator.json",
+  "system": "../data/simulated_days/part_of_day/day_marieke_part_of_day_20261219_1857_day6_marieke_translator_run1.json",
+  "event_threshold": 0.55,
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "modes": {
+    "exact": {
+      "events": {
+        "tp": 2.0,
+        "fp": 16.0,
+        "fn": 18.0,
+        "tn": null,
+        "precision": 0.111,
+        "recall": 0.1,
+        "f1": 0.105
+      },
+      "roles": {
+        "total": {
+          "tp": 11.0,
+          "fp": 91.0,
+          "fn": 116.0,
+          "tn": 1.0,
+          "precision": 0.108,
+          "recall": 0.087,
+          "f1": 0.096
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 16.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.111,
+          "recall": 0.1,
+          "f1": 0.105
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 16.0,
+          "fn": 14.0,
+          "tn": 0.0,
+          "precision": 0.111,
+          "recall": 0.125,
+          "f1": 0.118
+        },
+        "with_what": {
+          "tp": 1.0,
+          "fp": 7.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 0.125,
+          "recall": 0.05,
+          "f1": 0.071
+        },
+        "with_whom": {
+          "tp": 1.0,
+          "fp": 7.0,
+          "fn": 10.0,
+          "tn": 1.0,
+          "precision": 0.125,
+          "recall": 0.091,
+          "f1": 0.105
+        },
+        "where": {
+          "tp": 2.0,
+          "fp": 16.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.111,
+          "recall": 0.1,
+          "f1": 0.105
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 16.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.111,
+          "recall": 0.1,
+          "f1": 0.105
+        },
+        "how_long": {
+          "tp": 1.0,
+          "fp": 13.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 0.071,
+          "recall": 0.05,
+          "f1": 0.059
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 6.633,
+          "fp": 101.367,
+          "fn": 150.367,
+          "tn": null,
+          "precision": 0.061,
+          "recall": 0.042,
+          "f1": 0.05
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 16.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.111,
+          "recall": 0.1,
+          "f1": 0.105
+        },
+        "what": {
+          "tp": 0.0,
+          "fp": 21.0,
+          "fn": 29.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_what": {
+          "tp": 1.0,
+          "fp": 10.0,
+          "fn": 35.0,
+          "tn": null,
+          "precision": 0.091,
+          "recall": 0.028,
+          "f1": 0.043
+        },
+        "with_whom": {
+          "tp": 1.0,
+          "fp": 7.0,
+          "fn": 11.0,
+          "tn": null,
+          "precision": 0.125,
+          "recall": 0.083,
+          "f1": 0.1
+        },
+        "where": {
+          "tp": 1.633,
+          "fp": 16.367,
+          "fn": 18.367,
+          "tn": null,
+          "precision": 0.091,
+          "recall": 0.082,
+          "f1": 0.086
+        },
+        "when": {
+          "tp": 1.0,
+          "fp": 17.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.056,
+          "recall": 0.05,
+          "f1": 0.053
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 14.0,
+          "fn": 20.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event3",
+          "system": "event3",
+          "similarity": 0.875,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 0.75 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 07:55 instead of 07:40 for 20 minutes; what 0.00 of 2 GOLD values matched: collected ['food'], GOLD ['muesli', 'orange juice']; with_what 1.00 of 3 GOLD values matched: collected ['table', 'fork', 'knife', 'spoon'], GOLD ['bowl', 'spoon', 'glass']; where 0.83: the best match is 'kitchen', GOLD value 2 of 6, which scores 5/6, the most specific GOLD value is 'kitchen table'; when 0.60: the best match is '8 o'clock', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is '07:40'; how_long: missing, GOLD [20]"
+        },
+        {
+          "gold": "event14",
+          "system": "event5",
+          "similarity": 0.558,
+          "gold_label": "revising the translation",
+          "system_label": "translated",
+          "comment": "similarity = 0.5 * time 0.62 + 0.25 * type 1.00 + 0.25 * label 0.00; time: 14:00 for 120 minutes instead of 14:40 for 90 minutes; label: 'translated' instead of 'revising the translation'; what 0.00 of 1 GOLD values matched: collected ['translation'], GOLD ['translation of chapter 12']; with_what: missing, GOLD ['laptop']; where 0.80: the best match is 'her house', GOLD value 2 of 5, which scores 4/5, the most specific GOLD value is 'home office'; when 0.40: the best match is 'early in the afternoon', GOLD value 4 of 5, which scores 2/5, the most specific GOLD value is '14:40'; how_long 0.00: 120 instead of 90 minutes"
+        }
+      ],
+      "entity_alignment": {
+        "marieke": "marieke",
+        "erik": "erik",
+        "max": "max",
+        "joke": "joke"
+      }
+    },
+    "jaccard": {
+      "events": {
+        "tp": 3.0,
+        "fp": 15.0,
+        "fn": 17.0,
+        "tn": null,
+        "precision": 0.167,
+        "recall": 0.15,
+        "f1": 0.158
+      },
+      "roles": {
+        "total": {
+          "tp": 16.0,
+          "fp": 86.0,
+          "fn": 111.0,
+          "tn": 1.0,
+          "precision": 0.157,
+          "recall": 0.126,
+          "f1": 0.14
+        },
+        "who": {
+          "tp": 3.0,
+          "fp": 15.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.167,
+          "recall": 0.15,
+          "f1": 0.158
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 16.0,
+          "fn": 14.0,
+          "tn": 0.0,
+          "precision": 0.111,
+          "recall": 0.125,
+          "f1": 0.118
+        },
+        "with_what": {
+          "tp": 2.0,
+          "fp": 6.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.25,
+          "recall": 0.1,
+          "f1": 0.143
+        },
+        "with_whom": {
+          "tp": 2.0,
+          "fp": 6.0,
+          "fn": 9.0,
+          "tn": 1.0,
+          "precision": 0.25,
+          "recall": 0.182,
+          "f1": 0.211
+        },
+        "where": {
+          "tp": 3.0,
+          "fp": 15.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.167,
+          "recall": 0.15,
+          "f1": 0.158
+        },
+        "when": {
+          "tp": 3.0,
+          "fp": 15.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.167,
+          "recall": 0.15,
+          "f1": 0.158
+        },
+        "how_long": {
+          "tp": 1.0,
+          "fp": 13.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 0.071,
+          "recall": 0.05,
+          "f1": 0.059
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 11.717,
+          "fp": 96.283,
+          "fn": 145.283,
+          "tn": null,
+          "precision": 0.108,
+          "recall": 0.075,
+          "f1": 0.088
+        },
+        "who": {
+          "tp": 3.0,
+          "fp": 15.0,
+          "fn": 17.0,
+          "tn": null,
+          "precision": 0.167,
+          "recall": 0.15,
+          "f1": 0.158
+        },
+        "what": {
+          "tp": 0.333,
+          "fp": 20.667,
+          "fn": 28.667,
+          "tn": null,
+          "precision": 0.016,
+          "recall": 0.011,
+          "f1": 0.013
+        },
+        "with_what": {
+          "tp": 2.0,
+          "fp": 9.0,
+          "fn": 34.0,
+          "tn": null,
+          "precision": 0.182,
+          "recall": 0.056,
+          "f1": 0.085
+        },
+        "with_whom": {
+          "tp": 2.0,
+          "fp": 6.0,
+          "fn": 10.0,
+          "tn": null,
+          "precision": 0.25,
+          "recall": 0.167,
+          "f1": 0.2
+        },
+        "where": {
+          "tp": 2.233,
+          "fp": 15.767,
+          "fn": 17.767,
+          "tn": null,
+          "precision": 0.124,
+          "recall": 0.112,
+          "f1": 0.118
+        },
+        "when": {
+          "tp": 1.4,
+          "fp": 16.6,
+          "fn": 18.6,
+          "tn": null,
+          "precision": 0.078,
+          "recall": 0.07,
+          "f1": 0.074
+        },
+        "how_long": {
+          "tp": 0.75,
+          "fp": 13.25,
+          "fn": 19.25,
+          "tn": null,
+          "precision": 0.054,
+          "recall": 0.037,
+          "f1": 0.044
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event2",
+          "system": "event2",
+          "similarity": 0.625,
+          "gold_label": "walking the dog",
+          "system_label": "walk the dog",
+          "comment": "similarity = 0.5 * time 0.58 + 0.25 * type 1.00 + 0.25 * label 0.33; time: 07:35 instead of 07:10 for 25 minutes; label: 'walk the dog' instead of 'walking the dog'; what: ['Max'] is not in the GOLD; with_what 1.00 of 2 GOLD values matched: collected ['leash'], GOLD ['leash', 'poop bags']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'streets around her house'; when 0.40: the best match is 'early in the morning', GOLD value 4 of 5, which scores 2/5, the most specific GOLD value is '07:10'; how_long: missing, GOLD [25]"
+        },
+        {
+          "gold": "event3",
+          "system": "event3",
+          "similarity": 0.875,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 0.75 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 07:55 instead of 07:40 for 20 minutes; what 0.00 of 2 GOLD values matched: collected ['food'], GOLD ['muesli', 'orange juice']; with_what 1.00 of 3 GOLD values matched: collected ['table', 'fork', 'knife', 'spoon'], GOLD ['bowl', 'spoon', 'glass']; where 0.83: the best match is 'kitchen', GOLD value 2 of 6, which scores 5/6, the most specific GOLD value is 'kitchen table'; when 0.60: the best match is '8 o'clock', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is '07:40'; how_long: missing, GOLD [20]"
+        },
+        {
+          "gold": "event14",
+          "system": "event5",
+          "similarity": 0.558,
+          "gold_label": "revising the translation",
+          "system_label": "translated",
+          "comment": "similarity = 0.5 * time 0.62 + 0.25 * type 1.00 + 0.25 * label 0.00; time: 14:00 for 120 minutes instead of 14:40 for 90 minutes; label: 'translated' instead of 'revising the translation'; what 0.33 of 1 GOLD values matched: collected ['translation'], GOLD ['translation of chapter 12']; with_what: missing, GOLD ['laptop']; where 0.80: the best match is 'her house', GOLD value 2 of 5, which scores 4/5, the most specific GOLD value is 'home office'; when 0.40: the best match is 'early in the afternoon', GOLD value 4 of 5, which scores 2/5, the most specific GOLD value is '14:40'; how_long 0.75: 120 instead of 90 minutes"
+        }
+      ],
+      "entity_alignment": {
+        "marieke": "marieke",
+        "erik": "erik",
+        "max": "max",
+        "joke": "joke"
+      }
+    }
+  }
+}

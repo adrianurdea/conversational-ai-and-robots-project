@@ -1,0 +1,9 @@
+# a correction must replace the old value (Sara, 2 Dec, turn 12: "You got it wrong a bit")
+My name is Sara, she/her.
+Breda, the Netherlands.
+I started my day at 7:30. I freshened up and had breakfast before I left for work at 8:30.
+It took me around 30 minutes to freshen up and I was alone.
+You got it wrong a bit. I freshened up from 07:30 until 8, and had breakfast from 8 to 8:30, then I left the house at 8:30.
+that's everything
+EXPECT freshen start=07:30 how_long=30
+EXPECT breakfast start=08:00 how_long=30

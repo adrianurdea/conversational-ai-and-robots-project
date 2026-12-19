@@ -1,0 +1,52 @@
+Turn;Turn nr.;Speaker;Response
+turn1;0;AGENT;Hi! I'd love to hear about your day. What's your name, and should I say he, she or they?
+turn2;1;Marieke;"Hello! My name is Marieke. You can say ""she"" when referring to me. So, if you want to talk about my day, I'm happy to share it with you."
+turn3;2;AGENT;Nice to meet you, Marieke! Let's start with your photos. I see two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table. What was happening here, and when was it?
+turn4;3;Marieke;Those photos are from a moment when I was having coffee with my neighbor Joke in the kitchen. It was around 10:30 in the morning. Max, our dog, was resting under the table. It was a nice break after a long day of translating.
+turn5;4;AGENT;Okay! I see a cozy living room scene featuring a coffee table with an open box containing two copies of the book 'De stille zee', alongside a mug, a candle, and a vase of hydrangeas. What was happening here, and when was it?
+turn6;5;Marieke;That photo shows me when I received the printed copies of the book 'De stille zee' from the publisher. It was around 14:15, after I had finished revising my translation. I was excited to have the physical copies and enjoyed the moment with a cup of coffee and some hydrangeas.
+turn7;6;AGENT;And which town and country do you live in?
+turn8;7;Marieke;I live in Nijmegen, which is a town in the Netherlands.
+turn9;8;AGENT;What time did your day start, and what was the first thing you did?
+turn10;9;Marieke;My day started at 07:00. The first thing I did was waking up with my husband Erik using the alarm clock.
+turn11;10;AGENT;Where did you wake up, and how long did it take?
+turn12;11;Marieke;I woke up in the bedroom of my house in Nijmegen. It took about 10 minutes from waking up to the alarm going off.
+turn13;12;AGENT;Nice. What time did getting dressed start, and how long did it take?
+turn14;13;Marieke;Getting dressed started after the alarm went off, which was around 07:10. It took about 5 minutes to get dressed, and then I walked the dog.
+turn15;14;AGENT;Ah, alright. What time did walking the dog start, and how long did it take?
+turn16;15;Marieke;Walking the dog started at 07:35. It took about 25 minutes to walk Max around the neighbourhood.
+turn17;16;AGENT;Sounds good. What did you do between eight and half past ten?
+turn18;17;Marieke;Between 08:05 and 08:20, I drank coffee alone in my home office. Then from 08:20 to 10:20, I translated chapter 12 of a Spanish novel alone in my home office.
+turn19;18;AGENT;Oh nice. What did you do after translated chapter 12 of a Spanish novel?
+turn20;19;Marieke;After translating chapter 12 of the Spanish novel, I drank coffee with my neighbor Joke in the kitchen at 10:40. Then from 10:50 to 12:30, I translated again alone in my home office.
+turn21;20;AGENT;How long did it take to translate, and who did you drink coffee with?
+turn22;21;Marieke;Translating took 120 minutes, and I drank coffee with my neighbor Joke.
+turn23;22;AGENT;Alright, thanks! What did you do between ten to one and half past two?
+turn24;23;Marieke;Between 10:20 and 10:40, I drank coffee with my neighbor Joke. Then from 10:40 to 14:05, I translated chapter 12 of the Spanish novel alone in my home office. After that, I received the first printed copies of the novel 'De stille zee' from the postman at 14:05.
+turn25;24;AGENT;Cool. What did you do between ten to one and five past two?
+turn26;25;Marieke;Between 14:05 and 14:25, I checked social media on my mobile phone. Then from 14:30 to 14:40, I drank coffee alone.
+turn27;26;AGENT;Where were you between 14:05 and 14:25? Who were you with during that time?
+turn28;27;Marieke;Between 14:05 and 14:25, I checked social media on my mobile phone, and I was alone.
+turn29;28;AGENT;Okay! What did you do after translated chapter 12 of a Spanish novel?
+turn30;29;Marieke;After translating chapter 12 of the Spanish novel, I revised the translation alone in my home office from 14:40 to 16:10. Then I went grocery shopping alone from 16:15 to 16:45.
+turn31;30;AGENT;Nice. What did you do between ten past three and quarter past four?
+turn32;31;Marieke;Between 14:30 and 14:40, I drank coffee alone.
+turn33;32;AGENT;Where were you during your coffee drink between 14:30 and 14:40?
+turn34;33;Marieke;During my coffee drink between 14:30 and 14:40, I was in the kitchen, my house, Nijmegen, Netherlands, Europe.
+turn35;34;AGENT;Ah, alright. What did you do after grocery shopping?
+turn36;35;Marieke;After grocery shopping, I cooked dinner with my husband Erik from 18:30 to 19:15.
+turn37;36;AGENT;Sounds good. What did you do between quarter to five and half past six?
+turn38;37;Marieke;Between 19:30 and 21:00, I read a printed copy of 'De stille zee' with my dog Max in the living room of my house in Nijmegen, Netherlands, Europe.
+turn39;38;AGENT;Oh nice. Where did you walk Max, and how long did it take?
+turn40;39;Marieke;I walked Max with my husband Erik from 17:45 to 18:30, and it took 45 minutes. We walked on the river Waal, which is part of Waalkade, in Nijmegen, Netherlands, Europe.
+turn41;40;AGENT;Alright, thanks! What did you do after walked Max?
+turn42;41;Marieke;After walking Max, I cooked dinner with my husband Erik from 18:30 to 19:15.
+turn43;42;AGENT;Cool. And the rest of the evening, after walked Max?
+turn44;43;Marieke;After walking Max, I cooked dinner with my husband Erik from 18:30 to 19:15. Then, I read a printed copy of 'De stille zee' with my dog Max in the living room of my house in Nijmegen, Netherlands, Europe, from 19:30 to 21:00.
+turn45;44;AGENT;Where were you after walking Max? Who were you with?
+turn46;45;Marieke;After walking Max, I cooked dinner with my husband Erik from 18:30 to 19:15. We were in the kitchen of my house in Nijmegen, Netherlands, Europe.
+turn47;46;AGENT;Okay! What did you do after read a printed copy of 'De stille zee'?
+turn48;47;Marieke;After reading a printed copy of 'De stille zee', I checked congratulation messages on my mobile phone with my husband Erik from 19:30 to 19:45, and then I went to bed in the bedroom of my house in Nijmegen, Netherlands, Europe.
+turn49;48;AGENT;Nice. What time did you start going to bed, and how long did it take?
+turn50;49;Marieke;I went to bed at 19:45, and it took me 15 minutes to get ready and go to bed.
+turn51;50;AGENT;Ah, alright. Thank you for telling me about your day! I saved 19 events.

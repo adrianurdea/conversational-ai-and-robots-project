@@ -1,0 +1,630 @@
+{
+  "event1": {
+    "event_type": "leisure",
+    "event_label": "walk the dog",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "Bruno"
+    ],
+    "description": "walked Bruno",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "From 06:45 to 07:15, I walked the dog Bruno. From 07:20 to 07:30, I drank coffee with my wife Elsa. From 07:30 to 08:00, we had breakfast together."
+      }
+    ],
+    "where": [
+      "park near his house",
+      "park",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:45",
+      "quarter to seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event2": {
+    "event_type": "leisure",
+    "event_label": "drink coffee",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee with Elsa",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "From 06:45 to 07:15, I walked the dog Bruno. From 07:20 to 07:30, I drank coffee with my wife Elsa. From 07:30 to 08:00, we had breakfast together."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:20",
+      "twenty past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "coffee mug"
+    ],
+    "with_whom": [
+      "Elsa"
+    ]
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "have breakfast",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "food"
+    ],
+    "description": "had breakfast with Elsa",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "From 06:45 to 07:15, I walked the dog Bruno. From 07:20 to 07:30, I drank coffee with my wife Elsa. From 07:30 to 08:00, we had breakfast together."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Elsa"
+    ]
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "walk the dog Bruno",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "Bruno"
+    ],
+    "description": "walked Bruno",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "park near his house",
+      "park",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:40",
+      "twenty to twelve",
+      "12 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "drive home",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "drove home",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "near his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:20",
+      "twenty past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "lunch together",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "had lunch together",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "his family"
+    ]
+  },
+  "event7": {
+    "event_type": "personal_care",
+    "event_label": "take a nap",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "took a nap",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "read the newspaper and do a crossword",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "newspaper",
+      "crossword"
+    ],
+    "description": "read the newspaper and did a crossword",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:15",
+      "quarter past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "leisure",
+    "event_label": "have coffee with grandson Mees",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "had coffee with Mees",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "coffee machine"
+    ],
+    "with_whom": [
+      "his grandson Mees"
+    ]
+  },
+  "event10": {
+    "event_type": "leisure",
+    "event_label": "fill the",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "water"
+    ],
+    "description": "filled",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 11:40 to 12:20, I walked the dog Bruno. From 12:20 to 12:50, I drove home. From 13:00 to 13:30, we had lunch together. From 13:30 to 14:15, I took a nap. From 14:15 to 15:00, I read the newspaper and did a crossword. From 15:00 to 15:20, I had coffee with my grandson Mees. From 15:30 to 15:50, I filled the"
+      }
+    ],
+    "where": [
+      "garden of his house",
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:30",
+      "half past three",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "watering can"
+    ],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "leisure",
+    "event_label": "dinner",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "dinner"
+    ],
+    "description": "ate dinner with his family",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "What did you do in the evening?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "In the evening, from 18:00 to 18:45, we had dinner together. From 19:30 to 20:30, I posted a photo of a white-tailed eagle on a Facebook group for birders."
+      }
+    ],
+    "where": [
+      "dining room of his house",
+      "dining room",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:00",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "none"
+    ],
+    "with_whom": [
+      "his family"
+    ]
+  },
+  "event12": {
+    "event_type": "social",
+    "event_label": "post on Facebook group",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "white-tailed eagle",
+      "photo"
+    ],
+    "description": "posted a photo of a white-tailed eagle on a Facebook group for birders",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "What did you do in the evening?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "In the evening, from 18:00 to 18:45, we had dinner together. From 19:30 to 20:30, I posted a photo of a white-tailed eagle on a Facebook group for birders."
+      }
+    ],
+    "where": [
+      "internet",
+      "Facebook group for birders"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "camera"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "jan",
+      "name": "Jan",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Jan"
+        }
+      ]
+    },
+    {
+      "entity_id": "elsa",
+      "name": "Elsa",
+      "type": "person",
+      "description": "Jan's wife",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "Elsa"
+        },
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "Elsa"
+        }
+      ]
+    },
+    {
+      "entity_id": "his_family",
+      "name": "his family",
+      "type": "group",
+      "description": "Jan's family",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "his family"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "his family"
+        }
+      ]
+    },
+    {
+      "entity_id": "mees",
+      "name": "Mees",
+      "type": "animal",
+      "description": "Jan's grandson",
+      "mentions": [
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his grandson Mees"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"turn_id": 1, "speaker": "agent", "text": "Hi! I'd love to hear about your day. What's your name, and should I say he, she or they?", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 2, "speaker": "user", "text": "Thank you.", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 3, "speaker": "agent", "text": "Nice to meet you, Thank! And which town and country do you live in?", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}

@@ -1,0 +1,66 @@
+Scenario;Turn;Speaker;Response;dialogue_act;da_confidence;da_score
+84b5790b-b778-4324-8705-bfd66eb8c8d5;7d1dad53-e1da-41dc-b9a0-6d46ee99c4dd;LEOLANI;Good to see you! Do you want to talk to me?;command;0.9003721475601196;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;7d86ae16-9b62-4762-ab99-aa54061347a6;SPEAKER;yes;pos_answer;0.5605919361114502;4
+84b5790b-b778-4324-8705-bfd66eb8c8d5;7c0fb53b-7791-478a-b553-bf188f132afe;LEOLANI;Hi! I'd love to hear about your day. What's your name, and should I say he, she or they?;open_question_factual;0.510302722454071;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;d358aa19-45fc-503d-a8a1-61e016ff49bd;SPEAKER;My name is Marike.;statement;0.4630596339702606;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;be48e138-39de-4086-9a49-f829c0b1ccc0;LEOLANI;Nice to meet you, Marike! And which town and country do you live in?;open_question_factual;0.6150993704795837;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;dbb99b88-138a-5321-ba43-c2ecaa54e62a;SPEAKER;and you can refer to me as she;statement;0.6766970753669739;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;503feca2-8a9e-4b27-b2c2-882407d1b600;LEOLANI;What time did your day start, and what was the first thing you did?;open_question_factual;0.8545693159103394;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;7f0665d8-ccb0-568e-b805-16f1ace8b373;SPEAKER;I woke up at 7;statement;0.9595896601676941;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;9d0f563b-9d7e-4ade-b9d6-ba97ce5f72e4;LEOLANI;Where did you wake up, and how long did it take?;open_question_factual;0.8390465378761292;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;6c30b486-2fd5-4221-8b33-62e197addc21;LEOLANI;Oh, a photo! Let's talk about that first. I see two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table. What was happening here, and when was it?;statement;0.6867466568946838;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;feffdbfd-2106-520f-bfe3-92861bf5b6fe;SPEAKER;It was at 20 past 10 My neighbor, Joke,;statement;0.9173783659934998;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;d4489890-6198-59d9-882d-ce7e00f55f53;SPEAKER;just visited me for a coffee and return me my dish.;statement;0.8825825452804565;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;d43b2325-b58d-4001-bbdc-245334b613b6;LEOLANI;Where were you, and how long did it take for your neighbor to visit?;open_question_factual;0.7503842711448669;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;bf70fa79-78c9-5471-948c-debd42d067f6;SPEAKER;It was in my kitchen.;statement;0.9249486327171326;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;dea786bf-4694-5fde-8e1d-01a7f668bb54;SPEAKER;talking at our kitchen table and it took 20 minutes.;statement;0.9729596376419067;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;1c33a00c-d729-4027-a69d-cfe84a0fc8d3;LEOLANI;Nice. When did your coffee visit start, and where were you?;open_question_factual;0.7054105401039124;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;bfa6c69f-1634-53e7-a29f-a8c1557b1ead;SPEAKER;It started at 10 20 in the morning listening and we were in my house.;statement;0.4920133948326111;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;12ab8b6b-5432-4104-bcf5-0eec1c3ddc68;LEOLANI;Ah, alright. When did cooking start, and how long did it take?;open_question_factual;0.4797847867012024;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;074e0e7d-0075-54bf-beab-ea00e56d29e2;SPEAKER;I was cooking much later in the evening quarter to six.;statement;0.5000140070915222;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;920f4d40-4d62-42e6-b561-0ed6b23f0e53;LEOLANI;How long did cooking take, and who were you with?;open_question_factual;0.8043215274810791;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;d408cc5c-e810-5e15-8e32-bdd87fce5409;SPEAKER;It took 45 five minutes, and I've done it with my Eric and I have cooked chicken theory.;statement;0.9550598859786987;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;9fcbb7a3-6572-420b-b5a9-8d8f82145135;LEOLANI;Sounds good. When did it start, and where were you?;open_question_factual;0.6875320672988892;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;3cd7f57f-6867-5b62-9567-af10a1b1f96c;SPEAKER;It started at 17 45 and I was in my kitchen.;statement;0.7134122848510742;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;fd48f2c7-f469-473b-bbde-81012536e362;LEOLANI;What time did you start talking at your kitchen table, and what did you use to do so?;open_question_factual;0.5526768565177917;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;5adde6e6-166c-5964-8198-e711b0621883;SPEAKER;We started having dinner at half past six.;statement;0.9453675150871277;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;132abf95-56fa-52d0-a4fe-f0512a1ca7c2;SPEAKER;had some red wine and toasted to my new book.;statement;0.9397143125534058;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;00c60df9-7262-4cd9-adda-919b14ab1e32;LEOLANI;How long did dinner take, and who were you with?;open_question_factual;0.7971245646476746;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;016392b0-b640-53fb-844f-67aafc275c6d;SPEAKER;The dinner took about half an hour and I was with my husband Eric.;statement;0.8971304297447205;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;14daa416-a427-44c0-afd2-addbc3278b45;LEOLANI;Alright, thanks! I see a cozy living room scene featuring a coffee table with an open box containing two copies of the book 'De stille zee', alongside a mug, a candle, and a vase of hydrangeas. What was happening here, and when was it?;back-channeling;0.340815931558609;1
+84b5790b-b778-4324-8705-bfd66eb8c8d5;47d33fe7-2987-5bc1-a4b1-b6eb35fcc1b1;SPEAKER;Yes.;pos_answer;0.24344795942306519;4
+84b5790b-b778-4324-8705-bfd66eb8c8d5;197a7ce2-20c2-465f-8601-2e29388f5d0a;LEOLANI;When did you start reading, and how long did it take?;open_question_factual;0.7757870554924011;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;513a0e47-d2a4-5351-8f4e-2d3067dd3185;SPEAKER;footprints of my translations arrived. brought them to me at 1345. And my name was on the cover.;statement;0.9652897119522095;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;31763968-29ca-4609-a301-2e49522532ca;LEOLANI;When did reading start, and how long did it take?;statement;0.47234606742858887;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;302e9ffa-5909-57d5-bbbf-353f357f9476;SPEAKER;I read it much later later before going to sleep at half past seven.;statement;0.9621928334236145;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;8a126ff5-acb5-4e41-a48a-68f76a6c2df5;LEOLANI;Cool. What did you do between twenty past ten and quarter to six?;open_question_factual;0.19574829936027527;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;2d15078a-cce4-5485-9f93-36fc41d04062;SPEAKER;Well, I scrolled social media, checked;statement;0.8522295355796814;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;603e453c-641d-5df2-85d2-efe4ce27f770;SPEAKER;Instagram answered some messages, translated the chapter of my new book and I walked my dog in the park;statement;0.9711282849311829;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;2e1414ea-f8ed-572d-adfc-840f4a71eca2;SPEAKER;who is Max and plates some balls with him.;open_question_factual;0.7391353249549866;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;b8fb8185-397f-4468-8b82-c356ccb5e4cc;LEOLANI;Okay! When did you start walking your dog, and how long did it take?;open_question_factual;0.7448626756668091;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;2a7fe046-2191-575c-8944-04483a85fec0;SPEAKER;It was 12. 30 and it took;statement;0.9411831498146057;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;7527cb49-27a8-5b06-b45b-b60d47a6e02a;SPEAKER;45 minutes we went to a comfort park;statement;0.960580587387085;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;5dbb462c-df33-4e5c-9642-67d65a9b8b37;LEOLANI;Nice. When did we start plates balls with Max, and where were we?;open_question_factual;0.597783088684082;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;db52af86-dee0-5d32-831e-8881379724a9;SPEAKER;It was in the Park;statement;0.6925830245018005;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;4f25030d-e858-55a4-b335-3c8a71f50d37;SPEAKER;and while we were walking.;statement;0.9758260846138;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;93864b0b-61b0-4fb3-bbec-47d30b9b058a;LEOLANI;Ah, alright. What did you do between half past seven and twenty past ten?;open_question_factual;0.45670005679130554;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;1f394fc2-7bcf-5c46-b92c-c982286071ae;SPEAKER;"I have checked social media the Red Sun
+ Kong Congratulations from my colleagues and friends about my new book.";statement;0.8370702266693115;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;32c69ca4-571e-435c-b908-9a38c30263e9;LEOLANI;When did you check social media, and where were you?;open_question_factual;0.5428124070167542;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;75141ebf-9175-522b-ba66-34492239863c;SPEAKER;I started checking it at 21:30;statement;0.950954794883728;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;285bf73f-c0ce-5ca9-9d07-38bdbfb6667a;SPEAKER;and I was in my bed.;statement;0.9579266905784607;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;c06cc9b0-4ec4-4e9f-8979-911ddf6b259d;LEOLANI;Sounds good. What did you do between seven and half past nine?;open_question_factual;0.6128925681114197;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;c47f7cd0-fc27-5169-a5bd-8cc1feb57609;SPEAKER;At that time I was reading the printed translations on the sofa.;statement;0.8895701169967651;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;7535bddd-b94b-5301-af7d-cfd3cbfc17c0;SPEAKER;I started reading it 1910. 30 And it took about two hours.;statement;0.9769682288169861;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;1371e17e-1ac9-492f-a16f-068cbc04920e;LEOLANI;When did you start reading, and who were you with?;open_question_factual;0.792927622795105;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;192bb145-a31e-5318-b9c0-25450be10679;SPEAKER;I started reading half past 7 and I was with Eric. on the software.;statement;0.9655987024307251;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;0daaa529-1a41-4169-b9a7-6989c1a15bbe;LEOLANI;Oh nice. What did you do between half past nine and twenty past ten?;open_question_factual;0.4688152074813843;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;8dccfdf5-fd1f-541a-bacd-6f8e21427d94;SPEAKER;"I was scrolling social media
+ and I was in bed.";statement;0.908393919467926;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;de1e7f2a-f61b-4e49-8aad-ab12101e30e0;LEOLANI;When did it start, and how long did scrolling social media take?;open_question_factual;0.7211847305297852;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;ca2cad3a-617f-59c1-9917-4afb13043fef;SPEAKER;It took about half an hour It started half past;statement;0.9238024950027466;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;c53efd6f-4f6d-4bd1-ae0e-123deeecc412;LEOLANI;When did it start, and who were you with?;open_question_factual;0.826667308807373;3
+84b5790b-b778-4324-8705-bfd66eb8c8d5;bf91ac6d-bc16-591c-9a2d-0a6f827e4857;SPEAKER;Well, it started at half past nine and I was with Eric.;statement;0.9678988456726074;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;d42fde1d-259a-4d63-8826-bfa73c782c65;LEOLANI;Alright, thanks! What did you do after checking social media?;complaint;0.16668206453323364;-4
+84b5790b-b778-4324-8705-bfd66eb8c8d5;f45f5bb5-0185-5018-af59-cdf3e780e12e;SPEAKER;bye;closing;0.9370126724243164;0
+84b5790b-b778-4324-8705-bfd66eb8c8d5;1c2d636e-fa84-41f4-b6c5-52756d3ca09d;LEOLANI;Nice talking to you;comment;0.4146450161933899;-2

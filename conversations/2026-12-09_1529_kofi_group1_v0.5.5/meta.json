@@ -1,0 +1,11 @@
+{
+  "scenario_id": "f1ccc431-1deb-487a-b59d-a88a0d2a6df8",
+  "name": "Kofi",
+  "agent": "group1",
+  "date": "2026-12-09 15:29",
+  "commit": "430c854",
+  "version": "v0.5.5",
+  "note": "live evaluation 9 Dec, professor on Leolani (voice), persona day9_kofi_busdriver",
+  "nr_of_turns": 78,
+  "day_file": "day_kofi_group1_t0.7_20261209_1529.json"
+}

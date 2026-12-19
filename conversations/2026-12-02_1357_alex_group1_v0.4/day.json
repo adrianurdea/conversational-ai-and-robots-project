@@ -1,0 +1,399 @@
+{
+  "event1": {
+    "event_type": "work",
+    "event_label": "lecture for Conversational AI",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "a lecture for Conversational AI",
+      "lecture for Conversational AI"
+    ],
+    "description": "A person wearing glasses and a green fleece jacket is standing in front of a blue wooden wall.",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "I see a person wearing glasses and a green fleece jacket is standing in front of a blue wooden wall. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "The wall is wooden actually. It is during the lecture for Conversational AI."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "a992a67b-eeea-48e9-8888-363433f81c51",
+      "note": "A person wearing glasses and a green fleece jacket is standing in front of a blue wooden wall.",
+      "fills": [
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "with_whom": [
+          "mia",
+          "noa"
+        ],
+        "where": [
+          "blue wooden wall",
+          "lecture room",
+          "I live in Amsterdam",
+          "NL",
+          "Europe",
+          "university lecture class",
+          "university"
+        ]
+      }
+    }
+  },
+  "event2": {
+    "event_type": "social",
+    "event_label": "lunch with mother",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "lunch",
+      "mother"
+    ],
+    "description": "lunch with mother",
+    "agent_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Got it: meet friend at 18:00 for 120 minutes. What did you do between 11:30 and 15:30?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "I woke up at around 11 am, took a shower, got ready and left the house at around 11:30. then, i had lunch with my mother until my classes started. i had to leave the restaurant at around 15:00 to make it in time."
+      }
+    ],
+    "where": [
+      "restaurant",
+      "house",
+      "I live in Amsterdam",
+      "NL",
+      "Europe"
+    ],
+    "when": [
+      "11:30",
+      "half past eleven",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [
+      "restaurant"
+    ],
+    "with_whom": [
+      "mother"
+    ]
+  },
+  "event3": {
+    "event_type": "social",
+    "event_label": "classes",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "classes"
+    ],
+    "description": "classes",
+    "agent_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Got it: meet friend at 18:00 for 120 minutes. What did you do between 11:30 and 15:30?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "I woke up at around 11 am, took a shower, got ready and left the house at around 11:30. then, i had lunch with my mother until my classes started. i had to leave the restaurant at around 15:00 to make it in time."
+      }
+    ],
+    "where": [
+      "classes",
+      "house",
+      "I live in Amsterdam",
+      "NL",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "classes"
+    ],
+    "with_whom": [
+      "classes"
+    ]
+  },
+  "event4": {
+    "event_type": "work",
+    "event_label": "digital architecture lecture",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "digital architecture lecture"
+    ],
+    "description": "lecture for digital architecture",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Got it: lecture for Conversational AI at 10:30 for 60 minutes. What did you do after lecture for Conversational AI?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Where did you go after the digital architecture lecture?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "After the lecture for conversational AI, i have another lecture for digital architecture. i should be done with all university courses at 5 pm today. i cannot wait."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "i went to meet my friend in the city center."
+      }
+    ],
+    "where": [],
+    "when": [
+      "15:30",
+      "half past three",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "finish university courses",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "finish university courses"
+    ],
+    "description": "finish all university courses",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Got it: lecture for Conversational AI at 10:30 for 60 minutes. What did you do after lecture for Conversational AI?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Got it: digital architecture lecture at 15:30 for 60 minutes. Where did you finish all your university courses today at 5 PM?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "How long did it take you to finish all your university courses, and who were you with during the lectures?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "After the lecture for conversational AI, i have another lecture for digital architecture. i should be done with all university courses at 5 pm today. i cannot wait."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "the courses are all held in my university lecture class."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "I was with my friends mia and noa throughout both the lectures. one lecture is around 105 minutes."
+      }
+    ],
+    "where": [
+      "university lecture class",
+      "university",
+      "I live in Amsterdam",
+      "NL",
+      "Europe"
+    ],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 105,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "social",
+    "event_label": "meet friend",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "meet friend"
+    ],
+    "description": "met a friend",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Where did you go after the digital architecture lecture?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Got it: finish university courses at 17:00 for 105 minutes. When did meeting your friend start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "i went to meet my friend in the city center."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "i met my friend at 18:00. we met in the city center. we spent 120 minutes together."
+      }
+    ],
+    "where": [
+      "city center",
+      "city",
+      "I live in Amsterdam",
+      "NL",
+      "Europe"
+    ],
+    "when": [
+      "18:00",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": [
+      "my friend"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "alex",
+      "name": "Alex",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Alex"
+        }
+      ]
+    },
+    {
+      "entity_id": "mia",
+      "name": "mia",
+      "type": "person",
+      "description": "Alex's friend",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "photo.gold.with_whom",
+          "mention": "mia"
+        }
+      ]
+    },
+    {
+      "entity_id": "noa",
+      "name": "noa",
+      "type": "person",
+      "description": "Alex's colleague",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "photo.gold.with_whom",
+          "mention": "noa"
+        }
+      ]
+    },
+    {
+      "entity_id": "mother",
+      "name": "mother",
+      "type": "group",
+      "description": "Alex's family",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "mother"
+        }
+      ]
+    },
+    {
+      "entity_id": "classes",
+      "name": "classes",
+      "type": "animal",
+      "description": "Alex's studies",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "classes"
+        }
+      ]
+    },
+    {
+      "entity_id": "my_friend",
+      "name": "my friend",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "my friend"
+        }
+      ]
+    }
+  ]
+}

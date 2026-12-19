@@ -1,0 +1,1091 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "woke up early for his shift",
+    "human_turn": [
+      {
+        "turn_id": 1,
+        "utterance": "My alarm went at five; Ama was still sleeping."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "alarm clock"
+    ],
+    "with_whom": [
+      "his wife Ama"
+    ]
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank his first coffee in the dark kitchen",
+    "human_turn": [
+      {
+        "turn_id": 2,
+        "utterance": "First thing, a coffee in the kitchen. I avoid making any noise and leave the lights down not to wake Ama."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:10",
+      "ten past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "kettle",
+      "mug"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "porridge",
+      "banana"
+    ],
+    "description": "ate porridge with a banana",
+    "human_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Then I eat some porridge with a banana. No sugar!"
+      }
+    ],
+    "where": [
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:20",
+      "twenty past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bowl",
+      "spoon"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "travel",
+    "event_label": "cycling to the depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "cycled to the bus depot in the cold",
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "At twenty to six I cycled to the depot, where all the buses are parked. Freezing cold, I needed my gloves."
+      }
+    ],
+    "where": [
+      "from his house to the bus depot",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:40",
+      "twenty to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle",
+      "gloves"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "checking the bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "tyres",
+      "lights and mirrors of bus 412"
+    ],
+    "description": "did the safety check of his bus",
+    "human_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Before driving I did the safety check on bus 412 with Dennis, our mechanic."
+      }
+    ],
+    "where": [
+      "bus depot",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:00",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "checklist",
+      "flashlight"
+    ],
+    "with_whom": [
+      "mechanic Dennis"
+    ]
+  },
+  "event6": {
+    "event_type": "work",
+    "event_label": "driving the bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus line 24"
+    ],
+    "description": "drove the morning rush on line 24",
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "From quarter past six I drove the morning rush on line 24, packed with passengers."
+      }
+    ],
+    "where": [
+      "bus line 24 through The Hague",
+      "bus line 24",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:15",
+      "quarter past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 135,
+    "with_what": [
+      "city bus"
+    ],
+    "with_whom": [
+      "passengers"
+    ]
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "had coffee during his break at the end stop",
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "At half past eight I had my break at the end stop and got a coffee with the other drivers in the canteen."
+      }
+    ],
+    "where": [
+      "drivers' canteen at the end stop",
+      "end stop of line 24",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "coffee machine",
+      "paper cup"
+    ],
+    "with_whom": [
+      "other bus drivers"
+    ]
+  },
+  "event8": {
+    "event_type": "meal",
+    "event_label": "having a snack",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "cheese sandwich"
+    ],
+    "description": "ate a sandwich his wife had made",
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "And I ate the cheese sandwich that I made in the morning."
+      }
+    ],
+    "where": [
+      "drivers' canteen at the end stop",
+      "end stop of line 24",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:45",
+      "quarter to nine",
+      "9 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "lunch box"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "work",
+    "event_label": "driving the bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus line 24"
+    ],
+    "description": "drove line 24 again",
+    "human_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Then line 24 again until about quarter to eleven."
+      }
+    ],
+    "where": [
+      "bus line 24 through The Hague",
+      "bus line 24",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 105,
+    "with_what": [
+      "city bus"
+    ],
+    "with_whom": [
+      "passengers"
+    ]
+  },
+  "event10": {
+    "event_type": "special",
+    "event_label": "reuniting a lost child",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "a crying five-year-old boy got on the bus alone; Kofi kept him with him, called the control room and waited at the stop until the boy's mother arrived",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "That's when it happened: a little boy, maybe five, got on the bus all alone, crying. I kept him with me, called the control room and waited until his mother came running. A passenger took this photo."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "10:45",
+      "quarter to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [
+      "bus radio"
+    ],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "photos/generated/day9_kofi_event10.png",
+      "note": "Photo a passenger took at the bus stop; the mother hugs the little boy next to the bus driver, a police officer nearby, the station building and a line 24 bus in the background",
+      "fills": [
+        "where",
+        "with_whom"
+      ],
+      "gold": {
+        "where": [
+          "bus stop at Hollands Spoor station",
+          "Hollands Spoor station",
+          "bus stop",
+          "The Hague",
+          "Netherlands",
+          "Europe"
+        ],
+        "with_whom": [
+          "the lost boy",
+          "his mother",
+          "two police officers"
+        ]
+      }
+    }
+  },
+  "event11": {
+    "event_type": "work",
+    "event_label": "driving the bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus line 24"
+    ],
+    "description": "finished his last round",
+    "human_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "After that I drove my last round."
+      }
+    ],
+    "where": [
+      "bus line 24 through The Hague",
+      "bus line 24",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:30",
+      "half past eleven",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "city bus"
+    ],
+    "with_whom": [
+      "passengers"
+    ]
+  },
+  "event12": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "rice with chicken stew"
+    ],
+    "description": "ate the stew his wife had packed",
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Lunch at the depot: the chicken stew Ama packed, warmed up in the microwave. Dennis sat with me."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot",
+      "canteen",
+      "bus depot",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:30",
+      "half past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "lunch box",
+      "microwave"
+    ],
+    "with_whom": [
+      "mechanic Dennis"
+    ]
+  },
+  "event13": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": "<PHOTO>",
+    "description": "had coffee and told his colleagues about the lost boy",
+    "human_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Then a coffee with Dennis and Priya, and I told them about the boy. Priya took this selfie of the three of us."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot",
+      "canteen",
+      "bus depot",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": "<PHOTO>",
+    "with_whom": [
+      "mechanic Dennis",
+      "driver Priya"
+    ],
+    "photo": {
+      "file": "photos/generated/day9_kofi_event13.png",
+      "note": "Photo taken in the depot canteen after the shift; three bus-company employees at a table with coffee",
+      "fills": [
+        "what",
+        "with_what"
+      ],
+      "gold": {
+        "what": [
+          "coffee"
+        ],
+        "with_what": [
+          "coffee machine",
+          "mug"
+        ]
+      },
+      "people_in_photo": [
+        {
+          "name": "Dennis",
+          "role": "mechanic",
+          "position": "left",
+          "appearance": "man of 55 with a grey moustache, dark-blue mechanic overalls"
+        },
+        {
+          "name": "Kofi",
+          "role": "the narrator",
+          "position": "middle",
+          "appearance": "Black man of 41 with a shaved head, bus driver uniform with a dark-blue jacket"
+        },
+        {
+          "name": "Priya",
+          "role": "bus driver",
+          "position": "right",
+          "appearance": "woman of 35 with long black hair in a ponytail, bus driver uniform"
+        }
+      ]
+    }
+  },
+  "event14": {
+    "event_type": "communication",
+    "event_label": "checking social media",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "family WhatsApp group",
+      "football news"
+    ],
+    "description": "read the family group chat and the football news",
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "I checked the family WhatsApp and the football news."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot",
+      "canteen",
+      "bus depot",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:10",
+      "ten past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "work",
+    "event_label": "writing an incident report",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "incident report about the lost child"
+    ],
+    "description": "wrote a report about the lost child",
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "At half past one I wrote an incident report about the boy for Marloes, my shift supervisor."
+      }
+    ],
+    "where": [
+      "office at the bus depot",
+      "bus depot",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "computer"
+    ],
+    "with_whom": [
+      "shift supervisor Marloes"
+    ]
+  },
+  "event16": {
+    "event_type": "travel",
+    "event_label": "cycling home",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "cycled home",
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "At two I cycled home."
+      }
+    ],
+    "where": [
+      "from the bus depot to his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle",
+      "gloves"
+    ],
+    "with_whom": []
+  },
+  "event17": {
+    "event_type": "meal",
+    "event_label": "having a snack",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "chips"
+    ],
+    "description": "ate chips with his son after school",
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Kwame came home from school and we ate chips together."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:30",
+      "half past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "bowl"
+    ],
+    "with_whom": [
+      "his son Kwame (12)"
+    ]
+  },
+  "event18": {
+    "event_type": "sport",
+    "event_label": "playing football",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "played football with his son",
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "At three we went to the park and played football for an hour."
+      }
+    ],
+    "where": [
+      "park near his house",
+      "park",
+      "his neighbourhood",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "football"
+    ],
+    "with_whom": [
+      "his son Kwame"
+    ]
+  },
+  "event19": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "basmati rice",
+      "chicken"
+    ],
+    "description": "ate dinner with the whole family",
+    "human_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "Dinner at six with Ama, Kwame and Efua: basmati rice and chicken."
+      }
+    ],
+    "where": [
+      "dining table at home",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:00",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "plates",
+      "spoons"
+    ],
+    "with_whom": [
+      "his wife Ama",
+      "his son Kwame",
+      "his daughter Efua (8)"
+    ]
+  },
+  "event20": {
+    "event_type": "communication",
+    "event_label": "checking social media",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "Facebook post by the boy's mother"
+    ],
+    "description": "read a Facebook post in which the boy's mother thanked 'the friendly bus driver of line 24'",
+    "human_turn": [
+      {
+        "turn_id": 20,
+        "utterance": "In the evening Ama showed me a Facebook post: the boy's mother thanked 'the friendly bus driver of line 24'!"
+      }
+    ],
+    "where": [
+      "sofa in the living room",
+      "living room",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": [
+      "his wife Ama"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "kofi",
+      "name": "Kofi",
+      "type": "person",
+      "description": "the narrator, a bus driver",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Kofi"
+        }
+      ]
+    },
+    {
+      "entity_id": "ama",
+      "name": "Ama",
+      "type": "person",
+      "description": "Kofi's wife",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "his wife Ama"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "his wife Ama"
+        },
+        {
+          "event": "event20",
+          "field": "with_whom",
+          "mention": "his wife Ama"
+        }
+      ]
+    },
+    {
+      "entity_id": "dennis",
+      "name": "Dennis",
+      "type": "person",
+      "description": "mechanic at the bus depot",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "mechanic Dennis"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "mechanic Dennis"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "mechanic Dennis"
+        }
+      ]
+    },
+    {
+      "entity_id": "passengers",
+      "name": "passengers",
+      "type": "group",
+      "description": "the passengers on the bus",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "passengers"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "passengers"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "passengers"
+        }
+      ]
+    },
+    {
+      "entity_id": "drivers",
+      "name": "other bus drivers",
+      "type": "group",
+      "description": "Kofi's fellow drivers",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "other bus drivers"
+        }
+      ]
+    },
+    {
+      "entity_id": "lost_boy",
+      "name": "the lost boy",
+      "type": "person",
+      "description": "a five-year-old boy who got on the bus alone",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "photo.gold.with_whom",
+          "mention": "the lost boy"
+        }
+      ]
+    },
+    {
+      "entity_id": "boys_mother",
+      "name": "the boy's mother",
+      "type": "person",
+      "description": "the mother of the lost boy",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "photo.gold.with_whom",
+          "mention": "his mother"
+        }
+      ]
+    },
+    {
+      "entity_id": "police",
+      "name": "police officers",
+      "type": "group",
+      "description": "two police officers at the bus stop",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "photo.gold.with_whom",
+          "mention": "two police officers"
+        }
+      ]
+    },
+    {
+      "entity_id": "priya",
+      "name": "Priya",
+      "type": "person",
+      "description": "Kofi's colleague, a bus driver",
+      "mentions": [
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "driver Priya"
+        }
+      ]
+    },
+    {
+      "entity_id": "marloes",
+      "name": "Marloes",
+      "type": "person",
+      "description": "Kofi's shift supervisor",
+      "mentions": [
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "shift supervisor Marloes"
+        }
+      ]
+    },
+    {
+      "entity_id": "kwame",
+      "name": "Kwame",
+      "type": "person",
+      "description": "Kofi's son",
+      "mentions": [
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "his son Kwame (12)"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "his son Kwame"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "his son Kwame"
+        }
+      ]
+    },
+    {
+      "entity_id": "efua",
+      "name": "Efua",
+      "type": "person",
+      "description": "Kofi's daughter",
+      "mentions": [
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "his daughter Efua (8)"
+        }
+      ]
+    }
+  ]
+}

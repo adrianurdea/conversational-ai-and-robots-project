@@ -1,0 +1,9 @@
+# for the notebooks (the same packages as the course notebooks need)
+jupyter
+ipywidgets
+matplotlib
+seaborn
+pandas
+scipy
+torch
+transformers>=4.51,<5

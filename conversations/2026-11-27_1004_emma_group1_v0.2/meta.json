@@ -1,0 +1,11 @@
+{
+  "scenario_id": "675eac45-913c-4525-83a9-ab1553e122e8",
+  "name": "Emma",
+  "agent": "group1",
+  "date": "2026-11-27 10:04",
+  "commit": "9f368e5",
+  "version": "v0.2",
+  "note": "",
+  "nr_of_turns": 12,
+  "day_file": "day_emma_group1_t0.7_20261127_1004.json"
+}

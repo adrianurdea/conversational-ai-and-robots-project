@@ -1,0 +1,84 @@
+Turn;Turn nr.;Speaker;Response;Event;nr_of_events;nr_of_roles;nr_of_correct_events_exact;nr_of_correct_events_jaccard;nr_of_correct_roles_exact;nr_of_correct_roles_jaccard
+turn5;0;AGENT;What time did your day start, and what was the first thing you did?;event1;;;;;;
+turn6;1;Yan;Yeah, I woke up at 6:30 with my wife.;event1;1;6;1;1;1.167;2.0
+turn20;2;AGENT;When did your walk with Bruno start, and how long did it take?;event2,event14;;;;;;
+turn21;3;Yan;new espresso machine And then we had breakfast.;event2,event14;1;4;1;1;1.6;1.6
+turn26;4;AGENT;Oh nice. What time did breakfast start, and where were we?;event2;;;;;;
+turn27;5;Yan;Breakfast started at 7:30am was at my kitchen table with;event2;0;2;0;0;0.167;0.667
+turn24;6;AGENT;When did your nice time with your wife start, and how long did it take?;event3,event9;;;;;;
+turn25;7;Yan;started at around 7:30.;event3,event9;1;2;0;0;0;0
+turn28;8;AGENT;Alright, thanks! Where were you and how long did it take?;event3;;;;;;
+turn29;9;Yan;We had pancakes. with blueberries for breakfast.;event3;0;0;0;0;0;0
+turn30;10;AGENT;Where were you during the activity that started at around 7:30?;event3;;;;;;
+turn31;11;Yan;There was breakfast. was in my kitchen.;event3;0;2;0;0;0;0
+turn32;12;AGENT;Cool. What did you do between nine and half past ten?;event4;;;;;;
+turn33;13;Yan;"Between nine and half past ten essentially Actually, I was with my dog
+ uh";event4;1;5;0;0;0;0
+turn34;14;AGENT;What time did you start walking, and where were you?;event4;;;;;;
+turn35;15;Yan;"I met my
+ friend Hans
+ we were doing bird watching.";event4;0;0;0;0;0;0
+turn36;16;AGENT;What time did you start walking, and where were you?;event4;;;;;;
+turn37;17;Yan;I was by the;event4;0;0;0;0;0;0
+turn42;18;AGENT;What time did the activity start and how long did it take?;event5,event7;;;;;;
+turn43;19;Yan;Walking in the dunes bird watching;event5,event7;1;3;0;0;0;0
+turn46;20;AGENT;Ah, alright. How long did it take, and who were you bird watching with?;event5;;;;;;
+turn47;21;Yan;I was bird watching with Hans and Brie Bruno, my dog.;event5;0;2;0;0;0;0
+turn54;22;AGENT;Oh nice. What did you do in the afternoon?;event6,event12;;;;;;
+turn55;23;Yan;dunes in Bergen After this, I went back home to have lunch with my wife.;event6,event12;2;9;1;1;0.8;1.1
+turn60;24;AGENT;Alright, thanks! When did you start lunch, and how long did it take?;event6;;;;;;
+turn61;25;Yan;for 120 minutes.;event6;0;1;0;0;0.0;0.083
+turn38;26;AGENT;Okay! What did you do between half past seven and nine?;event7;;;;;;
+turn39;27;Yan;dunes, sand dunes in Bergen And then I started;event7;1;3;0;0;0;0
+turn40;28;AGENT;When did it start, and how long did the activity take?;event7;;;;;;
+turn41;29;Yan;around 9:00.;event7;0;1;0;0;0;0
+turn8;30;AGENT;Oh, a photo! Let's talk about that first. I see a large bird of prey, likely an eagle, is captured mid-flight as it dives into water to catch a fish, with sandy dunes and grassy vegetation in the background. What was happening here, and when was it?;event8;;;;;;
+turn9;31;Yan;Yeah, it was in the morning I went to Bergen next to the And then I was birdwatching with my friend Han And then we captured white-tailed eagle fishing;event8;1;3;1;1;1.071;1.071
+turn10;32;AGENT;What time did birdwatching start, and how long did it take?;event8,event13;;;;;;
+turn11;33;Yan;Yeah, I was bird watching from 9:00 a.m. am and And then we saw the email. 10:30;event8,event13;1;6;0;0;1.0;1.0
+turn18;34;AGENT;When did you start walking, and how long did it take?;event9,event14;;;;;;
+turn19;35;Yan;"we return home. and I had a nice with my wife
+ in our neighborhood";event9,event14;1;5;0;0;0;0
+turn22;36;AGENT;Sounds good. When did your nice time start, and how long did it take?;event9;;;;;;
+turn23;37;Yan;Well, breakfast;event9;0;0;0;0;0;0
+turn44;38;AGENT;Nice. I see two men are enjoying coffee and cake at an outdoor table on a wooden deck overlooking the ocean, with a dog resting nearby. What was happening here, and when was it?;event10;;;;;;
+turn45;39;Yan;started at 9:00 and ended around 11:00. After that I will went to have and apple pie with my friend Hans. see the picture I just sent you.;event10;1;5;0;0;0;0
+turn48;40;AGENT;Sounds good. What did you do after apple pie?;event11;;;;;;
+turn49;41;Yan;It lasted two hours.;event11;1;4;0;0;0;0
+turn50;42;AGENT;When did it start, and where were we?;event11;;;;;;
+turn51;43;Yan;It started at;event11;0;0;0;0;0;0
+turn52;44;AGENT;When did it start, and where were we?;event11;;;;;;
+turn53;45;Yan;"It started at 9:00 and it lasted for two hours.
+ We were in the sand";event11;0;2;0;0;0;0
+turn56;46;AGENT;What time did the dunes in Bergen activity start, and how long did it take?;event12,event15;;;;;;
+turn57;47;Yan;and the cheese and bread?;event12,event15;1;4;0;0;0;0
+turn58;48;AGENT;What time did the dunes in Bergen activity start, and how long did it take?;event12;;;;;;
+turn59;49;Yan;"Dune started at 9 a.m.
+ And he.";event12;0;1;0;0;0;0
+turn12;50;AGENT;Nice. How long did seeing the email take, and what was it about?;event13;;;;;;
+turn13;51;Yan;It was not an email, it was an e-mail. Eagle.;event13;0;1;0;0;0;0
+turn14;52;AGENT;How long did the bird watching last, and what was that email about?;event13;;;;;;
+turn15;53;Yan;Yeah, the bird watching was from 9 a.m. till 11 a.m.;event13;0;0;0;0;0;0
+turn16;54;AGENT;Ah, alright. What did you do between half past six and nine?;event14;;;;;;
+turn17;55;Yan;"yeah then I walked
+ my dog after waking up my dog Bruno. walking around the canal";event14;1;5;0;0;0;0
+turn62;56;AGENT;Cool. When did the cheese and bread start, and where were we?;event15,event16;;;;;;
+turn63;57;Yan;After lunch, Bruno When I had a nap in my;event15,event16;1;3;0;1;0;1.333
+turn64;58;AGENT;When did you have cheese and bread, and where were you?;event15;;;;;;
+turn65;59;Yan;I was at home in my kitchen and I had it at 1pm;event15;0;1;0;0;0;0
+turn66;60;AGENT;Okay! What time did your nap start, and how long did it last?;event16;;;;;;
+turn67;61;Yan;My nap started at 1:30 p.m. and it lasted for 40 minutes.;event16;0;2;0;0;0;0.889
+turn68;62;AGENT;Nice. What did you do between half past ten and one?;event17;;;;;;
+turn69;63;Yan;I was in my living room.;event17;1;3;0;0;0;0
+turn70;64;AGENT;When did it start in your living room, and how long did it take?;event17;;;;;;
+turn71;65;Yan;Yeah, my nap started at 1.30 p.m. and it lasted for forty five;event17;0;0;0;0;0;0
+turn72;66;AGENT;What time did your nap start, and how long did it last?;event17,event18;;;;;;
+turn73;67;Yan;After my nap, I went I went to the garden and read: the rest of the news;event17,event18;1;4;1;1;2.0;2.333
+turn74;68;AGENT;Ah, alright. What time did your reading start, and how long did it take?;event18,event19,event20;;;;;;
+turn75;69;Yan;It started at 2:15 and it ended at 3 p.m.;event18,event19,event20;2;8;0;0;0;0
+turn76;70;AGENT;What time did reading start and how long did it take?;event18;;;;;;
+turn77;71;Yan;The same, 2:15 pm until 3 p.m. I am.;event18;0;0;0;0;0;0
+turn78;72;AGENT;Sounds good. How long did the activity take, and who were you with?;event19;;;;;;
+turn79;73;Yan;Then after reading my My wife, Elsa. arrived with our grandkids. mace and we had cookies in the garden together.;event19;0;4;0;0;0;0
+turn80;74;AGENT;Oh nice. How long did the activity take, and who were you with?;event20;;;;;;
+turn81;75;Yan;Yeah, it was a about one hour;event20;0;0;0;0;0;0

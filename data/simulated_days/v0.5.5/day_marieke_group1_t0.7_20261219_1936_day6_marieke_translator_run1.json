@@ -1,0 +1,1119 @@
+{
+  "event1": {
+    "event_type": "work",
+    "event_label": "waking up",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "waking up",
+      "woke up"
+    ],
+    "description": "waking up",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Where did you wake up, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "My day started at 07:00. The first thing I did was waking up with my husband Erik using the alarm clock."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "I woke up in the bedroom of my house in Nijmegen. It took about 10 minutes from waking up to the alarm going off."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm clock"
+    ],
+    "with_whom": [
+      "Erik"
+    ],
+    "photo": {
+      "file": null,
+      "note": "a cozy living room scene featuring a coffee table with an open box containing two copies of the book 'De stille zee', alongside a mug, a candle, and a vase of hydrangeas.",
+      "fills": [],
+      "gold": {}
+    }
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "getting dressed",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "getting dressed"
+    ],
+    "description": "getting dressed",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Where did you wake up, and how long did it take?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Nice. What time did getting dressed start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "I woke up in the bedroom of my house in Nijmegen. It took about 10 minutes from waking up to the alarm going off."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "Getting dressed started after the alarm went off, which was around 07:10. It took about 5 minutes to get dressed, and then I walked the dog."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:10",
+      "ten past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "leisure",
+    "event_label": "walking the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "walking the dog"
+    ],
+    "description": "walking the dog",
+    "agent_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Nice. What time did getting dressed start, and how long did it take?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Ah, alright. What time did walking the dog start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "Getting dressed started after the alarm went off, which was around 07:10. It took about 5 minutes to get dressed, and then I walked the dog."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Walking the dog started at 07:35. It took about 25 minutes to walk Max around the neighbourhood."
+      }
+    ],
+    "where": [
+      "park near her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:35",
+      "twenty-five to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 25,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "translated chapter 12 of a Spanish novel",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "chapter 12 of a Spanish novel",
+      "translated chapter 12 of a Spanish novel"
+    ],
+    "description": "translated chapter 12 of a Spanish novel",
+    "agent_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Sounds good. What did you do between eight and half past ten?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "Between 08:05 and 08:20, I drank coffee alone in my home office. Then from 08:20 to 10:20, I translated chapter 12 of a Spanish novel alone in my home office."
+      }
+    ],
+    "where": [
+      "home office",
+      "home",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe",
+      "kitchen of her house",
+      "her house"
+    ],
+    "when": [
+      "08:20",
+      "twenty past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 220,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "social",
+    "event_label": "coffee with neighbor",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "coffee",
+      "breakfast",
+      "a cup of coffee",
+      "some hydrangeas"
+    ],
+    "description": "having coffee with a neighbor",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Nice to meet you, Marieke! Let's start with your photos. I see two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "Those photos are from a moment when I was having coffee with my neighbor Joke in the kitchen. It was around 10:30 in the morning. Max, our dog, was resting under the table. It was a nice break after a long day of translating."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": [
+      "Joke",
+      "neighbor Joke",
+      "neighbor"
+    ],
+    "photo": {
+      "file": null,
+      "note": "two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table.",
+      "fills": [],
+      "gold": {}
+    }
+  },
+  "event6": {
+    "event_type": "leisure",
+    "event_label": "translated chapter 12 of a Spanish novel",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "chapter 12 of a Spanish novel",
+      "translated chapter 12 of a Spanish novel"
+    ],
+    "description": "translated chapter 12 of a Spanish novel",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Alright, thanks! What did you do between ten to one and half past two?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh nice. What did you do after translated chapter 12 of a Spanish novel?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "How long did it take to translate, and who did you drink coffee with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "Between 10:20 and 10:40, I drank coffee with my neighbor Joke. Then from 10:40 to 14:05, I translated chapter 12 of the Spanish novel alone in my home office. After that, I received the first printed copies of the novel 'De stille zee' from the postman at 14:05."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "After translating chapter 12 of the Spanish novel, I drank coffee with my neighbor Joke in the kitchen at 10:40. Then from 10:50 to 12:30, I translated again alone in my home office."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Translating took 120 minutes, and I drank coffee with my neighbor Joke."
+      }
+    ],
+    "where": [
+      "home office",
+      "home office of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:40",
+      "twenty to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 355,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "social",
+    "event_label": "received printed copies of a novel",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "first printed copies of the novel 'De stille zee'"
+    ],
+    "description": "received printed copies of a novel",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Alright, thanks! What did you do between ten to one and half past two?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "Between 10:20 and 10:40, I drank coffee with my neighbor Joke. Then from 10:40 to 14:05, I translated chapter 12 of the Spanish novel alone in my home office. After that, I received the first printed copies of the novel 'De stille zee' from the postman at 14:05."
+      }
+    ],
+    "where": [
+      "home",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:05",
+      "five past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "postman"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "checked social media",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "social media"
+    ],
+    "description": "checked social media",
+    "agent_turn": [
+      {
+        "turn_id": 25,
+        "utterance": "Cool. What did you do between ten to one and five past two?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Where were you between 14:05 and 14:25? Who were you with during that time?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 26,
+        "utterance": "Between 14:05 and 14:25, I checked social media on my mobile phone. Then from 14:30 to 14:40, I drank coffee alone."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Between 14:05 and 14:25, I checked social media on my mobile phone, and I was alone."
+      }
+    ],
+    "where": [
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:05",
+      "five past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "social",
+    "event_label": "drank coffee with my neighbor Joke",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "drank coffee",
+      "coffee"
+    ],
+    "description": "drank coffee with my neighbor Joke",
+    "agent_turn": [
+      {
+        "turn_id": 21,
+        "utterance": "How long did it take to translate, and who did you drink coffee with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "Translating took 120 minutes, and I drank coffee with my neighbor Joke."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:30",
+      "half past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "coffee",
+      "mobile phone"
+    ],
+    "with_whom": [
+      "Joke"
+    ]
+  },
+  "event10": {
+    "event_type": "social",
+    "event_label": "drank coffee",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee",
+    "agent_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Nice. What did you do between ten past three and quarter past four?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Where were you during your coffee drink between 14:30 and 14:40?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "Between 14:30 and 14:40, I drank coffee alone."
+      },
+      {
+        "turn_id": 34,
+        "utterance": "During my coffee drink between 14:30 and 14:40, I was in the kitchen, my house, Nijmegen, Netherlands, Europe."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:30",
+      "half past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "a cup"
+    ],
+    "with_whom": [
+      "Joke",
+      "my neighbor Joke"
+    ]
+  },
+  "event11": {
+    "event_type": "work",
+    "event_label": "translated chapter 12 of a Spanish novel",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "translated chapter 12 of a Spanish novel",
+      "chapter 12 of a Spanish novel"
+    ],
+    "description": "translated chapter 12 of a Spanish novel",
+    "agent_turn": [
+      {
+        "turn_id": 29,
+        "utterance": "Okay! What did you do after translated chapter 12 of a Spanish novel?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "After translating chapter 12 of the Spanish novel, I revised the translation alone in my home office from 14:40 to 16:10. Then I went grocery shopping alone from 16:15 to 16:45."
+      }
+    ],
+    "where": [
+      "home office",
+      "home",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:40",
+      "twenty to three",
+      "3 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event12": {
+    "event_type": "shopping",
+    "event_label": "grocery shopping",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "grocery shopping"
+    ],
+    "description": "went grocery shopping",
+    "agent_turn": [
+      {
+        "turn_id": 29,
+        "utterance": "Okay! What did you do after translated chapter 12 of a Spanish novel?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "After translating chapter 12 of the Spanish novel, I revised the translation alone in my home office from 14:40 to 16:10. Then I went grocery shopping alone from 16:15 to 16:45."
+      }
+    ],
+    "where": [
+      "grocery store",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:15",
+      "quarter past four",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event13": {
+    "event_type": "meal",
+    "event_label": "cooked dinner",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "dinner"
+    ],
+    "description": "cooked dinner",
+    "agent_turn": [
+      {
+        "turn_id": 35,
+        "utterance": "Ah, alright. What did you do after grocery shopping?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Alright, thanks! What did you do after walked Max?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 36,
+        "utterance": "After grocery shopping, I cooked dinner with my husband Erik from 18:30 to 19:15."
+      },
+      {
+        "turn_id": 42,
+        "utterance": "After walking Max, I cooked dinner with my husband Erik from 18:30 to 19:15."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:30",
+      "half past six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": [
+      "Erik",
+      "husband Erik"
+    ]
+  },
+  "event14": {
+    "event_type": "pet_care",
+    "event_label": "walked Max",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "Max"
+    ],
+    "description": "walked Max",
+    "agent_turn": [
+      {
+        "turn_id": 43,
+        "utterance": "Cool. And the rest of the evening, after walked Max?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Where were you after walking Max? Who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "After walking Max, I cooked dinner with my husband Erik from 18:30 to 19:15. Then, I read a printed copy of 'De stille zee' with my dog Max in the living room of my house in Nijmegen, Netherlands, Europe, from 19:30 to 21:00."
+      },
+      {
+        "turn_id": 46,
+        "utterance": "After walking Max, I cooked dinner with my husband Erik from 18:30 to 19:15. We were in the kitchen of my house in Nijmegen, Netherlands, Europe."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:30",
+      "half past six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "social",
+    "event_label": "read a printed copy of 'De stille zee'",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "a printed copy of 'De stille zee'"
+    ],
+    "description": "read a printed copy of 'De stille zee'",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Sounds good. What did you do between quarter to five and half past six?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Between 19:30 and 21:00, I read a printed copy of 'De stille zee' with my dog Max in the living room of my house in Nijmegen, Netherlands, Europe."
+      }
+    ],
+    "where": [
+      "living room of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": [
+      "Max",
+      "Erik"
+    ]
+  },
+  "event16": {
+    "event_type": "pet_care",
+    "event_label": "walked Max",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "Max"
+    ],
+    "description": "walked Max",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Sounds good. What did you do between quarter to five and half past six?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Oh nice. Where did you walk Max, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Between 19:30 and 21:00, I read a printed copy of 'De stille zee' with my dog Max in the living room of my house in Nijmegen, Netherlands, Europe."
+      },
+      {
+        "turn_id": 40,
+        "utterance": "I walked Max with my husband Erik from 17:45 to 18:30, and it took 45 minutes. We walked on the river Waal, which is part of Waalkade, in Nijmegen, Netherlands, Europe."
+      }
+    ],
+    "where": [
+      "river Waal",
+      "Waalkade",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": [
+      "Max",
+      "Erik"
+    ]
+  },
+  "event17": {
+    "event_type": "social",
+    "event_label": "congratulation messages",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "congratulation messages"
+    ],
+    "description": "checked congratulation messages",
+    "agent_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "Okay! What did you do after read a printed copy of 'De stille zee'?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "After reading a printed copy of 'De stille zee', I checked congratulation messages on my mobile phone with my husband Erik from 19:30 to 19:45, and then I went to bed in the bedroom of my house in Nijmegen, Netherlands, Europe."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "event18": {
+    "event_type": "leisure",
+    "event_label": "went to bed",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "went to bed"
+    ],
+    "description": "went to bed",
+    "agent_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "Okay! What did you do after read a printed copy of 'De stille zee'?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Nice. What time did you start going to bed, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "After reading a printed copy of 'De stille zee', I checked congratulation messages on my mobile phone with my husband Erik from 19:30 to 19:45, and then I went to bed in the bedroom of my house in Nijmegen, Netherlands, Europe."
+      },
+      {
+        "turn_id": 50,
+        "utterance": "I went to bed at 19:45, and it took me 15 minutes to get ready and go to bed."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:45",
+      "quarter to eight",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "event19": {
+    "event_type": "personal_care",
+    "event_label": "got ready",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "got ready"
+    ],
+    "description": "got ready",
+    "agent_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "Nice. What time did you start going to bed, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "I went to bed at 19:45, and it took me 15 minutes to get ready and go to bed."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "Nijmegen",
+      "which is a town in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:45",
+      "quarter to eight",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marieke",
+      "name": "Marieke",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Marieke"
+        }
+      ]
+    },
+    {
+      "entity_id": "erik",
+      "name": "Erik",
+      "type": "person",
+      "description": "Marieke's husband",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "husband Erik"
+        },
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "Erik"
+        }
+      ]
+    },
+    {
+      "entity_id": "joke",
+      "name": "Joke",
+      "type": "person",
+      "description": "Marieke's neighbor",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "Joke"
+        },
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "neighbor Joke"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "Joke"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "Joke"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "my neighbor Joke"
+        }
+      ]
+    },
+    {
+      "entity_id": "neighbor",
+      "name": "neighbor",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "neighbor"
+        }
+      ]
+    },
+    {
+      "entity_id": "max",
+      "name": "Max",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "Max"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "Max"
+        }
+      ]
+    }
+  ]
+}

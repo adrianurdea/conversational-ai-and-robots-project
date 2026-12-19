@@ -1,0 +1,11 @@
+{
+  "scenario_id": "6cbbc691-f52f-4f15-aff5-63ddd6bc4ed1",
+  "name": "Kofi",
+  "agent": "group1",
+  "date": "2026-12-09 16:00",
+  "commit": "430c854",
+  "version": "v0.5.5",
+  "note": "live evaluation 9 Dec, course simulated user (text), persona day9_kofi_busdriver",
+  "nr_of_turns": 55,
+  "day_file": "day_kofi_group1_t0.7_20261209_1600.json"
+}

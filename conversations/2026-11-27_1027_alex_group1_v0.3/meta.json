@@ -1,0 +1,11 @@
+{
+  "scenario_id": "e9fcd899-f448-41c4-9c69-d046c4dde921",
+  "name": "Alex",
+  "agent": "group1",
+  "date": "2026-11-27 10:27",
+  "commit": "4a0effb",
+  "version": "v0.3",
+  "note": "",
+  "nr_of_turns": 14,
+  "day_file": "day_alex_group1_t0.7_20261127_1027.json"
+}

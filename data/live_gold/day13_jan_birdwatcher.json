@@ -1,0 +1,995 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "woke up to the radio",
+    "human_turn": [
+      {
+        "turn_id": 1,
+          "utterance": "My wife and I woke up radio woke me at half past six.  [w/radio alarm] [from 6:30am] [in bedroom] [for 10min]"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Alkmaar", "bedroom", "his house", "Alkmaar", "Netherlands", "Europe"
+    ],
+    "when": [
+      "06:30", "half past six", "6 o'clock", "early in the morning", "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "radio alarm"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event2": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "took the dog for a morning walk",
+    "human_turn": [
+      {
+        "turn_id": 2,
+          "utterance": "Then I walked my dog, Bruno, along the canals around my house. [from 6:45am] [for about 30min] "
+      }
+    ],
+    "where": [
+      "canals near his house", "his neighbourhood", "Alkmaar", "Netherlands", "Europe"
+    ],
+    "when": [
+      "06:45", "quarter to seven",  "7 o'clock", "early in the morning", "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "leash"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee",
+    "human_turn": [
+      {
+        "turn_id": 3,
+          "utterance": "My wife and I had nice coffee from our new espresso machine. [from 7:20am] [for 10mins] [w/new coffee machine, mug] "
+      }
+    ],
+    "where": [
+      "kitchen", "his house", "Alkmaar", "Netherlands", "Europe"
+    ],
+    "when": [
+      "07:20", "twenty past seven", "7 o'clock", "early in the morning", "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "new expresso machine", "mug"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event4": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "pancakes with blueberries"
+    ],
+    "description": "ate pancakes",
+    "human_turn": [
+      {
+        "turn_id": 4,
+          "utterance": "We had breakfast. Pancakes with blueberries.  [w/Elsa] [Kitchen Table] [from 7:30am] [for 20 mins] "
+      }
+    ],
+    "where": [
+      "kitchen table", "kitchen", "his house", "Alkmaar", "Netherlands", "Europe"
+    ],
+    "when": [
+      "07:30", "half past seven", "7 o'clock", "early in the morning", "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "plate",
+      "cutlery",
+      "knife",
+      "fork"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "reading the newspaper",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "national newspaper"
+    ],
+    "description": "read the news",
+    "human_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Then I read the newspaper on the couch, with Bruno at my feet. [from 8am] [couch in living room] [w/reading glasses]"
+      }
+    ],
+    "where": [
+	"living room couch", "living room", "his house", "Alkmaar", "Netherlands", "Europe"
+    ],
+    "when": [
+      "8 o'clock", "early in the morning", "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "reading glasses"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event6": {
+    "event_type": "travel",
+    "event_label": "driving to the dunes",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "drove to the dunes",
+    "human_turn": [
+      {
+        "turn_id": 6,
+          "utterance": "At half past eight I drove to the dunes near Bergen, with Bruno in the back. [from 8:30am] [for 30min] [w/my car]"
+      }
+    ],
+    "where": [
+      "from Alkmaar to the dunes near Bergen", "dunes", "Bergen", "North Holland", "Netherlands", "Europe"
+    ],
+    "when": [
+      "08:30", "half past eight", "8 o'clock", "early in the morning", "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event7": {
+    "event_type": "hobby",
+    "event_label": "birdwatching",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "birds",
+      "spoonbills"
+    ],
+    "description": "watched birds in the nature reserve",
+    "human_turn": [
+      {
+        "turn_id": 7,
+          "utterance": "There we [Bruno and I] met Hans and we watched birds in the nature reserve for an hour and a half. We saw lots of spoonbills. [from 9am] [w/binoculars]"
+      }
+    ],
+    "where": [
+      "nature reserve in the dunes near Bergen", "nature reserve", "dunes", "Bergen", "North Holland", "Netherlands", "Europe"
+    ],
+    "when": [
+      "09:00", "9 o'clock", "in the morning", "morning"
+    ],
+    "how_long": 90,
+    "with_what": [
+      "binoculars"
+    ],
+    "with_whom": [
+      "his dog Bruno",
+      "his birdwatching friend Hans"
+    ]
+  },
+  "event8": {
+    "event_type": "special",
+    "event_label": "spotting a white-tailed eagle",
+    "who": [
+      "Jan"
+    ],
+    "what": "<PHOTO>",
+    "description": "spotted and photographed a white-tailed eagle fishing by the dunes, a bird that is very rare in the Netherlands",
+    "human_turn": [
+      {
+        "turn_id": 8,
+          "utterance": "And then something amazing happened! We took lots of pictures of a white-tailed eagle with my telephoto lens. It was fishing. [10:30am] [w/camera & telephoto lens], [w/Hans and Bruno] "
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "10:30", "half past ten", "10 o'clock", "in the morning", "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "camera",
+      "telephoto lens"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ],
+    "photo": {
+      "file": "photos/generated/day13_jan_event8.png",
+      "note": "Photo Jan took with his telephoto lens; a white-tailed eagle fishing by the sandy dunes",
+      "fills": [
+        "what",
+        "where"
+      ],
+      "gold": {
+        "what": [
+          "white-tailed eagle"
+        ],
+        "where": [
+          "fishing by the sandy dunes near Bergen", "dunes", "Bergen", "North Holland", "Netherlands", "Europe"
+        ]
+      }
+    }
+  },
+  "event9": {
+    "event_type": "communication",
+    "event_label": "checking social media",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "bird sighting app"
+    ],
+    "description": "reported the hoopoe in a bird sighting app",
+    "human_turn": [
+      {
+        "turn_id": 9,
+          "utterance": "We [w/Hans] reported it in the bird sighting app on my phone straight away. [at the Dunes] [10:50am] [w/mobile phone] "
+      }
+    ],
+    "where": [
+      "dune path", "dunes", "Bergen", "North Holland", "Netherlands", "Europe"
+    ],
+    "when": [
+      "10:50", "ten to eleven", "11 o'clock", "in the morning", "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": [
+      "his friend Hans"
+    ]
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Jan"
+    ],
+    "what": "<PHOTO>",
+    "description": "celebrated the sighting with coffee and apple pie",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Hans and I celebrated with coffee at the beach pavilion in Bergen aan Zee. The waiter took this photo of us, with Bruno too. [from 11am]"
+      }
+    ],
+    "where": [
+      "beach pavilion in Bergen aan Zee", "beach pavilion", "Bergen aan Zee", "North Holland", "Netherlands", "Europe"
+    ],
+    "when": [
+      "11:00", "11 o'clock", "late in the morning", "morning"
+    ],
+    "how_long": 30,
+    "with_what": "<PHOTO>",
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ],
+    "photo": {
+      "file": "photos/generated/day13_jan_event10.png",
+      "note": "Photo taken on the beach pavilion terrace with the sea behind them; two men with coffee and apple pie and a dog lying next to the table",
+      "fills": [
+        "what",
+        "with_what"
+      ],
+      "gold": {
+        "what": [
+          "coffee",
+          "apple pie"
+        ],
+        "with_what": [
+          "cups",
+          "forks"
+        ]
+      },
+      "people_in_photo": [
+        {
+          "name": "Jan",
+          "role": "the narrator",
+          "position": "left",
+          "appearance": "man of 67 with a grey beard, green outdoor jacket, binoculars around his neck"
+        },
+        {
+          "name": "Hans",
+          "role": "friend",
+          "position": "right",
+          "appearance": "bald man of 70, red windbreaker"
+        },
+        {
+          "name": "Bruno",
+          "role": "dog",
+          "position": "next to the table",
+          "appearance": "Bernese Mountain dog"
+        }
+      ]
+    }
+  },
+  "event11": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "let the dog run on the beach",
+    "human_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Then I played with Bruno and let him run on the beach for a while [forty minutes]."
+      }
+    ],
+    "where": [
+      "beach of Bergen aan Zee",
+      "beach",
+      "Bergen aan Zee",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:40",
+      "twenty to twelve",
+      "12 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [
+      "leash",
+      "ball"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event12": {
+    "event_type": "travel",
+    "event_label": "driving home",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "drove home",
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "At twenty past twelve I drove home."
+      }
+    ],
+    "where": [
+      "from Bergen aan Zee to Alkmaar",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:20",
+      "twenty past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event13": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "bread",
+      "cheese",
+      "tomato soup"
+    ],
+    "description": "ate lunch",
+    "human_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Lunch with Elsa: bread, cheese and tomato soup."
+      }
+    ],
+    "where": [
+      "kitchen table",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "bowl",
+      "plate"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event14": {
+    "event_type": "personal_care",
+    "event_label": "afternoon nap",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "took a nap",
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "I napped on the sofa for 45 minutes."
+      }
+    ],
+    "where": [
+      "sofa in the living room",
+      "living room",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "sofa"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event15": {
+    "event_type": "leisure",
+    "event_label": "reading the newspaper",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "rest of the newspaper",
+      "crossword"
+    ],
+    "description": "read the rest of the paper and did the crossword",
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Then I read the rest of the paper in the garden and did the crossword."
+      }
+    ],
+    "where": [
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:15",
+      "quarter past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "pen",
+      "reading glasses"
+    ],
+    "with_whom": []
+  },
+  "event16": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "coffee",
+      "cookies"
+    ],
+    "description": "drank coffee in the garden",
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "At three we had coffee and cookies in the garden with our grandson Mees."
+      }
+    ],
+    "where": [
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "cups"
+    ],
+    "with_whom": [
+      "his wife Elsa",
+      "his grandson Mees"
+    ]
+  },
+  "event17": {
+    "event_type": "hobby",
+    "event_label": "filling the bird feeder",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "sunflower seeds",
+      "bird feeder"
+    ],
+    "description": "filled the bird feeder",
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Mees helped me fill the bird feeder with sunflower seeds."
+      }
+    ],
+    "where": [
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:30",
+      "half past three",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "scoop"
+    ],
+    "with_whom": [
+      "his grandson Mees"
+    ]
+  },
+  "event18": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "walked the dog with his grandson",
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "At half past four we took Bruno for a walk in the park, Mees and I."
+      }
+    ],
+    "where": [
+      "park near his house",
+      "park",
+      "his neighbourhood",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:30",
+      "half past four",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "leash"
+    ],
+    "with_whom": [
+      "his dog Bruno",
+      "his grandson Mees"
+    ]
+  },
+  "event19": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "fish",
+      "potatoes",
+      "salad"
+    ],
+    "description": "ate dinner",
+    "human_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "Dinner with Elsa: fish, potatoes and salad."
+      }
+    ],
+    "where": [
+      "dining table",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:00",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "plates",
+      "cutlery"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event20": {
+    "event_type": "communication",
+    "event_label": "posting on social media",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "white-tailed eagle photo in a birding Facebook group"
+    ],
+    "description": "shared his white-tailed eagle photo",
+    "human_turn": [
+      {
+        "turn_id": 20,
+        "utterance": "In the evening I shared my white-tailed eagle photo in a Facebook birding group. The reactions were wonderful."
+      }
+    ],
+    "where": [
+      "living room",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "tablet"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "jan",
+      "name": "Jan",
+      "type": "person",
+      "description": "the narrator, a retired teacher and birdwatcher",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Jan"
+        }
+      ]
+    },
+    {
+      "entity_id": "elsa",
+      "name": "Elsa",
+      "type": "person",
+      "description": "Jan's wife",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event20",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        }
+      ]
+    },
+    {
+      "entity_id": "bruno",
+      "name": "Bruno",
+      "type": "animal",
+      "description": "Jan's dog",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event14",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        }
+      ]
+    },
+    {
+      "entity_id": "hans",
+      "name": "Hans",
+      "type": "person",
+      "description": "Jan's birdwatching friend",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "his birdwatching friend Hans"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        }
+      ]
+    },
+    {
+      "entity_id": "mees",
+      "name": "Mees",
+      "type": "person",
+      "description": "Jan's grandson",
+      "mentions": [
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "his grandson Mees (10)"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "his grandson Mees"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "his grandson Mees"
+        }
+      ]
+    }
+  ]
+}

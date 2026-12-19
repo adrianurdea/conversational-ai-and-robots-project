@@ -1,0 +1,11 @@
+{
+  "scenario_id": "fc91e763-ff06-466c-be9e-a8bc67940ab5",
+  "name": "Marike",
+  "agent": "group1",
+  "date": "2026-12-09 15:50",
+  "commit": "430c854",
+  "version": "v0.5.5",
+  "note": "live evaluation 9 Dec, course simulated user (text), persona day6_marieke_translator",
+  "nr_of_turns": 67,
+  "day_file": "day_marike_group1_t0.7_20261209_1550.json"
+}

@@ -1,0 +1,169 @@
+{
+  "event1": {
+    "event_type": "communication",
+    "event_label": "alarm",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "alarm",
+      "snooze"
+    ],
+    "description": "alarm went off",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "My alarm went off at half past seven this morning and of course I hit snooze once before I actually got up."
+      }
+    ],
+    "where": [],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "wake up",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "wake up"
+    ],
+    "description": "wake up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "My alarm went off at half past seven this morning and of course I hit snooze once before I actually got up."
+      }
+    ],
+    "where": [],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "work",
+    "event_label": "interview",
+    "who": [
+      "Emma"
+    ],
+    "what": "<PHOTO>",
+    "description": "Emma had an interview at the hospital lab.",
+    "agent_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I see a young woman is signing a document at a table while a smiling doctor in a lab coat observes her in a memory research lab. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I cycled over to the hospital lab where I had my interview, and they offered me a paid research internship. I signed on the spot! They took this photo of me."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": "<PHOTO>",
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "96e3fa59-ef4b-49f2-9178-d9a01014d27a",
+      "note": "A young woman is signing a document at a table while a smiling doctor in a lab coat observes her in a memory research lab.",
+      "fills": [
+        "with_whom",
+        "where",
+        "what",
+        "with_what"
+      ],
+      "gold": {
+        "with_whom": [
+          "a smiling doctor in a lab coat"
+        ],
+        "where": [
+          "memory research lab",
+          "hospital lab",
+          "hospital",
+          "I am from Amsterdam",
+          "Netherlands",
+          "Europe"
+        ],
+        "what": [
+          "Emma signed a document"
+        ],
+        "with_what": [
+          "a document"
+        ]
+      }
+    }
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "emma",
+      "name": "Emma",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Emma"
+        }
+      ]
+    },
+    {
+      "entity_id": "doctor",
+      "name": "doctor",
+      "type": "person",
+      "description": "Emma's colleague in the lab",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "photo.gold.with_whom",
+          "mention": "a smiling doctor in a lab coat"
+        }
+      ]
+    }
+  ]
+}

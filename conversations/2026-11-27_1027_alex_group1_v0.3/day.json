@@ -1,0 +1,140 @@
+{
+  "event1": {
+    "event_type": "study",
+    "event_label": "Conversational AI lecture",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "chatting",
+      "user"
+    ],
+    "description": "chatting to the user",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "I see a person wearing glasses and a dark jacket is taking a selfie in an office-like room with a white wall and a door in the background. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "This is happening right now, I am chatting to you during my Conversational AI lecture."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "00:00",
+      "12 o'clock",
+      "in the middle of the night",
+      "night"
+    ],
+    "how_long": null,
+    "with_what": [
+      "user"
+    ],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "7031dfa9-fb0c-43b8-a0c9-b5c9881b3c6c",
+      "note": "A person wearing glasses and a dark jacket is taking a selfie in an office-like room with a white wall and a door in the background.",
+      "fills": [
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "with_whom": [
+          "user"
+        ],
+        "where": [
+          "room",
+          "study room",
+          "room",
+          "Amsterdam",
+          "Netherlands",
+          "Europe"
+        ]
+      }
+    }
+  },
+  "event2": {
+    "event_type": "work",
+    "event_label": "Digital Architecture seminar",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "Digital Architecture seminar"
+    ],
+    "description": "Digital Architecture seminar",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Got it: Conversational AI lecture at 00:00. What did you do after Conversational AI lecture?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "How long did the seminar take, and who did you have the seminar with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "The lecture is at 10:26 AM actually. After, I will have a Digital Architecture seminar."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "The seminar took 2 hours."
+      }
+    ],
+    "where": [
+      "conference room",
+      "office",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:26",
+      "26 minutes past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "alex",
+      "name": "Alex",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Alex"
+        }
+      ]
+    },
+    {
+      "entity_id": "alex_2",
+      "name": "Alex",
+      "type": "person",
+      "description": "The subject of the mentions",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "photo.gold.with_whom",
+          "mention": "user"
+        }
+      ]
+    }
+  ]
+}

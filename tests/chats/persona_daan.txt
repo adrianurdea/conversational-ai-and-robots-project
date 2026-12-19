@@ -1,0 +1,21 @@
+# Persona test: Daan, a nurse (example day day2_daan_nurse). Written like speech recognition output: lower case,
+# no punctuation, "um", times in words. Two photos at the start, like the live test.
+GOLD day2_daan_nurse
+hi i'm daan he him
+PHOTO: cafeteria | Three nurses in blue uniforms sit at a canteen table with trays of soup and bread rolls.
+PHOTO: street | Paramedics and a police officer stand next to a cyclist lying on the street near a street sign.
+i live in utrecht in the netherlands
+um that was my lunch at quarter past twelve in the staff canteen with ingrid and mark for half an hour we had soup
+the second one is the accident at quarter to four on the biltstraat a cyclist fell and i gave first aid until the ambulance came about 35 minutes i put my jacket over him and a bystander called 112
+my alarm went at quarter to six and my partner ruben was still asleep then i showered and got ready in the bathroom for 20 minutes
+breakfast at ten past six in the kitchen alone and at half past six i cycled to the hospital on my e-bike
+at seven the shift handover at the nurses station with fatima the night nurse and two colleagues then morning rounds from half past seven for an hour and a half with six patients
+at quarter past nine the doctor's visit with doctor visser and an intern on the ward for an hour
+coffee break at twenty past ten with ingrid in the pantry and at twenty to eleven i admitted a new patient in room 12 with her daughter
+after lunch paperwork at the nurses station from ten to one for an hour
+at two i discharged a patient in room 8 with his wife and at three the handover to tom and sanne
+after the accident i cycled home at twenty five past four and talked with ruben in the living room about the day with tea
+at quarter to six i went running in the wilhelminapark for 40 minutes
+dinner at seven with ruben at the dining table and then i read in the living room from eight until half past nine
+i went to sleep at quarter to ten
+no that's everything

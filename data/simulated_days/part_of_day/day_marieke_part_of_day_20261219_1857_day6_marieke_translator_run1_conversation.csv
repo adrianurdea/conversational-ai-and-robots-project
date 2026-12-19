@@ -1,0 +1,14 @@
+Turn;Turn nr.;Speaker;Response
+turn1;0;AGENT;Hi! I would like to hear about your day, part by part. You can type 'stop' at any time. What is your name?
+turn2;1;Marieke;My name is Marieke. Let's start with the first part of my day.
+turn3;2;AGENT;Nice to meet you, Marieke. Should I refer to you as he, she or they?
+turn4;3;Marieke;You can refer to me as she.
+turn5;4;AGENT;Where do you live? Please give the town and the country.
+turn6;5;Marieke;I live in Nijmegen, Netherlands.
+turn7;6;AGENT;What did you do in the morning?
+turn8;7;Marieke;In the morning, I woke up at 07:10 with my husband Erik, and we used the alarm clock. After that, I walked the dog Max for 25 minutes. Then, I had breakfast with Erik for 20 minutes. After breakfast, I drank coffee alone for 15 minutes.
+turn9;8;AGENT;What did you do in the afternoon?
+turn10;9;Marieke;In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4
+turn11;10;AGENT;What did you do in the evening?
+turn12;11;Marieke;In the evening, I read a printed copy of 'De stille zee' with my dog Max for 90 minutes. Then, I checked congratulation messages on my mobile phone with Erik for 15 minutes.
+turn13;12;AGENT;Thank you for telling me about your day! I saved 18 events to data/simulated_days/part_of_day/day_marieke_part_of_day_20261219_1857.json

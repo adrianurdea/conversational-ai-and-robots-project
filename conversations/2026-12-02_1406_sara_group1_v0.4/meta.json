@@ -1,0 +1,11 @@
+{
+  "scenario_id": "aa289c3f-6323-463e-a84f-3ed64cb930d2",
+  "name": "Sara",
+  "agent": "group1",
+  "date": "2026-12-02 14:06",
+  "commit": "bfb38a0",
+  "version": "v0.4",
+  "note": "",
+  "nr_of_turns": 19,
+  "day_file": "day_sara_group1_t0.7_20261202_1406.json"
+}

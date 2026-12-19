@@ -1,0 +1,432 @@
+{
+  "gold": "../data/live_gold/day9_kofi_busdriver.json",
+  "system": "../conversations/2026-12-09_1600_kofi_group1_v0.5.5/day.json",
+  "event_threshold": 0.55,
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "modes": {
+    "exact": {
+      "events": {
+        "tp": 3.0,
+        "fp": 17.0,
+        "fn": 17.0,
+        "tn": null,
+        "precision": 0.15,
+        "recall": 0.15,
+        "f1": 0.15
+      },
+      "roles": {
+        "total": {
+          "tp": 16.0,
+          "fp": 93.0,
+          "fn": 113.0,
+          "tn": 0.0,
+          "precision": 0.147,
+          "recall": 0.124,
+          "f1": 0.134
+        },
+        "who": {
+          "tp": 3.0,
+          "fp": 17.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.15,
+          "recall": 0.15,
+          "f1": 0.15
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 18.0,
+          "fn": 13.0,
+          "tn": 0.0,
+          "precision": 0.1,
+          "recall": 0.133,
+          "f1": 0.114
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 2.0,
+          "fn": 20.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 2.0,
+          "fp": 9.0,
+          "fn": 12.0,
+          "tn": 0.0,
+          "precision": 0.182,
+          "recall": 0.143,
+          "f1": 0.16
+        },
+        "where": {
+          "tp": 3.0,
+          "fp": 17.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.15,
+          "recall": 0.15,
+          "f1": 0.15
+        },
+        "when": {
+          "tp": 3.0,
+          "fp": 17.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.15,
+          "recall": 0.15,
+          "f1": 0.15
+        },
+        "how_long": {
+          "tp": 3.0,
+          "fp": 13.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.188,
+          "recall": 0.15,
+          "f1": 0.167
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 9.1,
+          "fp": 127.9,
+          "fn": 137.9,
+          "tn": null,
+          "precision": 0.066,
+          "recall": 0.062,
+          "f1": 0.064
+        },
+        "who": {
+          "tp": 3.0,
+          "fp": 17.0,
+          "fn": 17.0,
+          "tn": null,
+          "precision": 0.15,
+          "recall": 0.15,
+          "f1": 0.15
+        },
+        "what": {
+          "tp": 0.0,
+          "fp": 39.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 2.0,
+          "fn": 29.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 2.0,
+          "fp": 18.0,
+          "fn": 17.0,
+          "tn": null,
+          "precision": 0.1,
+          "recall": 0.105,
+          "f1": 0.103
+        },
+        "where": {
+          "tp": 1.1,
+          "fp": 18.9,
+          "fn": 18.9,
+          "tn": null,
+          "precision": 0.055,
+          "recall": 0.055,
+          "f1": 0.055
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 18.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.1,
+          "recall": 0.1,
+          "f1": 0.1
+        },
+        "how_long": {
+          "tp": 1.0,
+          "fp": 15.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.062,
+          "recall": 0.05,
+          "f1": 0.056
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event1",
+          "system": "event1",
+          "similarity": 0.75,
+          "gold_label": "waking up",
+          "system_label": "waking up",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'work' instead of 'personal_care'; what: ['alarm', 'snoozing', 'getting up'] is not in the GOLD; with_what: missing, GOLD ['alarm clock']; with_whom: missing, GOLD ['his wife Ama']; where 0.00: the best match is 'bedroom of our house in The Hague' with 'bedroom of his house in The Hague', GOLD value 1 of 6, which scores 6/6, the most specific GOLD value is 'bedroom of his house in The Hague'; how_long 0.00: 10 instead of 5 minutes"
+        },
+        {
+          "gold": "event12",
+          "system": "event15",
+          "similarity": 0.643,
+          "gold_label": "lunch",
+          "system_label": "lunch",
+          "comment": "similarity = 0.5 * time 0.29 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 11:30 for 105 minutes instead of 12:30 for 30 minutes; what 0.00 of 1 GOLD values matched: collected ['lunch'], GOLD ['rice with chicken stew']; with_what: missing, GOLD ['lunch box', 'microwave']; where 0.50: the best match is 'The Hague', GOLD value 4 of 6, which scores 3/6, the most specific GOLD value is 'canteen at the bus depot'; when 0.00: the best match is '11:30' with '12:30', GOLD value 1 of 5, which scores 5/5, the most specific GOLD value is '12:30'; how_long 0.00: 105 instead of 30 minutes"
+        },
+        {
+          "gold": "event15",
+          "system": "event20",
+          "similarity": 0.75,
+          "gold_label": "writing an incident report",
+          "system_label": "writing incident report",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'writing incident report' instead of 'writing an incident report'; what 0.00 of 1 GOLD values matched: collected ['incident report', 'lost boy'], GOLD ['incident report about the lost child']; with_what: missing, GOLD ['computer']; with_whom 1.00 of 1 GOLD values matched: collected ['Marloes', 'shift supervisor Marloes'], GOLD ['shift supervisor Marloes']; where 0.60: the best match is 'The Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'office at the bus depot'"
+        }
+      ],
+      "entity_alignment": {
+        "kofi": "kofi",
+        "ama": "ama",
+        "dennis": "dennis",
+        "drivers": "other_bus_drivers",
+        "boys_mother": "his_mother",
+        "police": "two_police_officers",
+        "priya": "priya",
+        "marloes": "marloes"
+      }
+    },
+    "jaccard": {
+      "events": {
+        "tp": 7.0,
+        "fp": 13.0,
+        "fn": 13.0,
+        "tn": null,
+        "precision": 0.35,
+        "recall": 0.35,
+        "f1": 0.35
+      },
+      "roles": {
+        "total": {
+          "tp": 37.0,
+          "fp": 72.0,
+          "fn": 92.0,
+          "tn": 0.0,
+          "precision": 0.339,
+          "recall": 0.287,
+          "f1": 0.311
+        },
+        "who": {
+          "tp": 7.0,
+          "fp": 13.0,
+          "fn": 13.0,
+          "tn": 0.0,
+          "precision": 0.35,
+          "recall": 0.35,
+          "f1": 0.35
+        },
+        "what": {
+          "tp": 5.0,
+          "fp": 15.0,
+          "fn": 10.0,
+          "tn": 0.0,
+          "precision": 0.25,
+          "recall": 0.333,
+          "f1": 0.286
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 2.0,
+          "fn": 20.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 5.0,
+          "fp": 6.0,
+          "fn": 9.0,
+          "tn": 0.0,
+          "precision": 0.455,
+          "recall": 0.357,
+          "f1": 0.4
+        },
+        "where": {
+          "tp": 7.0,
+          "fp": 13.0,
+          "fn": 13.0,
+          "tn": 0.0,
+          "precision": 0.35,
+          "recall": 0.35,
+          "f1": 0.35
+        },
+        "when": {
+          "tp": 7.0,
+          "fp": 13.0,
+          "fn": 13.0,
+          "tn": 0.0,
+          "precision": 0.35,
+          "recall": 0.35,
+          "f1": 0.35
+        },
+        "how_long": {
+          "tp": 6.0,
+          "fp": 10.0,
+          "fn": 14.0,
+          "tn": 0.0,
+          "precision": 0.375,
+          "recall": 0.3,
+          "f1": 0.333
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 30.399,
+          "fp": 106.601,
+          "fn": 116.601,
+          "tn": null,
+          "precision": 0.222,
+          "recall": 0.207,
+          "f1": 0.214
+        },
+        "who": {
+          "tp": 7.0,
+          "fp": 13.0,
+          "fn": 13.0,
+          "tn": null,
+          "precision": 0.35,
+          "recall": 0.35,
+          "f1": 0.35
+        },
+        "what": {
+          "tp": 3.317,
+          "fp": 35.683,
+          "fn": 15.683,
+          "tn": null,
+          "precision": 0.085,
+          "recall": 0.175,
+          "f1": 0.114
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 2.0,
+          "fn": 29.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 6.0,
+          "fp": 14.0,
+          "fn": 13.0,
+          "tn": null,
+          "precision": 0.3,
+          "recall": 0.316,
+          "f1": 0.308
+        },
+        "where": {
+          "tp": 4.95,
+          "fp": 15.05,
+          "fn": 15.05,
+          "tn": null,
+          "precision": 0.247,
+          "recall": 0.247,
+          "f1": 0.247
+        },
+        "when": {
+          "tp": 5.75,
+          "fp": 14.25,
+          "fn": 14.25,
+          "tn": null,
+          "precision": 0.287,
+          "recall": 0.287,
+          "f1": 0.287
+        },
+        "how_long": {
+          "tp": 3.382,
+          "fp": 12.618,
+          "fn": 16.618,
+          "tn": null,
+          "precision": 0.211,
+          "recall": 0.169,
+          "f1": 0.188
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event1",
+          "system": "event1",
+          "similarity": 0.75,
+          "gold_label": "waking up",
+          "system_label": "waking up",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'work' instead of 'personal_care'; what: ['alarm', 'snoozing', 'getting up'] is not in the GOLD; with_what: missing, GOLD ['alarm clock']; with_whom: missing, GOLD ['his wife Ama']; how_long 0.50: 10 instead of 5 minutes"
+        },
+        {
+          "gold": "event5",
+          "system": "event8",
+          "similarity": 0.792,
+          "gold_label": "checking the bus",
+          "system_label": "checking bus",
+          "comment": "similarity = 0.5 * time 0.58 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 05:35 for 50 minutes instead of 06:00 for 15 minutes; what 1.25 of 2 GOLD values matched: collected ['checking the bus', 'tyres', 'lights', 'mirrors'], GOLD ['tyres', 'lights and mirrors of bus 412']; with_what: missing, GOLD ['checklist', 'flashlight']; where 0.75: the best match is 'The Hague', GOLD value 2 of 4, which scores 3/4, the most specific GOLD value is 'bus depot'; when 0.75: the best match is '6 o'clock', GOLD value 2 of 4, which scores 3/4, the most specific GOLD value is '06:00'; how_long 0.30: 50 instead of 15 minutes"
+        },
+        {
+          "gold": "event6",
+          "system": "event9",
+          "similarity": 0.729,
+          "gold_label": "driving the bus",
+          "system_label": "driving line 24",
+          "comment": "similarity = 0.5 * time 0.83 + 0.25 * type 1.00 + 0.25 * label 0.25; time: 06:25 for 40 minutes instead of 06:15 for 135 minutes; label: 'driving line 24' instead of 'driving the bus'; what 0.67 of 1 GOLD values matched: collected ['line 24'], GOLD ['bus line 24']; with_what: missing, GOLD ['city bus']; with_whom: missing, GOLD ['passengers']; where 0.60: the best match is 'The Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'bus line 24 through The Hague'; when 0.60: the best match is '6 o'clock', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is '06:15'; how_long 0.30: 40 instead of 135 minutes"
+        },
+        {
+          "gold": "event10",
+          "system": "event13",
+          "similarity": 0.55,
+          "gold_label": "reuniting a lost child",
+          "system_label": "helping a lost boy",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 0.20; type: 'social' instead of 'special'; label: 'helping a lost boy' instead of 'reuniting a lost child'; what: ['helping a lost boy'] is not in the GOLD; with_what: missing, GOLD ['bus radio']; with_whom 1.00 of 3 GOLD values matched: collected ['a lost boy'], GOLD ['the lost boy', 'his mother', 'two police officers']; where 0.67: the best match is 'bus stop', GOLD value 3 of 6, which scores 4/6, the most specific GOLD value is 'bus stop at Hollands Spoor station'"
+        },
+        {
+          "gold": "event12",
+          "system": "event15",
+          "similarity": 0.643,
+          "gold_label": "lunch",
+          "system_label": "lunch",
+          "comment": "similarity = 0.5 * time 0.29 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 11:30 for 105 minutes instead of 12:30 for 30 minutes; what 0.00 of 1 GOLD values matched: collected ['lunch'], GOLD ['rice with chicken stew']; with_what: missing, GOLD ['lunch box', 'microwave']; where 0.67: the best match is 'depot canteen' with 'canteen at the bus depot', GOLD value 1 of 6, which scores 6/6, the most specific GOLD value is 'canteen at the bus depot'; when 0.40: the best match is 'half past eleven' with 'half past twelve', GOLD value 2 of 5, which scores 4/5, the most specific GOLD value is '12:30'; how_long 0.29: 105 instead of 30 minutes"
+        },
+        {
+          "gold": "event13",
+          "system": "event16",
+          "similarity": 0.625,
+          "gold_label": "drinking coffee",
+          "system_label": "coffee",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 0.50; type: 'social' instead of 'meal'; label: 'coffee' instead of 'drinking coffee'; what 1.00 of 1 GOLD values matched: collected ['coffee', 'lost boy', 'porridge'], GOLD ['coffee']; with_what: missing, GOLD ['coffee machine', 'mug']; with_whom 2.00 of 2 GOLD values matched: collected ['mechanic Dennis', 'colleague Priya', 'Dennis', 'Priya'], GOLD ['mechanic Dennis', 'driver Priya']; where 0.67: the best match is 'depot canteen' with 'canteen at the bus depot', GOLD value 1 of 6, which scores 6/6, the most specific GOLD value is 'canteen at the bus depot'; how_long: missing, GOLD [10]"
+        },
+        {
+          "gold": "event15",
+          "system": "event20",
+          "similarity": 1.0,
+          "gold_label": "writing an incident report",
+          "system_label": "writing incident report",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.40 of 1 GOLD values matched: collected ['incident report', 'lost boy'], GOLD ['incident report about the lost child']; with_what: missing, GOLD ['computer']; with_whom 1.00 of 1 GOLD values matched: collected ['Marloes', 'shift supervisor Marloes'], GOLD ['shift supervisor Marloes']; where 0.60: the best match is 'The Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'office at the bus depot'"
+        }
+      ],
+      "entity_alignment": {
+        "kofi": "kofi",
+        "ama": "ama",
+        "dennis": "dennis",
+        "drivers": "other_bus_drivers",
+        "lost_boy": "the_boy",
+        "boys_mother": "a_mother",
+        "police": "two_police_officers",
+        "priya": "priya",
+        "marloes": "marloes"
+      }
+    }
+  }
+}

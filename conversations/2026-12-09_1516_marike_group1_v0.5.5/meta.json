@@ -1,0 +1,11 @@
+{
+  "scenario_id": "84b5790b-b778-4324-8705-bfd66eb8c8d5",
+  "name": "Marike",
+  "agent": "group1",
+  "date": "2026-12-09 15:16",
+  "commit": "430c854",
+  "version": "v0.5.5",
+  "note": "live evaluation 9 Dec, professor on Leolani (voice), persona day6_marieke_translator",
+  "nr_of_turns": 70,
+  "day_file": "day_marike_group1_t0.7_20261209_1516.json"
+}

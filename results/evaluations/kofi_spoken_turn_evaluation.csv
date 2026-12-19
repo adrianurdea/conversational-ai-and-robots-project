@@ -1,0 +1,67 @@
+Turn;Turn nr.;Speaker;Response;Event;nr_of_events;nr_of_roles;nr_of_correct_events_exact;nr_of_correct_events_jaccard;nr_of_correct_roles_exact;nr_of_correct_roles_jaccard
+turn12;0;AGENT;Oh, a photo! Let's talk about that first. I see a family and police officers with blue face paint are smiling together at Den Haag Centraal train station near a bus. What was happening here, and when was it?;event1;;;;;;
+turn13;1;Kofi;Yeah, you see here, Young A boy five years old?;event1;1;3;0;0;0;0
+turn14;2;AGENT;When did you start playing, and how long did it take?;event1,event9;;;;;;
+turn15;3;Kofi;The boy lost his mother. and I waited with the boy in the until his modder;event1,event9;1;3;0;0;0;0
+turn16;4;AGENT;When did you start playing with the boy, and how long did it take?;event1,event10;;;;;;
+turn17;5;Kofi;I wasn't playing with it. The boy came to my bus. lost his mother. He was crying.;event1,event10;1;8;0;0;0;0
+turn7;6;AGENT;What did you do in the morning?;event2;;;;;;
+turn8;7;Kofi;I first went to the kitchen to have;event2;1;2;0;0;0;0
+turn9;8;AGENT;What time did breakfast start, and where were you?;event2;;;;;;
+turn10;9;Kofi;And then I had a breakfast.;event2;0;1;0;0;0;0
+turn24;10;AGENT;Ah, alright. What did you do after waiting with a young boy?;event3;;;;;;
+turn25;11;Kofi;After the model arrived, I continued my shift until;event3;1;3;1;1;1.6;1.6
+turn26;12;AGENT;When did your shift start, and how long did it last?;event3;;;;;;
+turn27;13;Kofi;Shift started as;event3;0;0;0;0;0;0
+turn28;14;AGENT;When did your shift start, and how long did it take?;event3;;;;;;
+turn29;15;Kofi;quarter past six.;event3;0;0;0;0;0;0
+turn74;16;AGENT;Oh nice. What did you do between ten and five to eleven?;event3;;;;;;
+turn75;17;Kofi;I ended the shift at 12:30 quarter past six until 12.;event3;0;2;0;0;1.0;1.0
+turn32;18;AGENT;What did you do between quarter past six and quarter to twelve?;event4;;;;;;
+turn33;19;Kofi;with the other bus drivers and I had a cheese sandwich;event4;1;3;0;0;0;0
+turn34;20;AGENT;When did you have the cheese sandwich, and where were you?;event4;;;;;;
+turn35;21;Kofi;I was in the canteen;event4;0;1;0;0;0;0
+turn36;22;AGENT;When did you have the cheese sandwich, and how long did it take?;event4;;;;;;
+turn37;23;Kofi;cheese sandwich at 8:30;event4;0;2;0;0;0;0
+turn54;24;AGENT;Okay! What did you do after lunch?;event5;;;;;;
+turn55;25;Kofi;After that I checked my;event5;1;3;0;0;0;0
+turn56;26;AGENT;When did we start, and where were we?;event5,event6;;;;;;
+turn57;27;Kofi;family whatsapp and I watched the football;event5,event6;1;5;0;0;0;0
+turn58;28;AGENT;When did you start checking your family WhatsApp and watching football? Where were you?;event5;;;;;;
+turn59;29;Kofi;I was in the office and I did that at 10;event5;0;2;0;0;0;0
+turn60;30;AGENT;Nice. When did it start, and how long did watching the football last?;event6;;;;;;
+turn61;31;Kofi;It lasted about;event6;0;0;0;0;0;0
+turn62;32;AGENT;When did watching football start, and how long did it take?;event6;;;;;;
+turn63;33;Kofi;It started at 10.5. past one and I watched for 10 minutes;event6;0;1;0;0;0;0
+turn64;34;AGENT;Ah, alright. What did you do between half past eight and ten?;event7;;;;;;
+turn65;35;Kofi;my first shift;event7;1;3;0;0;0;0
+turn66;36;AGENT;What time did your shift start, and where were you?;event7,event8;;;;;;
+turn67;37;Kofi;bus line 24. There were a lot of passengers.;event7,event8;1;3;0;0;0;0
+turn68;38;AGENT;What time did your shift start, and where were you?;event7;;;;;;
+turn69;39;Kofi;The shift started to call;event7;0;0;0;0;0;0
+turn70;40;AGENT;Sounds good. What time did the bus start, and how long did it take?;event8;;;;;;
+turn71;41;Kofi;and I was in the bus. Bust number for 12 I'm the driver, you know?;event8;0;0;0;0;0;0
+turn72;42;AGENT;What time did the bus start, and how long did it take?;event8;;;;;;
+turn73;43;Kofi;So the bus started at;event8;0;1;0;0;0;0
+turn18;44;AGENT;Okay! When did it start, and how long did you wait with the boy?;event9;;;;;;
+turn19;45;Kofi;and I kept the boil until his mother arrived.;event9;0;1;0;0;0;0
+turn20;46;AGENT;When did it start, and how long did you wait with the boy?;event9;;;;;;
+turn21;47;Kofi;I started a quarter to 12. and I had to wait.;event9;0;1;0;0;0;0
+turn22;48;AGENT;Nice. What time did it start, and how long did meeting the young boy take?;event10;;;;;;
+turn23;49;Kofi;It started at a quarter to 12 And at last it;event10;0;1;0;0;0;0
+turn38;50;AGENT;Oh nice. I see three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting. What was happening here, and when was it?;event11;;;;;;
+turn39;51;Kofi;This was after lunch.;event11;1;2;1;1;1.0;1.0
+turn40;52;AGENT;What time did it start, and where were we?;event11;;;;;;
+turn41;53;Kofi;sitting there with Dennis, the mechanic, Priya, we were talking about talking about the incident;event11;0;0;0;0;0;0
+turn42;54;AGENT;What time did lunch start, and where were you?;event11;;;;;;
+turn43;55;Kofi;at 12:30 I was there in the canteen I had to;event11;0;2;0;0;1.833;1.833
+turn44;56;AGENT;Alright, thanks! What did you do between half past eight and quarter to twelve?;event12;;;;;;
+turn45;57;Kofi;and Dennis was sitting with me;event12;1;2;0;0;0;0
+turn46;58;AGENT;When did you start meeting Dennis, and how long did it take?;event12;;;;;;
+turn47;59;Kofi;I met Dennis at 12:30;event12;0;3;0;0;0;0
+turn48;60;AGENT;Cool. What did you do between quarter past six and half past eight?;event13;;;;;;
+turn49;61;Kofi;The lunch was 30 minutes coffee together for 10;event13;1;2;0;0;0;0
+turn50;62;AGENT;What time did the coffee start, and where were we?;event13;;;;;;
+turn51;63;Kofi;The coffee started;event13;0;1;0;0;0;0
+turn52;64;AGENT;What time did the coffee start, and where were you?;event13;;;;;;
+turn53;65;Kofi;and we were in the canteen. that in the that I sent you;event13;0;0;0;0;0;0

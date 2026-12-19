@@ -1,0 +1,913 @@
+{
+  "event1": {
+    "event_type": "leisure",
+    "event_label": "wake up",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "alarm clock"
+    ],
+    "description": "woke up at 07:10",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "In the morning, I woke up at 07:10 with my husband Erik, and we used the alarm clock. After that, I walked the dog Max for 25 minutes. Then, I had breakfast with Erik for 20 minutes. After breakfast, I drank coffee alone for 15 minutes."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:10",
+      "ten past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "husband Erik"
+    ],
+    "with_whom": [
+      "husband Erik"
+    ]
+  },
+  "event2": {
+    "event_type": "pet_care",
+    "event_label": "walk the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "Max"
+    ],
+    "description": "walked the dog Max for 25 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "In the morning, I woke up at 07:10 with my husband Erik, and we used the alarm clock. After that, I walked the dog Max for 25 minutes. Then, I had breakfast with Erik for 20 minutes. After breakfast, I drank coffee alone for 15 minutes."
+      }
+    ],
+    "where": [
+      "park near her house",
+      "park",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:35",
+      "twenty-five to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "leash"
+    ],
+    "with_whom": [
+      "Max"
+    ]
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "food"
+    ],
+    "description": "had breakfast with Erik for 20 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "In the morning, I woke up at 07:10 with my husband Erik, and we used the alarm clock. After that, I walked the dog Max for 25 minutes. Then, I had breakfast with Erik for 20 minutes. After breakfast, I drank coffee alone for 15 minutes."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:55",
+      "five to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "table",
+      "fork",
+      "knife",
+      "spoon"
+    ],
+    "with_whom": [
+      "husband Erik"
+    ]
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "drink coffee",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee alone for 15 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "In the morning, I woke up at 07:10 with my husband Erik, and we used the alarm clock. After that, I walked the dog Max for 25 minutes. Then, I had breakfast with Erik for 20 minutes. After breakfast, I drank coffee alone for 15 minutes."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:10",
+      "ten past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "coffee mug"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "translated",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "translation"
+    ],
+    "description": "translated for 120 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "leisure",
+    "event_label": "drank coffee",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee with Joke for 20 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "14:20",
+      "twenty past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "coffee machine"
+    ],
+    "with_whom": [
+      "Joke"
+    ]
+  },
+  "event7": {
+    "event_type": "leisure",
+    "event_label": "checked social media",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "social media"
+    ],
+    "description": "checked social media for 10 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "14:30",
+      "half past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "work",
+    "event_label": "translated",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "translation"
+    ],
+    "description": "translated for 100 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "15:30",
+      "half past three",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 100,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "pet_care",
+    "event_label": "walked the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "dog"
+    ],
+    "description": "walked the dog for 45 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "park near her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "16:15",
+      "quarter past four",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "lunch"
+    ],
+    "description": "had lunch alone for 25 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "16:40",
+      "twenty to five",
+      "5 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 25,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "leisure",
+    "event_label": "checked social media",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "social media"
+    ],
+    "description": "checked social media for 20 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event12": {
+    "event_type": "leisure",
+    "event_label": "revised translation",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "translation"
+    ],
+    "description": "revised translation for 90 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "17:20",
+      "twenty past five",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 90,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event13": {
+    "event_type": "shopping",
+    "event_label": "grocery shopping",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "groceries"
+    ],
+    "description": "went grocery shopping for 30 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "grocery store near her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "18:10",
+      "ten past six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event14": {
+    "event_type": "pet_care",
+    "event_label": "walked the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "dog"
+    ],
+    "description": "walked the dog for 30 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "park near her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "18:40",
+      "twenty to seven",
+      "7 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "meal",
+    "event_label": "cooked dinner",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "dinner"
+    ],
+    "description": "cooked dinner with Erik for 45 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "19:25",
+      "twenty-five past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "cooking utensils"
+    ],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "event16": {
+    "event_type": "meal",
+    "event_label": "had dinner",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "dinner"
+    ],
+    "description": "had dinner together for 4 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, I translated for 120 minutes. Then, I drank coffee with my neighbor Joke for 20 minutes. After that, I checked social media for 10 minutes. I translated again for 100 minutes. Then, I walked the dog for 45 minutes. I had lunch alone for 25 minutes. I received a printed copy of the book 'De stille zee' and checked social media for 20 minutes. I revised the translation for 90 minutes. I went grocery shopping for 30 minutes. Then, I walked the dog for 30 minutes. I cooked dinner with Erik for 45 minutes, and we had dinner together for 4"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "her house",
+      "Nijmegen",
+      "Europe"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 4,
+    "with_what": [],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "event17": {
+    "event_type": "leisure",
+    "event_label": "read a book",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "book",
+      "printed copy",
+      "De stille zee"
+    ],
+    "description": "read a printed copy of 'De stille zee' with her dog Max",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "What did you do in the evening?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "In the evening, I read a printed copy of 'De stille zee' with my dog Max for 90 minutes. Then, I checked congratulation messages on my mobile phone with Erik for 15 minutes."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "I live in Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "20:00",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 90,
+    "with_what": [
+      "Max"
+    ],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "event18": {
+    "event_type": "social",
+    "event_label": "check congratulation messages",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "mobile phone",
+      "congratulation messages"
+    ],
+    "description": "checked congratulation messages on her mobile phone with Erik",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "What did you do in the evening?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "In the evening, I read a printed copy of 'De stille zee' with my dog Max for 90 minutes. Then, I checked congratulation messages on my mobile phone with Erik for 15 minutes."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "I live in Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "20:15",
+      "quarter past eight",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": [
+      "Erik"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marieke",
+      "name": "Marieke",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Marieke"
+        }
+      ]
+    },
+    {
+      "entity_id": "erik",
+      "name": "Erik",
+      "type": "person",
+      "description": "Marieke's husband",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "husband Erik"
+        },
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "husband Erik"
+        },
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "Erik"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "Erik"
+        }
+      ]
+    },
+    {
+      "entity_id": "max",
+      "name": "Max",
+      "type": "animal",
+      "description": "Marieke's pet",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "Max"
+        }
+      ]
+    },
+    {
+      "entity_id": "joke",
+      "name": "Joke",
+      "type": "person",
+      "description": "Marieke's colleague",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "Joke"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Marieke"
+    ],
+    "what": [],
+    "description": "woke up and got dressed",
+    "human_turn": [
+      {
+        "turn_id": 1,
+        "utterance": "I got up at seven and got dressed; Erik was still in bed."
+      }
+    ],
+    "where": [
+      "bedroom of her house in Nijmegen",
+      "bedroom",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm clock"
+    ],
+    "with_whom": [
+      "her husband Erik"
+    ]
+  },
+  "event2": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [],
+    "description": "took the dog for a short morning walk around the block",
+    "human_turn": [
+      {
+        "turn_id": 2,
+        "utterance": "Then I took Max out for a short walk around the block, about twenty-five minutes."
+      }
+    ],
+    "where": [
+      "streets around her house",
+      "her neighbourhood",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:10",
+      "ten past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 25,
+    "with_what": [
+      "leash",
+      "poop bags"
+    ],
+    "with_whom": [
+      "her dog Max"
+    ]
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "muesli",
+      "orange juice"
+    ],
+    "description": "ate muesli and drank orange juice",
+    "human_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Breakfast was muesli and a glass of orange juice, with Erik at the kitchen table."
+      }
+    ],
+    "where": [
+      "kitchen table",
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:40",
+      "twenty to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bowl",
+      "spoon",
+      "glass"
+    ],
+    "with_whom": [
+      "her husband Erik"
+    ]
+  },
+  "event4": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank her first coffee while reading her emails",
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "Around five past eight I had my first coffee in my home office while I went through my emails."
+      }
+    ],
+    "where": [
+      "home office",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:05",
+      "five past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "espresso machine",
+      "mug",
+      "laptop"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "translating",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "chapter 12 of a Spanish novel"
+    ],
+    "description": "translated a chapter of a Spanish novel into Dutch",
+    "human_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Then I started working. I'm translating a Spanish novel into Dutch, and I did two hours on chapter twelve."
+      }
+    ],
+    "where": [
+      "home office",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:20",
+      "twenty past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [
+      "laptop",
+      "dictionary"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Marieke"
+    ],
+    "what": "<PHOTO>",
+    "description": "had coffee with the neighbour who dropped by to return a dish",
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "At twenty past ten our neighbour Joke dropped by to return a dish, so we had coffee together in the kitchen. Joke took this selfie of us, with Max under the table."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:20",
+      "twenty past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": "<PHOTO>",
+    "with_whom": [
+      "neighbour Joke"
+    ],
+    "photo": {
+      "file": "photos/generated/day6_marieke_event6.png",
+      "note": "Photo taken at the kitchen table while the two women drink coffee; the dog lies under the table",
+      "fills": [
+        "what",
+        "with_what"
+      ],
+      "gold": {
+        "what": [
+          "coffee",
+          "biscuits"
+        ],
+        "with_what": [
+          "mugs",
+          "coffee pot"
+        ]
+      },
+      "people_in_photo": [
+        {
+          "name": "Marieke",
+          "role": "the narrator",
+          "position": "left",
+          "appearance": "woman of 52 with short grey-blond hair, red cardigan"
+        },
+        {
+          "name": "Joke",
+          "role": "neighbour",
+          "position": "right",
+          "appearance": "woman of 70 with white curly hair, light-blue blouse"
+        },
+        {
+          "name": "Max",
+          "role": "dog",
+          "position": "under the table",
+          "appearance": "black-and-white border collie"
+        }
+      ]
+    }
+  },
+  "event7": {
+    "event_type": "communication",
+    "event_label": "checking social media",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "Instagram posts",
+      "messages"
+    ],
+    "description": "scrolled Instagram and answered a few messages",
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "After she left I scrolled through Instagram for ten minutes and answered some messages."
+      }
+    ],
+    "where": [
+      "home office",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:40",
+      "twenty to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "work",
+    "event_label": "translating",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "chapter 12 of a Spanish novel"
+    ],
+    "description": "continued translating the same chapter",
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "Then back to chapter twelve until half past twelve."
+      }
+    ],
+    "where": [
+      "home office",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:50",
+      "ten to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 100,
+    "with_what": [
+      "laptop",
+      "dictionary"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [],
+    "description": "took the dog for a long walk in the park and threw the ball",
+    "human_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "At lunchtime I took Max to the Goffertpark for a long walk and threw his ball for him."
+      }
+    ],
+    "where": [
+      "Goffertpark, Nijmegen",
+      "Goffertpark",
+      "park",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:30",
+      "half past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "leash",
+      "tennis ball"
+    ],
+    "with_whom": [
+      "her dog Max"
+    ]
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "tomato soup",
+      "bread",
+      "cheese"
+    ],
+    "description": "ate soup and a cheese sandwich",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Lunch was tomato soup and a cheese sandwich, on my own in the kitchen."
+      }
+    ],
+    "where": [
+      "kitchen table",
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:15",
+      "quarter past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 25,
+    "with_what": [
+      "bowl",
+      "plate"
+    ],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "special",
+    "event_label": "receiving her first printed translation",
+    "who": [
+      "Marieke"
+    ],
+    "what": "<PHOTO>",
+    "description": "the postman delivered a box with the first printed copies of the novel she translated, with her name on the title page",
+    "human_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "And then the best moment of the day: the postman rang with a box from the publisher! Look, here's a photo of what was inside."
+      }
+    ],
+    "where": [
+      "front door and living room",
+      "living room",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:45",
+      "quarter to two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": "<PHOTO>",
+    "with_whom": [
+      "the postman"
+    ],
+    "photo": {
+      "file": "photos/generated/day6_marieke_event11.png",
+      "note": "Photo Marieke took of the opened box on the living-room table; the book covers with the title 'De stille zee' and the translator's name are clearly visible",
+      "fills": [
+        "what",
+        "with_what"
+      ],
+      "gold": {
+        "what": [
+          "printed copies of the novel 'De stille zee'"
+        ],
+        "with_what": [
+          "box cutter"
+        ]
+      }
+    }
+  },
+  "event12": {
+    "event_type": "communication",
+    "event_label": "checking social media",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "photo of the book",
+      "reactions"
+    ],
+    "description": "posted a photo of the book on Instagram and read the reactions",
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Of course I posted a picture on Instagram right away and spent twenty minutes reading the reactions."
+      }
+    ],
+    "where": [
+      "living room",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:05",
+      "five past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": []
+  },
+  "event13": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "coffee",
+      "chocolate"
+    ],
+    "description": "made another coffee and ate a piece of chocolate to celebrate",
+    "human_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "I made myself another coffee and had a piece of chocolate to celebrate."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:30",
+      "half past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "espresso machine",
+      "mug"
+    ],
+    "with_whom": []
+  },
+  "event14": {
+    "event_type": "work",
+    "event_label": "revising the translation",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "translation of chapter 12"
+    ],
+    "description": "read through and corrected the translated chapter",
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "Then I revised the chapter I translated this morning, for an hour and a half."
+      }
+    ],
+    "where": [
+      "home office",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:40",
+      "twenty to three",
+      "3 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 90,
+    "with_what": [
+      "laptop"
+    ],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "shopping",
+    "event_label": "grocery shopping",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "vegetables",
+      "chicken",
+      "flowers"
+    ],
+    "description": "bought food for dinner and a bunch of tulips",
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Around quarter past four I went to the supermarket for chicken and vegetables, and I bought tulips."
+      }
+    ],
+    "where": [
+      "supermarket in the neighbourhood",
+      "supermarket",
+      "her neighbourhood",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:15",
+      "quarter past four",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "bicycle bags",
+      "debit card"
+    ],
+    "with_whom": []
+  },
+  "event16": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Marieke"
+    ],
+    "what": [],
+    "description": "took the dog for an evening walk along the river",
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "At five Erik and I took Max for a walk along the Waalkade."
+      }
+    ],
+    "where": [
+      "Waalkade, Nijmegen",
+      "Waalkade",
+      "river Waal",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "leash",
+      "poop bags"
+    ],
+    "with_whom": [
+      "her dog Max",
+      "her husband Erik"
+    ]
+  },
+  "event17": {
+    "event_type": "household",
+    "event_label": "cooking dinner",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "chicken",
+      "vegetables",
+      "rice"
+    ],
+    "description": "cooked a chicken curry",
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "We cooked a chicken curry together."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "17:45",
+      "quarter to six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "wok",
+      "rice cooker"
+    ],
+    "with_whom": [
+      "her husband Erik"
+    ]
+  },
+  "event18": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "chicken curry",
+      "rice",
+      "red wine"
+    ],
+    "description": "ate dinner and toasted to the book",
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "Dinner was the curry with rice and a glass of red wine; we toasted to the book."
+      }
+    ],
+    "where": [
+      "dining table",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:30",
+      "half past six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "plates",
+      "cutlery",
+      "wine glasses"
+    ],
+    "with_whom": [
+      "her husband Erik"
+    ]
+  },
+  "event19": {
+    "event_type": "leisure",
+    "event_label": "reading",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "printed copy of 'De stille zee'"
+    ],
+    "description": "read her own translation in print on the sofa",
+    "human_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "After dinner I read my own translation in print on the sofa, with Max next to me."
+      }
+    ],
+    "where": [
+      "living room",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:30",
+      "half past seven",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 90,
+    "with_what": [
+      "reading lamp"
+    ],
+    "with_whom": [
+      "her dog Max"
+    ]
+  },
+  "event20": {
+    "event_type": "communication",
+    "event_label": "checking social media",
+    "who": [
+      "Marieke"
+    ],
+    "what": [
+      "congratulation messages"
+    ],
+    "description": "read congratulations from colleagues and friends before going to sleep",
+    "human_turn": [
+      {
+        "turn_id": 20,
+        "utterance": "Before sleeping I read all the congratulations from colleagues and friends on my phone."
+      }
+    ],
+    "where": [
+      "in bed",
+      "bedroom",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:30",
+      "half past nine",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "mobile phone"
+    ],
+    "with_whom": [
+      "her husband Erik"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marieke",
+      "name": "Marieke",
+      "type": "person",
+      "description": "the narrator, a translator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Marieke"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Marieke"
+        }
+      ]
+    },
+    {
+      "entity_id": "erik",
+      "name": "Erik",
+      "type": "person",
+      "description": "Marieke's husband",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "her husband Erik"
+        },
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "her husband Erik"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "her husband Erik"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "her husband Erik"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "her husband Erik"
+        },
+        {
+          "event": "event20",
+          "field": "with_whom",
+          "mention": "her husband Erik"
+        }
+      ]
+    },
+    {
+      "entity_id": "max",
+      "name": "Max",
+      "type": "animal",
+      "description": "Marieke's dog",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "her dog Max"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "her dog Max"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "her dog Max"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "her dog Max"
+        }
+      ]
+    },
+    {
+      "entity_id": "joke",
+      "name": "Joke",
+      "type": "person",
+      "description": "Marieke's neighbour",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "neighbour Joke"
+        }
+      ]
+    },
+    {
+      "entity_id": "postman",
+      "name": "the postman",
+      "type": "person",
+      "description": "the postman who delivered the books",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "the postman"
+        }
+      ]
+    }
+  ]
+}

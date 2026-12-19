@@ -1,0 +1,75 @@
+Scenario;Turn;Speaker;Response;dialogue_act;da_confidence;da_score
+9ef05cde-34f0-4882-8349-94ac42dd00f4;e377eb60-5027-424e-9927-0520ec9818fa;LEOLANI;Nice to see you! Do you want to talk to me?;command;0.9103549718856812;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;c6a86538-d11e-4cdd-999e-0bfb0d3e97d7;SPEAKER;yes;pos_answer;0.5825635194778442;4
+9ef05cde-34f0-4882-8349-94ac42dd00f4;55dcb494-97f2-44d8-83db-507895ef8ac3;LEOLANI;Hi! I'd love to hear about your day. What's your name, and should I say he, she or they?;open_question_factual;0.510302722454071;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;e4584cbb-3c57-5d98-ab1f-d1728a5bf019;SPEAKER;My name is Yan. and my pronoun is he;statement;0.5640024542808533;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;43d7b10a-7ecd-4619-b0ca-1cedea516054;LEOLANI;Nice to meet you, Yan! And which town and country do you live in?;open_question_factual;0.5243038535118103;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;1a5fdc31-6ffe-5481-92cb-da964420e9d6;SPEAKER;I live in Alkmaar in the Netherlands.;statement;0.6483137607574463;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;21f85715-5359-4043-98c3-7e111a94d121;LEOLANI;What time did your day start, and what was the first thing you did?;open_question_factual;0.7781625390052795;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;0135da1f-b7d6-563e-b2a9-4c7dcbf05434;SPEAKER;Yeah, I woke up at 6:30 with my wife.;statement;0.8742018938064575;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;1b29bd46-c54f-43c3-ba9e-28252f5d1325;LEOLANI;Okay! What did you do after waking up?;open_question_factual;0.5670211911201477;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;e2fb88e5-ada3-4d32-9156-74e27f8c1a5e;LEOLANI;Oh, a photo! Let's talk about that first. I see a large bird of prey, likely an eagle, is captured mid-flight as it dives into water to catch a fish, with sandy dunes and grassy vegetation in the background. What was happening here, and when was it?;statement;0.40428152680397034;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;b63a9282-20a9-5e9b-8291-df505450206e;SPEAKER;Yeah, it was in the morning I went to Bergen next to the And then I was birdwatching with my friend Han And then we captured white-tailed eagle fishing;statement;0.853546142578125;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;d88999d5-a477-4dc1-8ed0-7f6752c60b10;LEOLANI;What time did birdwatching start, and how long did it take?;statement;0.7508456707000732;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;bc0c01b9-afec-58d0-8d1d-46ae72934de2;SPEAKER;Yeah, I was bird watching from 9:00 a.m. am and And then we saw the email. 10:30;statement;0.7430619597434998;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;79b8d4f6-cd67-4051-97ed-d489cc46e1a7;LEOLANI;Nice. How long did seeing the email take, and what was it about?;open_question_factual;0.18961606919765472;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;13eadb66-9c9f-5b17-9da2-ff66961c56a9;SPEAKER;It was not an email, it was an e-mail. Eagle.;statement;0.43680915236473083;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;3ad65e8c-b99a-45a8-864e-4599d8dde747;LEOLANI;How long did the bird watching last, and what was that email about?;open_question_factual;0.7412875890731812;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;4b590eac-f40b-5d4d-bca1-d13275772173;SPEAKER;Yeah, the bird watching was from 9 a.m. till 11 a.m.;statement;0.8454532027244568;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;78c6ca03-a312-4b71-9e18-a08a829d3270;LEOLANI;Ah, alright. What did you do between half past six and nine?;open_question_factual;0.2086135596036911;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;e267bcdb-541d-54f7-a137-2d700e13d794;SPEAKER;"yeah then I walked
+ my dog after waking up my dog Bruno. walking around the canal";statement;0.9213593006134033;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;bf89c87b-af2f-5c46-a40a-7057b11443f2;SPEAKER;"we return home. and I had a nice with my wife
+ in our neighborhood";statement;0.9727597236633301;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;b9c62b6b-59ac-51ba-88aa-7185a132a813;SPEAKER;new espresso machine And then we had breakfast.;statement;0.9602892994880676;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;d9711e3d-85ad-4164-aeca-9cd9f4dd268e;LEOLANI;Sounds good. When did your nice time start, and how long did it take?;open_question_factual;0.4166471064090729;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;ee9b6ed2-0604-507c-8574-f2c8f8ba1594;SPEAKER;Well, breakfast;abandon;0.4810728132724762;-5
+9ef05cde-34f0-4882-8349-94ac42dd00f4;0a8c7836-4e4f-5d32-acb7-8f7816f8e416;SPEAKER;started at around 7:30.;statement;0.8921226859092712;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;d24687ee-a77b-426b-85ce-4af8cc85055a;LEOLANI;Oh nice. What time did breakfast start, and where were we?;open_question_factual;0.7969006299972534;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;04667643-177e-5d4e-98b7-4cb005773178;SPEAKER;Breakfast started at 7:30am was at my kitchen table with;statement;0.8478736281394958;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;e0db414f-71d1-53dd-b3d8-d6a52fb3871b;SPEAKER;We had pancakes. with blueberries for breakfast.;statement;0.9566632509231567;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;12c5f5d7-002d-4f65-81a1-ae24a246b1ff;LEOLANI;Where were you during the activity that started at around 7:30?;open_question_factual;0.4471611976623535;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;5d3378d1-6111-5e7a-9441-eaf1e86c92a2;SPEAKER;There was breakfast. was in my kitchen.;statement;0.9479930996894836;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;39bdbf89-ba87-4ad5-8fd4-6948bba198d5;LEOLANI;Cool. What did you do between nine and half past ten?;open_question_factual;0.4254014492034912;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;9b2346a6-d832-521d-8acb-98f4bc223c3a;SPEAKER;"Between nine and half past ten essentially Actually, I was with my dog
+ uh";statement;0.906437337398529;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;9284f01b-ca6d-491b-a512-0cf8cea0f10f;LEOLANI;What time did you start walking, and where were you?;open_question_factual;0.7335062623023987;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;5d9aa139-acd7-5d70-972e-3bfba7587568;SPEAKER;"I met my
+ friend Hans
+ we were doing bird watching.";statement;0.9663190841674805;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;484c1367-2252-5d02-9371-f2a2c22480cb;SPEAKER;I was by the;statement;0.9608070254325867;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;4bf9aaed-201d-5209-9d65-4c80a364989c;SPEAKER;dunes, sand dunes in Bergen And then I started;statement;0.91793292760849;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;fb750d9e-f637-579b-b8ef-f567236bb0f7;SPEAKER;around 9:00.;statement;0.7708757519721985;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;5e4e2e86-18fa-4300-a89d-2b144248f4c7;LEOLANI;What time did the activity start and how long did it take?;open_question_factual;0.7928344011306763;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;c19a910a-592a-538e-8a1c-274d17d6fe16;SPEAKER;Walking in the dunes bird watching;statement;0.8782312273979187;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;6f798947-9df3-59a6-a283-4cd25fbdd591;SPEAKER;started at 9:00 and ended around 11:00. After that I will went to have and apple pie with my friend Hans. see the picture I just sent you.;statement;0.9668813943862915;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;ae2093f7-1b4b-4d63-a691-b748a90dd791;LEOLANI;Ah, alright. How long did it take, and who were you bird watching with?;open_question_factual;0.692837655544281;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;a191f75b-6c99-5639-baa9-61757e470113;SPEAKER;I was bird watching with Hans and Brie Bruno, my dog.;statement;0.41345521807670593;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;69235644-8397-57a8-8488-6e6757916785;SPEAKER;It lasted two hours.;statement;0.9350662231445312;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;7a9ac33c-8643-40c1-90f6-1d1d80d41bc2;LEOLANI;When did it start, and where were we?;open_question_factual;0.8420013785362244;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;2eec1cca-cba7-5c81-9920-6a3a1f4bd6fd;SPEAKER;It started at;statement;0.8949890732765198;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;f48e6fb7-0ee6-5420-8efd-32f2515ada58;SPEAKER;"It started at 9:00 and it lasted for two hours.
+ We were in the sand";statement;0.8440587520599365;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;2e85f0c1-cdfa-5f4a-a691-657a83574bbd;SPEAKER;dunes in Bergen After this, I went back home to have lunch with my wife.;statement;0.9656516313552856;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;2e2ac858-298a-480c-ab0a-ffbb8cbed9ef;LEOLANI;What time did the dunes in Bergen activity start, and how long did it take?;statement;0.5973417162895203;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;be7442c1-5dcf-5c1d-b26b-98c832443bf9;SPEAKER;and the cheese and bread?;statement;0.7295479774475098;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;cd976ae4-8146-58ec-831d-e80b3e7c9c9b;SPEAKER;"Dune started at 9 a.m.
+ And he.";statement;0.9169902205467224;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;6eae14bd-b0cf-5232-8fc9-bd3533e57992;SPEAKER;for 120 minutes.;statement;0.938995361328125;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;f9d3112f-5b60-5e83-a189-cfb43ae7fac2;SPEAKER;After lunch, Bruno When I had a nap in my;statement;0.8764122724533081;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;b1d14871-bf03-4413-8b77-290fa309818e;LEOLANI;When did you have cheese and bread, and where were you?;open_question_factual;0.6333749890327454;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;36d9043b-da81-5e53-b1d3-7902501e83e0;SPEAKER;I was at home in my kitchen and I had it at 1pm;statement;0.9193503856658936;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;50ab7f96-56e8-47b6-9ae4-e76aa8acab53;LEOLANI;Okay! What time did your nap start, and how long did it last?;open_question_factual;0.645458996295929;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;c9fe6ad0-ce48-5fa1-a007-9af69cacef67;SPEAKER;My nap started at 1:30 p.m. and it lasted for 40 minutes.;statement;0.8978109955787659;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;b4d361e2-0443-5382-9e2f-662a014dcdb1;SPEAKER;I was in my living room.;statement;0.9541741609573364;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;292879e7-9c1f-4b19-b7a3-7b69476a2bac;LEOLANI;When did it start in your living room, and how long did it take?;open_question_factual;0.8091647028923035;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;c8c11d00-841b-5607-86db-94d8f9a3ed34;SPEAKER;Yeah, my nap started at 1.30 p.m. and it lasted for forty five;statement;0.7956204414367676;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;9e730cf8-d467-5e4c-bde4-f6cbffadc2cc;SPEAKER;After my nap, I went I went to the garden and read: the rest of the news;statement;0.9650465250015259;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;e5364c90-40e1-4700-836a-2776788ae44d;LEOLANI;Ah, alright. What time did your reading start, and how long did it take?;open_question_factual;0.49830904603004456;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;1109370f-9a91-5241-8215-dc315554e831;SPEAKER;It started at 2:15 and it ended at 3 p.m.;open_question_factual;0.3686942756175995;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;2b9a7d0c-c185-4b9e-ac68-75c5d9eedf59;LEOLANI;What time did reading start and how long did it take?;open_question_factual;0.5151164531707764;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;80694522-2572-5fe1-acb8-fbfed5a7f681;SPEAKER;The same, 2:15 pm until 3 p.m. I am.;statement;0.9541202187538147;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;3a93c945-bd05-510f-8710-8777a35f4900;SPEAKER;Then after reading my My wife, Elsa. arrived with our grandkids. mace and we had cookies in the garden together.;statement;0.977117657661438;0
+9ef05cde-34f0-4882-8349-94ac42dd00f4;4a83be4d-f20c-4748-a995-8d3be54b1b0f;LEOLANI;Oh nice. How long did the activity take, and who were you with?;open_question_factual;0.688971996307373;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;97d594ab-c0b5-5832-88b7-627e8a0fdc50;SPEAKER;Yeah, it was a about one hour;open_question_factual;0.5240367650985718;3
+9ef05cde-34f0-4882-8349-94ac42dd00f4;8fb52450-9076-4d77-a166-76ce296a87a1;LEOLANI;Have a nice day;command;0.23026339709758759;0

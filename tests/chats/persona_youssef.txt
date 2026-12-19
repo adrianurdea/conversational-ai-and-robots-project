@@ -1,0 +1,20 @@
+# Persona test: Youssef, a baker (example day day5_youssef_baker). A day that starts at half past three in the
+# night: tests am/pm. Short answers. Two photos at the start.
+GOLD day5_youssef_baker
+Youssef. He/him.
+PHOTO: bakery | A baker holds a sourdough loaf next to a jar of starter while a TV camera and a microphone film him.
+PHOTO: dining room | A family eats chicken tagine with couscous and bread at a dining table.
+Haarlem, the Netherlands.
+That's the TV crew at my bakery, they came at half past nine and filmed for an hour and a half. Linda took the photo.
+Family dinner at six, with my wife Samira, my daughter Amira and my son Adam. Tagine.
+I woke up at half past three, my wife Samira was asleep. Quick breakfast at twenty to four in the kitchen, tea.
+At five to four I drove to the bakery in the van, ten minutes. From five past four I made the dough with my assistant Kevin, an hour and a quarter.
+At twenty past five we baked the bread in the deck oven, one and a half hours. Then pastries from ten to seven, one hour, alone.
+At ten to eight I opened the shop with Linda, and from ten past eight we served the customers until half past nine.
+At five past eleven a late breakfast with Kevin in the office, and at twenty-five past eleven I ordered supplies on the phone with the sales rep.
+At twelve I delivered bread in the van to restaurants and the care home, an hour. At ten past one Kevin and I cleaned the workshop.
+At two I drove home and slept from twenty past two for two hours.
+At twenty to five I helped Amira with her history homework in the living room.
+At seven we watched me on TV with the whole family, and at half past seven I read the messages from friends and customers on my phone, for half an hour.
+I went to sleep at half past eight.
+That's all.

@@ -1,0 +1,483 @@
+{
+  "gold": "../data/live_gold/day6_marieke_translator.json",
+  "system": "../conversations/2026-12-09_1550_marike_group1_v0.5.5/day.json",
+  "event_threshold": 0.55,
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "modes": {
+    "exact": {
+      "events": {
+        "tp": 9.0,
+        "fp": 9.0,
+        "fn": 11.0,
+        "tn": null,
+        "precision": 0.5,
+        "recall": 0.45,
+        "f1": 0.474
+      },
+      "roles": {
+        "total": {
+          "tp": 50.0,
+          "fp": 55.0,
+          "fn": 77.0,
+          "tn": 3.0,
+          "precision": 0.476,
+          "recall": 0.394,
+          "f1": 0.431
+        },
+        "who": {
+          "tp": 9.0,
+          "fp": 9.0,
+          "fn": 11.0,
+          "tn": 0.0,
+          "precision": 0.5,
+          "recall": 0.45,
+          "f1": 0.474
+        },
+        "what": {
+          "tp": 8.0,
+          "fp": 10.0,
+          "fn": 8.0,
+          "tn": 0.0,
+          "precision": 0.444,
+          "recall": 0.5,
+          "f1": 0.471
+        },
+        "with_what": {
+          "tp": 3.0,
+          "fp": 4.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.429,
+          "recall": 0.15,
+          "f1": 0.222
+        },
+        "with_whom": {
+          "tp": 4.0,
+          "fp": 6.0,
+          "fn": 7.0,
+          "tn": 3.0,
+          "precision": 0.4,
+          "recall": 0.364,
+          "f1": 0.381
+        },
+        "where": {
+          "tp": 8.0,
+          "fp": 9.0,
+          "fn": 12.0,
+          "tn": 0.0,
+          "precision": 0.471,
+          "recall": 0.4,
+          "f1": 0.432
+        },
+        "when": {
+          "tp": 9.0,
+          "fp": 9.0,
+          "fn": 11.0,
+          "tn": 0.0,
+          "precision": 0.5,
+          "recall": 0.45,
+          "f1": 0.474
+        },
+        "how_long": {
+          "tp": 9.0,
+          "fp": 8.0,
+          "fn": 11.0,
+          "tn": 0.0,
+          "precision": 0.529,
+          "recall": 0.45,
+          "f1": 0.486
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 29.467,
+          "fp": 99.533,
+          "fn": 127.533,
+          "tn": null,
+          "precision": 0.228,
+          "recall": 0.188,
+          "f1": 0.206
+        },
+        "who": {
+          "tp": 0.0,
+          "fp": 18.0,
+          "fn": 20.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 40.0,
+          "fn": 27.0,
+          "tn": null,
+          "precision": 0.048,
+          "recall": 0.069,
+          "f1": 0.056
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 7.0,
+          "fn": 36.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 4.0,
+          "fp": 6.0,
+          "fn": 8.0,
+          "tn": null,
+          "precision": 0.4,
+          "recall": 0.333,
+          "f1": 0.364
+        },
+        "where": {
+          "tp": 6.467,
+          "fp": 10.533,
+          "fn": 13.533,
+          "tn": null,
+          "precision": 0.38,
+          "recall": 0.323,
+          "f1": 0.35
+        },
+        "when": {
+          "tp": 9.0,
+          "fp": 9.0,
+          "fn": 11.0,
+          "tn": null,
+          "precision": 0.5,
+          "recall": 0.45,
+          "f1": 0.474
+        },
+        "how_long": {
+          "tp": 8.0,
+          "fp": 9.0,
+          "fn": 12.0,
+          "tn": null,
+          "precision": 0.471,
+          "recall": 0.4,
+          "f1": 0.432
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event1",
+          "system": "event1",
+          "similarity": 1.0,
+          "gold_label": "waking up",
+          "system_label": "waking up",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what: ['waking up', 'woke up', 'alarm', 'snoozing', 'getting up'] is not in the GOLD; with_what: missing, GOLD ['alarm clock']; with_whom: missing, GOLD ['her husband Erik']; where 0.67: the best match is 'her house', GOLD value 3 of 6, which scores 4/6, the most specific GOLD value is 'bedroom of her house in Nijmegen'"
+        },
+        {
+          "gold": "event3",
+          "system": "event3",
+          "similarity": 1.0,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 2 GOLD values matched: collected ['breakfast'], GOLD ['muesli', 'orange juice']; with_what 0.00 of 3 GOLD values matched: collected ['orange juice'], GOLD ['bowl', 'spoon', 'glass']"
+        },
+        {
+          "gold": "event5",
+          "system": "event4",
+          "similarity": 1.0,
+          "gold_label": "translating",
+          "system_label": "translating",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 1 GOLD values matched: collected ['the same chapter of the Spanish novel', 'reactions', 'translating'], GOLD ['chapter 12 of a Spanish novel']; with_what: missing, GOLD ['laptop', 'dictionary']; how_long 0.00: 104 instead of 120 minutes"
+        },
+        {
+          "gold": "event6",
+          "system": "event6",
+          "similarity": 0.75,
+          "gold_label": "drinking coffee",
+          "system_label": "coffee",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'coffee' instead of 'drinking coffee'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 1.00 of 2 GOLD values matched: collected ['coffee and biscuits', 'coffee', 'dish'], GOLD ['coffee', 'biscuits']; with_what 0.00 of 2 GOLD values matched: collected ['Max'], GOLD ['mugs', 'coffee pot']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'kitchen'"
+        },
+        {
+          "gold": "event7",
+          "system": "event9",
+          "similarity": 0.75,
+          "gold_label": "checking social media",
+          "system_label": "answering messages",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'answering messages' instead of 'checking social media'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 1.00 of 2 GOLD values matched: collected ['messages', 'answering messages'], GOLD ['Instagram posts', 'messages']; with_what: missing, GOLD ['mobile phone']"
+        },
+        {
+          "gold": "event14",
+          "system": "event12",
+          "similarity": 0.75,
+          "gold_label": "revising the translation",
+          "system_label": "revise the translation",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'revise the translation' instead of 'revising the translation'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 1 GOLD values matched: collected ['translation', 'revise the translation'], GOLD ['translation of chapter 12']; with_what: missing, GOLD ['laptop']"
+        },
+        {
+          "gold": "event17",
+          "system": "event16",
+          "similarity": 0.75,
+          "gold_label": "cooking dinner",
+          "system_label": "cooking",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'cooking' instead of 'cooking dinner'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 3 GOLD values matched: collected ['cooking dinner'], GOLD ['chicken', 'vegetables', 'rice']; with_what: missing, GOLD ['wok', 'rice cooker']; where: missing, GOLD ['kitchen', 'her house', 'Nijmegen', 'Netherlands', 'Europe']"
+        },
+        {
+          "gold": "event18",
+          "system": "event17",
+          "similarity": 1.0,
+          "gold_label": "dinner",
+          "system_label": "dinner",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 3 GOLD values matched: collected ['dinner'], GOLD ['chicken curry', 'rice', 'red wine']; with_what: missing, GOLD ['plates', 'cutlery', 'wine glasses']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'dining table'"
+        },
+        {
+          "gold": "event19",
+          "system": "event18",
+          "similarity": 0.75,
+          "gold_label": "reading",
+          "system_label": "reading",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'personal_care' instead of 'leisure'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 1 GOLD values matched: collected ['translation'], GOLD [\"printed copy of 'De stille zee'\"]; with_what 0.00 of 1 GOLD values matched: collected ['print'], GOLD ['reading lamp']; with_whom: missing, GOLD ['her dog Max']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'living room'"
+        }
+      ],
+      "entity_alignment": {
+        "erik": "erik",
+        "joke": "joke"
+      }
+    },
+    "jaccard": {
+      "events": {
+        "tp": 9.0,
+        "fp": 9.0,
+        "fn": 11.0,
+        "tn": null,
+        "precision": 0.5,
+        "recall": 0.45,
+        "f1": 0.474
+      },
+      "roles": {
+        "total": {
+          "tp": 50.0,
+          "fp": 55.0,
+          "fn": 77.0,
+          "tn": 3.0,
+          "precision": 0.476,
+          "recall": 0.394,
+          "f1": 0.431
+        },
+        "who": {
+          "tp": 9.0,
+          "fp": 9.0,
+          "fn": 11.0,
+          "tn": 0.0,
+          "precision": 0.5,
+          "recall": 0.45,
+          "f1": 0.474
+        },
+        "what": {
+          "tp": 8.0,
+          "fp": 10.0,
+          "fn": 8.0,
+          "tn": 0.0,
+          "precision": 0.444,
+          "recall": 0.5,
+          "f1": 0.471
+        },
+        "with_what": {
+          "tp": 3.0,
+          "fp": 4.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.429,
+          "recall": 0.15,
+          "f1": 0.222
+        },
+        "with_whom": {
+          "tp": 4.0,
+          "fp": 6.0,
+          "fn": 7.0,
+          "tn": 3.0,
+          "precision": 0.4,
+          "recall": 0.364,
+          "f1": 0.381
+        },
+        "where": {
+          "tp": 8.0,
+          "fp": 9.0,
+          "fn": 12.0,
+          "tn": 0.0,
+          "precision": 0.471,
+          "recall": 0.4,
+          "f1": 0.432
+        },
+        "when": {
+          "tp": 9.0,
+          "fp": 9.0,
+          "fn": 11.0,
+          "tn": 0.0,
+          "precision": 0.5,
+          "recall": 0.45,
+          "f1": 0.474
+        },
+        "how_long": {
+          "tp": 9.0,
+          "fp": 8.0,
+          "fn": 11.0,
+          "tn": 0.0,
+          "precision": 0.529,
+          "recall": 0.45,
+          "f1": 0.486
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 31.767,
+          "fp": 97.233,
+          "fn": 125.233,
+          "tn": null,
+          "precision": 0.246,
+          "recall": 0.202,
+          "f1": 0.222
+        },
+        "who": {
+          "tp": 0.0,
+          "fp": 18.0,
+          "fn": 20.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "what": {
+          "tp": 3.433,
+          "fp": 38.567,
+          "fn": 25.567,
+          "tn": null,
+          "precision": 0.082,
+          "recall": 0.118,
+          "f1": 0.097
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 7.0,
+          "fn": 36.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 4.0,
+          "fp": 6.0,
+          "fn": 8.0,
+          "tn": null,
+          "precision": 0.4,
+          "recall": 0.333,
+          "f1": 0.364
+        },
+        "where": {
+          "tp": 6.467,
+          "fp": 10.533,
+          "fn": 13.533,
+          "tn": null,
+          "precision": 0.38,
+          "recall": 0.323,
+          "f1": 0.35
+        },
+        "when": {
+          "tp": 9.0,
+          "fp": 9.0,
+          "fn": 11.0,
+          "tn": null,
+          "precision": 0.5,
+          "recall": 0.45,
+          "f1": 0.474
+        },
+        "how_long": {
+          "tp": 8.867,
+          "fp": 8.133,
+          "fn": 11.133,
+          "tn": null,
+          "precision": 0.522,
+          "recall": 0.443,
+          "f1": 0.479
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event1",
+          "system": "event1",
+          "similarity": 1.0,
+          "gold_label": "waking up",
+          "system_label": "waking up",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what: ['waking up', 'woke up', 'alarm', 'snoozing', 'getting up'] is not in the GOLD; with_what: missing, GOLD ['alarm clock']; with_whom: missing, GOLD ['her husband Erik']; where 0.67: the best match is 'bedroom of her house' with 'bedroom of her house in Nijmegen', GOLD value 1 of 6, which scores 6/6, the most specific GOLD value is 'bedroom of her house in Nijmegen'"
+        },
+        {
+          "gold": "event3",
+          "system": "event3",
+          "similarity": 1.0,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 2 GOLD values matched: collected ['breakfast'], GOLD ['muesli', 'orange juice']; with_what 0.00 of 3 GOLD values matched: collected ['orange juice'], GOLD ['bowl', 'spoon', 'glass']"
+        },
+        {
+          "gold": "event5",
+          "system": "event4",
+          "similarity": 1.0,
+          "gold_label": "translating",
+          "system_label": "translating",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.60 of 1 GOLD values matched: collected ['the same chapter of the Spanish novel', 'reactions', 'translating'], GOLD ['chapter 12 of a Spanish novel']; with_what: missing, GOLD ['laptop', 'dictionary']; how_long 0.87: 104 instead of 120 minutes"
+        },
+        {
+          "gold": "event6",
+          "system": "event6",
+          "similarity": 0.875,
+          "gold_label": "drinking coffee",
+          "system_label": "coffee",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.50; label: 'coffee' instead of 'drinking coffee'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 1.50 of 2 GOLD values matched: collected ['coffee and biscuits', 'coffee', 'dish'], GOLD ['coffee', 'biscuits']; with_what 0.00 of 2 GOLD values matched: collected ['Max'], GOLD ['mugs', 'coffee pot']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'kitchen'"
+        },
+        {
+          "gold": "event7",
+          "system": "event9",
+          "similarity": 0.75,
+          "gold_label": "checking social media",
+          "system_label": "answering messages",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'answering messages' instead of 'checking social media'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 1.00 of 2 GOLD values matched: collected ['messages', 'answering messages'], GOLD ['Instagram posts', 'messages']; with_what: missing, GOLD ['mobile phone']"
+        },
+        {
+          "gold": "event14",
+          "system": "event12",
+          "similarity": 0.833,
+          "gold_label": "revising the translation",
+          "system_label": "revise the translation",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.33; label: 'revise the translation' instead of 'revising the translation'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.33 of 1 GOLD values matched: collected ['translation', 'revise the translation'], GOLD ['translation of chapter 12']; with_what: missing, GOLD ['laptop']"
+        },
+        {
+          "gold": "event17",
+          "system": "event16",
+          "similarity": 0.875,
+          "gold_label": "cooking dinner",
+          "system_label": "cooking",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.50; label: 'cooking' instead of 'cooking dinner'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 3 GOLD values matched: collected ['cooking dinner'], GOLD ['chicken', 'vegetables', 'rice']; with_what: missing, GOLD ['wok', 'rice cooker']; where: missing, GOLD ['kitchen', 'her house', 'Nijmegen', 'Netherlands', 'Europe']"
+        },
+        {
+          "gold": "event18",
+          "system": "event17",
+          "similarity": 1.0,
+          "gold_label": "dinner",
+          "system_label": "dinner",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 3 GOLD values matched: collected ['dinner'], GOLD ['chicken curry', 'rice', 'red wine']; with_what: missing, GOLD ['plates', 'cutlery', 'wine glasses']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'dining table'"
+        },
+        {
+          "gold": "event19",
+          "system": "event18",
+          "similarity": 0.75,
+          "gold_label": "reading",
+          "system_label": "reading",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'personal_care' instead of 'leisure'; who 0.00 of 1 GOLD values matched: collected ['Marike'], GOLD ['Marieke']; what 0.00 of 1 GOLD values matched: collected ['translation'], GOLD [\"printed copy of 'De stille zee'\"]; with_what 0.00 of 1 GOLD values matched: collected ['print'], GOLD ['reading lamp']; with_whom: missing, GOLD ['her dog Max']; where 0.60: the best match is 'Nijmegen', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'living room'"
+        }
+      ],
+      "entity_alignment": {
+        "erik": "erik",
+        "joke": "joke"
+      }
+    }
+  }
+}

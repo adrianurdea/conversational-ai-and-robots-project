@@ -1,0 +1,13 @@
+# an end time, an arrival or something done at the same time is not a new event
+# (Alex, 2 Dec, turn 8: "done with all courses at 5 pm" became an event; Sara turn 10: the video call became an event,
+# turn 8: "I was alone" was saved as a person)
+My name is Sara, she/her.
+Breda, the Netherlands.
+I had breakfast at 8 in my kitchen, while I was on a video call with my mom. It took 30 minutes.
+After that I had a lecture on digital architecture from 13:30 at the university, and I was done with all my courses at 5 pm.
+I was alone at the lecture, it was 3 and a half hours.
+that's everything
+EXPECT breakfast start=08:00 with_whom~mom
+EXPECT no_event=call
+EXPECT no_event=finish
+EXPECT lecture start=13:30 how_long=210 with_whom=[]

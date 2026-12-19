@@ -1,0 +1,1295 @@
+{
+  "event1": {
+    "event_type": "work",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "alarm",
+      "snoozing",
+      "getting up"
+    ],
+    "description": "woke up",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Where did you wake up, and how long did it take you to get ready?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "My day started at 5:00 AM when my alarm went off. I woke up and got ready for work while my wife Ama was still asleep."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "I woke up in my bedroom at our house in The Hague. It took me about ten minutes to get ready after I woke up."
+      }
+    ],
+    "where": [
+      "bedroom of our house in The Hague"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "work",
+    "event_label": "getting ready for work",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "getting ready for work"
+    ],
+    "description": "got ready for work",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Ah, alright. What time did it start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "My day started at 5:00 AM when my alarm went off. I woke up and got ready for work while my wife Ama was still asleep."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "It started at 5:00 AM in my bedroom at home. I was just waking up when the alarm went off."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "and I've lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Ama"
+    ]
+  },
+  "event3": {
+    "event_type": "work",
+    "event_label": "checking bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus schedule",
+      "bus"
+    ],
+    "description": "checking bus schedule",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Sounds good. What did you do between five and quarter to eleven?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "How long did it take, and who were you with during your bus checking?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "I woke up at 5:00, had coffee and porridge, then cycled to the depot. I checked my bus, drove line 24 twice, had a break, and then helped reunite a lost boy at 10:45."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "It took me about fifteen minutes to check the bus, and I did it with Dennis, the mechanic, at the depot."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe",
+      "in the sea",
+      "bus stop",
+      "and I've lived here my whole life"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [],
+    "with_whom": [
+      "Dennis",
+      "the mechanic"
+    ]
+  },
+  "event4": {
+    "event_type": "work",
+    "event_label": "cycling to depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "cycling"
+    ],
+    "description": "cycling to depot",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Sounds good. What did you do between five and quarter to eleven?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh nice. How long did it take you to cycle to the depot, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "I woke up at 5:00, had coffee and porridge, then cycled to the depot. I checked my bus, drove line 24 twice, had a break, and then helped reunite a lost boy at 10:45."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "It took me twenty minutes to cycle to the depot, and I was alone the whole way."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "driving line 24",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "driving bus line 24",
+      "line 24"
+    ],
+    "description": "driving bus line 24",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Sounds good. What did you do between five and quarter to eleven?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Alright, thanks! How long did it take, and who did you drive with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "I woke up at 5:00, had coffee and porridge, then cycled to the depot. I checked my bus, drove line 24 twice, had a break, and then helped reunite a lost boy at 10:45."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "I drove for a total of three hours and forty-five minutes, and I was alone on the bus with the passengers."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe",
+      "line 24 route",
+      "and I've lived here my whole life"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 180,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "work",
+    "event_label": "break",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "break",
+      "coffee"
+    ],
+    "description": "having a break",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Sounds good. What did you do between five and quarter to eleven?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Cool. How long was your break, and who did you have it with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "I woke up at 5:00, had coffee and porridge, then cycled to the depot. I checked my bus, drove line 24 twice, had a break, and then helped reunite a lost boy at 10:45."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "My break lasted fifteen minutes, and I had it at the end stop with other bus drivers."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe",
+      "end stop",
+      "bus stop",
+      "and I've lived here my whole life",
+      "on the road"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [],
+    "with_whom": [
+      "other bus drivers"
+    ]
+  },
+  "event7": {
+    "event_type": "work",
+    "event_label": "cycling to depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "depot"
+    ],
+    "description": "cycling to depot",
+    "agent_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "Nice. What did you do between quarter past five and quarter to eleven?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "How long did it take you to cycle to the depot, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 28,
+        "utterance": "From 5:15 to 11:00, I cycled to the depot, checked my bus, drove line 24 twice, had a break, and helped a lost boy at the stop."
+      },
+      {
+        "turn_id": 30,
+        "utterance": "It took me twenty minutes to cycle to the depot, and I was alone the whole way."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "and I've lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "05:15",
+      "quarter past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "work",
+    "event_label": "checking bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "checking the bus",
+      "tyres",
+      "lights",
+      "mirrors"
+    ],
+    "description": "checking the bus at the depot",
+    "agent_turn": [
+      {
+        "turn_id": 43,
+        "utterance": "Okay! What did you do between twenty-five to six and twenty-five past six?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "I was checking the bus at the depot, making sure the tyres, lights, and mirrors were in good condition with Dennis."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "05:35",
+      "twenty-five to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 50,
+    "with_what": [],
+    "with_whom": [
+      "Dennis"
+    ]
+  },
+  "event9": {
+    "event_type": "work",
+    "event_label": "driving line 24",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "line 24"
+    ],
+    "description": "driving",
+    "agent_turn": [
+      {
+        "turn_id": 33,
+        "utterance": "Sounds good. What did you do between twenty-five to six and quarter to eleven?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 34,
+        "utterance": "From 6:25 to 10:45, I drove line 24, had a coffee break, ate a sandwich, and then helped a lost boy at the stop."
+      }
+    ],
+    "where": [
+      "line 24",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe"
+    ],
+    "when": [
+      "06:25",
+      "twenty-five past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "work",
+    "event_label": "driving line 24",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "line 24",
+      "driving line 24"
+    ],
+    "description": "driving",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Alright, thanks! What did you do between five past seven and quarter to eleven?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "From 7:05 to 10:45, I drove line 24, had a coffee break, ate a sandwich, and helped a lost boy at the stop."
+      }
+    ],
+    "where": [
+      "on the road",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe",
+      "depot",
+      "and I've lived here my whole life",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life"
+    ],
+    "when": [
+      "07:05",
+      "five past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 180,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "social",
+    "event_label": "meeting",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "a five-year-old boy",
+      "two police officers",
+      "meeting",
+      "someone"
+    ],
+    "description": "meeting friends",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Nice to meet you, Kofi! Let's start with your photos. I see a family and police officers with blue face paint are smiling together at Den Haag Centraal train station near a bus. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "That photo was taken at Den Haag Centraal when a five-year-old boy got on my bus alone and started crying. I stayed with him at the stop until his mother arrived with two police officers. It was around 10:45 in the morning."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "10:45",
+      "quarter to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "049d8cea-40bb-405d-bfa5-cbb97112c626",
+      "note": "A family and police officers with blue face paint are smiling together at Den Haag Centraal train station near a bus.",
+      "fills": [
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "with_whom": [
+          "a mother",
+          "a bus"
+        ],
+        "where": [
+          "Den Haag Centraal train station",
+          "a bus stop",
+          "The Hague",
+          "in the Netherlands. It's a quiet city by the sea",
+          "Europe",
+          "depot",
+          "and I've lived here my whole life"
+        ]
+      }
+    }
+  },
+  "event12": {
+    "event_type": "social",
+    "event_label": "helping reunite lost boy",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "helping reunite a lost boy"
+    ],
+    "description": "helping reunite a lost boy",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Sounds good. What did you do between five and quarter to eleven?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Okay! How long did it take, and who were you with during this activity?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "I woke up at 5:00, had coffee and porridge, then cycled to the depot. I checked my bus, drove line 24 twice, had a break, and then helped reunite a lost boy at 10:45."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "It took me forty minutes to reunite the lost boy with his mother, and I was with the boy, his mother, and two police officers at the bus stop."
+      }
+    ],
+    "where": [
+      "depot",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe",
+      "bus stop"
+    ],
+    "when": [
+      "10:45",
+      "quarter to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [],
+    "with_whom": [
+      "the boy",
+      "his mother",
+      "two police officers"
+    ]
+  },
+  "event13": {
+    "event_type": "social",
+    "event_label": "helping a lost boy",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "helping a lost boy"
+    ],
+    "description": "helping a lost boy",
+    "agent_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "Nice. What did you do between quarter past five and quarter to eleven?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Ah, alright. What time did helping the lost boy start and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 28,
+        "utterance": "From 5:15 to 11:00, I cycled to the depot, checked my bus, drove line 24 twice, had a break, and helped a lost boy at the stop."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Helping the lost boy started at 10:45 and took about forty minutes."
+      }
+    ],
+    "where": [
+      "bus stop",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "and I've lived here my whole life",
+      "Europe",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life",
+      "at the stop"
+    ],
+    "when": [
+      "10:45",
+      "quarter to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [],
+    "with_whom": [
+      "a lost boy"
+    ]
+  },
+  "event14": {
+    "event_type": "meal",
+    "event_label": "eating a sandwich",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "sandwich"
+    ],
+    "description": "eating a sandwich",
+    "agent_turn": [
+      {
+        "turn_id": 33,
+        "utterance": "Sounds good. What did you do between twenty-five to six and quarter to eleven?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh nice. Where were you, and how long did it take to eat the sandwich?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 34,
+        "utterance": "From 6:25 to 10:45, I drove line 24, had a coffee break, ate a sandwich, and then helped a lost boy at the stop."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "I was in the drivers' canteen at the end stop, and it took me ten minutes to eat the sandwich."
+      }
+    ],
+    "where": [
+      "drivers' canteen",
+      "end stop",
+      "on the road",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "Europe"
+    ],
+    "when": [
+      "10:45",
+      "quarter to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "lunch"
+    ],
+    "description": "eating lunch",
+    "agent_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "Cool. What did you do between five to eleven and one?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "How long did it take you to finish your last round of driving, and who were you with at the canteen for lunch?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 40,
+        "utterance": "From 10:55 to 11:30, I finished my last round of driving line 24 before going to the depot canteen to eat lunch."
+      },
+      {
+        "turn_id": 42,
+        "utterance": "My last round took 105 minutes, and I was with mechanic Dennis at the canteen for lunch."
+      }
+    ],
+    "where": [
+      "depot canteen",
+      "The Hague",
+      "in the Netherlands. It's a quiet city by the sea",
+      "and I've lived here my whole life",
+      "Europe",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life"
+    ],
+    "when": [
+      "11:30",
+      "half past eleven",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 105,
+    "with_what": [],
+    "with_whom": [
+      "mechanic Dennis"
+    ]
+  },
+  "event16": {
+    "event_type": "social",
+    "event_label": "coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee",
+      "lost boy",
+      "porridge"
+    ],
+    "description": "having coffee with colleagues",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Okay! I see three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "That was after my shift, around 1:00 PM, in the depot canteen. I was having coffee with my mechanic Dennis and my colleague Priya, talking about the lost boy. We were all smiling because it turned out okay."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "13bc7332-acc8-4368-b1f2-aed1dc539330",
+      "note": "Three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting.",
+      "fills": [
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "with_whom": [
+          "mechanic Dennis",
+          "colleague Priya",
+          "Dennis",
+          "Priya"
+        ],
+        "where": [
+          "depot canteen",
+          "depot",
+          "The Hague",
+          "in the Netherlands. It's a quiet city by the sea",
+          "Europe"
+        ]
+      }
+    }
+  },
+  "event17": {
+    "event_type": "social",
+    "event_label": "talking",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "lost boy"
+    ],
+    "description": "talking about the lost boy",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Okay! I see three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "That was after my shift, around 1:00 PM, in the depot canteen. I was having coffee with my mechanic Dennis and my colleague Priya, talking about the lost boy. We were all smiling because it turned out okay."
+      }
+    ],
+    "where": [
+      "depot canteen",
+      "The Hague",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": [
+      "mechanic Dennis",
+      "colleague Priya"
+    ]
+  },
+  "event18": {
+    "event_type": "leisure",
+    "event_label": "reading",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "family chat",
+      "football news",
+      "reading"
+    ],
+    "description": "reading family chat and football news",
+    "agent_turn": [
+      {
+        "turn_id": 45,
+        "utterance": "Nice. What did you do after lunch?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "What time did reading start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 46,
+        "utterance": "After lunch, I had coffee with Dennis and Priya, then read the family chat and football news on my phone."
+      },
+      {
+        "turn_id": 48,
+        "utterance": "I started reading at 1:10 in the canteen at the bus depot."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot",
+      "The Hague",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "13:10",
+      "ten past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "event19": {
+    "event_type": "leisure",
+    "event_label": "family chat",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "family chat",
+      "football news",
+      "reading"
+    ],
+    "description": "family chat",
+    "agent_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "What time did reading start, and where were you?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Ah, alright. What time did it start and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "I started reading at 1:10 in the canteen at the bus depot."
+      },
+      {
+        "turn_id": 50,
+        "utterance": "I started reading at 1:10 in the canteen at the bus depot."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot",
+      "The Hague",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "13:10",
+      "ten past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "event20": {
+    "event_type": "work",
+    "event_label": "writing incident report",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "incident report",
+      "lost boy"
+    ],
+    "description": "wrote an incident report about the lost boy",
+    "agent_turn": [
+      {
+        "turn_id": 51,
+        "utterance": "Sounds good. And the rest of the afternoon, after reading?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "When did writing the incident report start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 52,
+        "utterance": "After reading, I wrote an incident report about the lost boy with my shift supervisor Marloes."
+      },
+      {
+        "turn_id": 54,
+        "utterance": "Writing the report started at 1:30 and took me 30 minutes."
+      }
+    ],
+    "where": [
+      "office of the company",
+      "The Hague",
+      "in the Netherlands. It’s a quiet city by the sea",
+      "and I’ve lived here my whole life",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "Marloes",
+      "shift supervisor Marloes"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "kofi",
+      "name": "Kofi",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Kofi"
+        }
+      ]
+    },
+    {
+      "entity_id": "dennis",
+      "name": "Dennis",
+      "type": "person",
+      "description": "Kofi's colleague and the mechanic who helped Kofi",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "Dennis"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "Dennis"
+        },
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "mechanic Dennis"
+        },
+        {
+          "event": "event16",
+          "field": "photo.gold.with_whom",
+          "mention": "mechanic Dennis"
+        },
+        {
+          "event": "event16",
+          "field": "photo.gold.with_whom",
+          "mention": "Dennis"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "mechanic Dennis"
+        }
+      ]
+    },
+    {
+      "entity_id": "priya",
+      "name": "Priya",
+      "type": "person",
+      "description": "Kofi's colleague and the shift supervisor who helped Kofi",
+      "mentions": [
+        {
+          "event": "event16",
+          "field": "photo.gold.with_whom",
+          "mention": "colleague Priya"
+        },
+        {
+          "event": "event16",
+          "field": "photo.gold.with_whom",
+          "mention": "Priya"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "colleague Priya"
+        },
+        {
+          "event": "event20",
+          "field": "with_whom",
+          "mention": "shift supervisor Marloes"
+        }
+      ]
+    },
+    {
+      "entity_id": "marloes",
+      "name": "Marloes",
+      "type": "person",
+      "description": "Kofi's colleague and the shift supervisor who helped Kofi",
+      "mentions": [
+        {
+          "event": "event20",
+          "field": "with_whom",
+          "mention": "Marloes"
+        }
+      ]
+    },
+    {
+      "entity_id": "the_mechanic",
+      "name": "the mechanic",
+      "type": "group",
+      "description": "The mechanic who helped Kofi",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "the mechanic"
+        }
+      ]
+    },
+    {
+      "entity_id": "other_bus_drivers",
+      "name": "other bus drivers",
+      "type": "group",
+      "description": "The other bus drivers who helped Kofi",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "other bus drivers"
+        }
+      ]
+    },
+    {
+      "entity_id": "a_mother",
+      "name": "a mother",
+      "type": "person",
+      "description": "The mother who helped Kofi",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "photo.gold.with_whom",
+          "mention": "a mother"
+        }
+      ]
+    },
+    {
+      "entity_id": "a_bus",
+      "name": "a bus",
+      "type": "animal",
+      "description": "The bus that Kofi was on",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "photo.gold.with_whom",
+          "mention": "a bus"
+        }
+      ]
+    },
+    {
+      "entity_id": "the_boy",
+      "name": "the boy",
+      "type": "animal",
+      "description": "The lost boy who Kofi helped",
+      "mentions": [
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "the boy"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "a lost boy"
+        }
+      ]
+    },
+    {
+      "entity_id": "his_mother",
+      "name": "his mother",
+      "type": "person",
+      "description": "The mother of the lost boy who Kofi helped",
+      "mentions": [
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "his mother"
+        }
+      ]
+    },
+    {
+      "entity_id": "two_police_officers",
+      "name": "two police officers",
+      "type": "group",
+      "description": "The two police officers who helped Kofi",
+      "mentions": [
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "two police officers"
+        }
+      ]
+    },
+    {
+      "entity_id": "ama",
+      "name": "Ama",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "Ama"
+        }
+      ]
+    }
+  ]
+}

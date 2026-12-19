@@ -1,0 +1,53 @@
+Turn;Turn nr.;Speaker;Response;Event;nr_of_events;nr_of_roles;nr_of_correct_events_exact;nr_of_correct_events_jaccard;nr_of_correct_roles_exact;nr_of_correct_roles_jaccard
+turn9;0;AGENT;What time did your day start, and what was the first thing you did?;event1,event2;;;;;;
+turn10;1;Jan;My day started at 6:30 when I woke up to the radio in our bedroom. The first thing I did was get out of bed and let Bruno out for his morning walk.;event1,event2;2;6;2;2;5.833;5.833
+turn11;2;AGENT;How long did it take you to wake up, and who were you with?;event1;;;;;;
+turn12;3;Jan;It only took me about ten minutes to wake up fully, and I was with my wife Elsa. We both got up around the same time and started the day together.;event1;0;2;0;0;1.0;1.0
+turn13;4;AGENT;Ah, alright. Where did you let Bruno out for his walk, and how long did it take?;event2;;;;;;
+turn14;5;Jan;I took Bruno for a walk along the canals near our house in Alkmaar, and it took about thirty minutes. The morning air was crisp, and the ducks were already out on the water.;event2;0;3;0;0;1.0;1.0
+turn3;6;AGENT;Nice to meet you, Jan! Let's start with your photos. I see a large bird of prey, likely an eagle, is captured mid-flight as it dives into water to catch a fish, with sandy dunes and grassy vegetation in the background. What was happening here, and when was it?;event3;;;;;;
+turn4;7;Jan;That’s a photo I took at the dunes near Bergen around 10:30 this morning. I spotted a white-tailed eagle fishing, which is very rare in the Netherlands, and managed to capture it just as it plunged into the water. I was with my friend Hans and my dog Bruno.;event3;1;6;0;0;0;0
+turn15;8;AGENT;Sounds good. What did you do between seven and half past ten?;event4;;;;;;
+turn16;9;Jan;After the walk, I had coffee and pancakes with Elsa in the kitchen, then read the newspaper on the living room couch with Bruno curled up beside me.;event4;1;6;1;1;4.333;4.833
+turn5;10;AGENT;Okay! I see two men are enjoying coffee and cake at an outdoor table on a wooden deck overlooking the ocean, with a dog resting nearby. What was happening here, and when was it?;event5,event6;;;;;;
+turn6;11;Jan;That was at the beach pavilion in Bergen aan Zee around 11:00. My friend Hans and I celebrated spotting the white-tailed eagle with coffee and apple pie, and Bruno was lying by our table, happy as ever.;event5,event6;2;10;0;1;0;4.167
+turn17;12;AGENT;Oh nice. What did you do after coffee and apple pie?;event7;;;;;;
+turn18;13;Jan;After coffee and apple pie, I let Bruno run on the beach while Hans and I took a short walk along the dune path.;event7;1;3;0;0;0;0
+turn19;14;AGENT;When did your short walk start, and how long did it take?;event7,event8,event9;;;;;;
+turn20;15;Jan;Our short walk started at 11:00 and lasted about ten minutes. We just strolled along the dune path before heading back to the beach pavilion.;event7,event8,event9;2;11;0;0;0;0
+turn21;16;AGENT;Alright, thanks! What time did you start heading back, and how long did it take?;event9,event10;;;;;;
+turn22;17;Jan;I started heading back at 11:40, and it took about forty minutes to drive home from Bergen aan Zee. Bruno was tired but happy after running on the beach.;event9,event10;1;6;0;0;0;0
+turn23;18;AGENT;What time did you start heading back, and how did you get there?;event9;;;;;;
+turn24;19;Jan;I started heading back at 11:40, driving home in my car with Bruno. The ride from Bergen aan Zee to Alkmaar took about forty minutes.;event9;0;5;0;0;0;0
+turn29;20;AGENT;Okay! What did you do between twenty to twelve and one?;event11,event12;;;;;;
+turn30;21;Jan;Between twelve and one, I took a nap on the living room sofa with Bruno. After that, I read the rest of the newspaper and did the crossword in the garden.;event11,event12;2;11;0;0;0;0
+turn31;22;AGENT;Nice. What did you do between twelve and one?;event13;;;;;;
+turn32;23;Jan;Between twelve and one, I took a nap on the living room sofa with Bruno. Afterward, I went to the garden to read the rest of the newspaper and do the crossword.;event13;1;6;0;0;0;0
+turn25;24;AGENT;Cool. What did you do after heading back?;event14;;;;;;
+turn26;25;Jan;After getting back, I had lunch with Elsa—bread, cheese, and tomato soup at the kitchen table. Then I took a nap on the living room sofa with Bruno beside me.;event14;1;2;1;1;2.0;2.0
+turn27;26;AGENT;What time did lunch start, and how long did it take?;event14;;;;;;
+turn28;27;Jan;Lunch started at 13:00 and lasted about thirty minutes. We ate at the kitchen table, just Elsa and me.;event14;0;4;0;0;3.25;3.25
+turn33;28;AGENT;Ah, alright. What did you do after lunch?;event15;;;;;;
+turn34;29;Jan;After lunch, I took a nap on the living room sofa with Bruno. Then I went to the garden to read the rest of the newspaper and do the crossword.;event15;1;3;1;1;2.0;2.0
+turn35;30;AGENT;When did you start doing the crossword, and how long did it take?;event15;;;;;;
+turn36;31;Jan;I started doing the crossword at 14:15 and worked on it for about forty-five minutes in the garden.;event15;0;3;0;0;2.0;3.0
+turn37;32;AGENT;Sounds good. What did you do after doing the crossword?;event16;;;;;;
+turn38;33;Jan;After doing the crossword, I went back inside and had coffee and cookies in the garden with Elsa and my grandson Mees.;event16;1;2;0;1;0;1.667
+turn39;34;AGENT;When did you have coffee and cookies in the garden with Elsa and Mees?;event16;;;;;;
+turn40;35;Jan;I had coffee and cookies in the garden at 15:00 with Elsa and Mees.;event16;0;4;0;0;0;3.25
+turn41;36;AGENT;Oh nice. And the rest of the afternoon, after doing the crossword?;event17;;;;;;
+turn42;37;Jan;After the crossword, I had coffee and cookies with Elsa and Mees in the garden. Then I filled the bird feeder with sunflower seeds with Mees.;event17;1;3;1;1;3.0;3.0
+turn43;38;AGENT;When did you start filling the bird feeder, and how long did it take?;event17;;;;;;
+turn44;39;Jan;I started filling the bird feeder at 15:30 and it took about twenty minutes with Mees.;event17;0;3;0;0;1.5;1.833
+turn45;40;AGENT;Alright, thanks! What did you do after filling the bird feeder?;event18;;;;;;
+turn46;41;Jan;After filling the bird feeder, I walked Bruno with Mees in the park near our house.;event18;1;3;1;1;2.5;3.0
+turn47;42;AGENT;When did you start walking Bruno and Mees, and how long did it take?;event18;;;;;;
+turn48;43;Jan;I started walking Bruno and Mees at 16:30, and it took about thirty minutes.;event18;0;2;0;0;1.0;1.0
+turn49;44;AGENT;Cool. What did you do after walking a pet?;event19;;;;;;
+turn50;45;Jan;After walking Bruno, I went home and had dinner with Elsa at 18:00.;event19;1;5;1;1;3.6;4.1
+turn51;46;AGENT;How was your dinner with Elsa?;event19;;;;;;
+turn52;47;Jan;Dinner was nice—fish, potatoes, and salad, just the way we like it. We didn’t talk much, just enjoyed the quiet.;event19;0;1;0;0;1.0;1.0
+turn53;48;AGENT;Okay! What did you do between five and six?;event20,event21;;;;;;
+turn54;49;Jan;Between five and six, I posted the white-tailed eagle photo on a birding Facebook group using my tablet. Elsa was sitting beside me while I did it.;event20,event21;2;10;0;1;0;5.171
+turn55;50;AGENT;What time did posting the photo start, and how long did it take?;event20;;;;;;
+turn56;51;Jan;I started posting the photo at 19:30 and it took about sixty minutes.;event20;0;1;0;0;0;1.0

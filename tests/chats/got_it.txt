@@ -1,0 +1,8 @@
+# no robotic "Got it: <label> at <time> for <n> minutes" (Alex, 2 Dec, turn 19: two "Got it" in one turn)
+My name is Alex, he/him.
+Amsterdam, Netherlands.
+I woke up at 11, took a shower and left the house at 11:30. Then I had lunch with my mother in a restaurant until 15:00.
+The lunch was in a restaurant in the city center, just the two of us.
+that's everything
+EXPECT no_text=Got it:
+EXPECT lunch start=11:30 with_whom~mother

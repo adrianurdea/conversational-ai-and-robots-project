@@ -1,0 +1,53 @@
+{
+  "signals": {
+    "text": "./text.json"
+  },
+  "@context": {
+    "Scenario": "https://emissor.org#Scenario",
+    "id": "@id",
+    "context": "https://emissor.org#context",
+    "signals": "https://emissor.org#signals",
+    "ruler": "https://emissor.org#ruler"
+  },
+  "id": "f1ccc431-1deb-487a-b59d-a88a0d2a6df8",
+  "context": {
+    "location_id": "16e01e9d-4f29-4e8a-982a-ac04e3cf565e",
+    "objects": [],
+    "persons": [],
+    "speaker": {
+      "name": "Human",
+      "uri": "http://cltl.nl/leolani/world/human_speaker"
+    },
+    "location": "{'city': 'Amsterdam', 'country': 'NL'}",
+    "@context": {
+      "ScenarioContext": "https://emissor.org#ScenarioContext",
+      "id": "@id",
+      "agent": "https://emissor.org#agent"
+    },
+    "agent": {
+      "name": "Leolani",
+      "uri": "http://cltl.nl/leolani/world/leolani"
+    },
+    "@type": "ScenarioContext",
+    "tenant": "group1",
+    "_py_type": "cltl.combot.event.emissor-LeolaniContext"
+  },
+  "@type": "Scenario",
+  "ruler": {
+    "start": 1796825906093,
+    "container_id": "f1ccc431-1deb-487a-b59d-a88a0d2a6df8",
+    "@context": {
+      "TemporalRuler": "https://emissor.org#TemporalRuler",
+      "id": "@id",
+      "start": "https://emissor.org#start",
+      "end": "https://emissor.org#end",
+      "container_id": {
+        "@id": "https://emissor.org#container_id",
+        "@type": "@id"
+      }
+    },
+    "end": 1796826566263,
+    "@type": "TemporalRuler",
+    "_py_type": "emissor.representation.container-TemporalRuler"
+  }
+}

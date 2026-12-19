@@ -1,0 +1,7 @@
+{"turn_id": 1, "speaker": "agent", "text": "Hi! I'd love to hear about your day. What's your name, and should I say he, she or they?", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 2, "speaker": "user", "text": "I'm Alex, he please", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 3, "speaker": "agent", "text": "Nice to meet you, Alex! And which town and country do you live in?", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 4, "speaker": "user", "text": "Amsterdam, Netherlands", "current_event": null, "score": null, "asked_slots": [], "reason": "opening", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 5, "speaker": "agent", "text": "I see a dark, abstract image with a radial gradient and faint, indistinct shapes. What was happening here, and when was it?", "current_event": null, "score": null, "asked_slots": [], "reason": "photo", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 6, "speaker": "user", "text": "Bye", "current_event": null, "score": null, "asked_slots": [], "reason": "photo", "nr_of_events": 0, "nr_of_pending": 0}
+{"turn_id": 7, "speaker": "agent", "text": "Thank you! You did not tell me about any events, so there is nothing to save.", "current_event": null, "score": null, "asked_slots": [], "reason": "photo", "nr_of_events": 0, "nr_of_pending": 0}

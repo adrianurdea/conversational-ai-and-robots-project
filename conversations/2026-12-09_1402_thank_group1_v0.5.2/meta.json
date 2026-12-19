@@ -1,0 +1,10 @@
+{
+  "scenario_id": "1778eb0b-3f44-4093-8b08-24c8a432d30c",
+  "name": "Thank",
+  "agent": "group1",
+  "date": "2026-12-09 14:02",
+  "commit": "fbf52f1",
+  "version": "v0.5.2",
+  "note": "voice chat 2, v0.5.2, messy",
+  "nr_of_turns": 30
+}

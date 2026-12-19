@@ -1,0 +1,19 @@
+# Persona test: the user plays Emma (ma-communicative-robots/data/example_days/day1_emma_student.json), like the
+# testers will do on 9 December: it starts with the two photos of the day. Answers in the order of a real chat;
+# the agent may ask other questions, so this measures how much of the day it gets from the same answers.
+GOLD day1_emma_student
+My name is Emma, she/her.
+PHOTO: office | A young woman is signing a document at a table while a smiling doctor in a lab coat watches her.
+PHOTO: dining room | Three young people are toasting with glasses over plates of pasta in a living room.
+I live in Amsterdam, in the Netherlands.
+That was at five past one at the hospital lab: I signed the contract for my paid research internship with Dr. Bakker. It took about 40 minutes.
+I was with Dr. Bakker. Right after, at ten to two, I called my parents outside the hospital to tell them, for 15 minutes.
+My alarm went off at half past seven in my bedroom, I showered at twenty to eight and had breakfast at 8 in the kitchen with my flatmate Lotte, yoghurt with granola and coffee.
+At twenty-five past eight I cycled to the university, and at 9 I had a lecture in the lecture hall for an hour and 45 minutes, with about 150 other students.
+Then a coffee break at ten to eleven with Jonas and Mila at the campus café, and at ten past eleven a group project meeting with Jonas, Mila and Sven in a study room in the library, until half past twelve.
+I had lunch at twenty-five to one on a bench outside the library with Mila, a cheese sandwich and an apple.
+After calling my parents I studied in the silent area of the library from quarter past two for an hour and a half.
+At ten to four I cycled to the Albert Heijn and did groceries, pasta, vegetables and cheese. At 5 I went to a spinning class at the sports centre for 45 minutes.
+At quarter past six I cooked dinner with Lotte in the kitchen, and at 7 we had a celebratory dinner in the living room with Lotte and Ahmed, that's the second photo. It took an hour.
+Then Ahmed and I did the dishes at 8, I watched a crime series in my bedroom from half past eight, messaged my school friends at five past ten and went to sleep at twenty to eleven.
+No, that's everything.

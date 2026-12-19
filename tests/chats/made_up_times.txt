@@ -1,0 +1,7 @@
+# the agent must not make up a time or a duration (Alex, 2 Dec, turn 7: "lecture ... at 10:30 for 60 minutes")
+My name is Alex, he/him.
+PHOTO: classroom | A person wearing glasses and a green fleece jacket is standing in front of a wooden wall.
+Amsterdam, Netherlands.
+The wall is wooden actually. It is during the lecture for Conversational AI.
+that's everything
+EXPECT lecture start=none how_long=None

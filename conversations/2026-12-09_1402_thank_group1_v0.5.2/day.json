@@ -1,0 +1,256 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Want"
+    ],
+    "what": [
+      "waking up",
+      "wake up",
+      "alone",
+      "apartment"
+    ],
+    "description": "waking up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "How long did it take you to wake up, and who were you with?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Okay! What did you do after waking up?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "What time did waking up start, and how long did it take?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "What time did waking up start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "My day started at 7:30. I woke up up at seven thirty"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "It took me 30 minutes to wake up"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "and I was alone in my Amsterdam apartment."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "After waking up, I took a shower"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "Waking up started at 7.30 and it took 30 minutes"
+      }
+    ],
+    "where": [
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe",
+      "apartment"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "taking a shower",
+    "who": [
+      "Want"
+    ],
+    "what": [
+      "shower"
+    ],
+    "description": "taking a shower",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "What time did waking up start, and how long did it take?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Nice. What time did your shower start, and how long did it take?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "What time did you start taking your shower, and who were you with?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Ah, alright. What did you do after taking a shower?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "When did it start, and how long did taking a shower take?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "What time did taking a shower start, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "After waking up, I took a shower"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "30 minutes. It's time."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "The shower started at 8 and it took"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "I was alone in the shower. I wish I wasn't."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "I had breakfast for 30 minutes. minutes."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "You're asking the same questions. Are you stupid?"
+      }
+    ],
+    "where": [
+      "bathroom",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe",
+      "bathroom of their house"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Want"
+    ],
+    "what": [
+      "breakfast"
+    ],
+    "description": "had breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 21,
+        "utterance": "When did it start, and how long did taking a shower take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "I had breakfast for 30 minutes. minutes."
+      }
+    ],
+    "where": [
+      "kitchen of their house",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "communication",
+    "event_label": "repeating questions",
+    "who": [
+      "Want"
+    ],
+    "what": [
+      "questions"
+    ],
+    "description": "asking the same questions",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "What time did taking a shower start, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "You're asking the same questions. Are you stupid?"
+      }
+    ],
+    "where": [],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "want",
+      "name": "Want",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Want"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Want"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Want"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Want"
+        }
+      ]
+    }
+  ]
+}

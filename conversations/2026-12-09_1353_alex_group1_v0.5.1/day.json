@@ -1,0 +1,239 @@
+{
+  "event1": {
+    "event_type": "work",
+    "event_label": "start of work day",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "day started",
+      "start of work day"
+    ],
+    "description": "day started",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "How long did it take for your day to start, and who were you with?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "How long did it take you to start your work day, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "My day started at 7:30."
+      },
+      {
+        "turn_id": 8,
+        "utterance": "And I woke up."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "I was alone this morning."
+      }
+    ],
+    "where": [
+      "7:30",
+      "was",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "wake up",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "wake up"
+    ],
+    "description": "woke up",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "How long did it take for your day to start, and who were you with?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Okay! What time did you wake up, and where were you?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "What time did your day start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "And I woke up."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "me 30 minutes to start my day."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "My day started at 7:30. I woke up"
+      }
+    ],
+    "where": [],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "personal_care",
+    "event_label": "shower",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "shower"
+    ],
+    "description": "shower",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "Nice. What did you do after start of work day?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "When did you start showering, and who were you with?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "When did you start showering? Who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "I showered for 30 minutes."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "I started showering at"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "7:50"
+      }
+    ],
+    "where": [
+      "bathroom of their house",
+      "was",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "personal_care",
+    "event_label": "wake up",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "alone"
+    ],
+    "description": "wake up",
+    "agent_turn": [
+      {
+        "turn_id": 21,
+        "utterance": "Ah, alright. And the rest of the morning, after start of work day?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "What time did it start, and where were you when it did?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "When did you start waking up, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "And I was alone."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "I said"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Oh stop"
+      }
+    ],
+    "where": [],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "alex",
+      "name": "Alex",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Alex"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "gold": "../data/live_gold/day9_kofi_busdriver.json",
+  "system": "../conversations/2026-12-09_1600_kofi_group1_v0.5.5/day.json",
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "nr_of_turns": 50,
+  "nr_of_agent_turns": 25,
+  "nr_of_user_turns": 25,
+  "counts": {
+    "nr_of_events": {
+      "total": 20.0,
+      "average_per_user_turn": 0.8,
+      "ratio_per_turn": 0.4
+    },
+    "nr_of_roles": {
+      "total": 109.0,
+      "average_per_user_turn": 4.36,
+      "ratio_per_turn": 2.18
+    },
+    "nr_of_correct_events_exact": {
+      "total": 3.0,
+      "average_per_user_turn": 0.12,
+      "ratio_per_turn": 0.06
+    },
+    "nr_of_correct_events_jaccard": {
+      "total": 7.0,
+      "average_per_user_turn": 0.28,
+      "ratio_per_turn": 0.14
+    },
+    "nr_of_correct_roles_exact": {
+      "total": 8.6,
+      "average_per_user_turn": 0.344,
+      "ratio_per_turn": 0.172
+    },
+    "nr_of_correct_roles_jaccard": {
+      "total": 26.595,
+      "average_per_user_turn": 1.064,
+      "ratio_per_turn": 0.532
+    }
+  }
+}

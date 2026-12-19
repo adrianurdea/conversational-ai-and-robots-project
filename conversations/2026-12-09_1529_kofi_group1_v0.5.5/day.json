@@ -1,0 +1,932 @@
+{
+  "event1": {
+    "event_type": "family",
+    "event_label": "playing",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "a young boy playing"
+    ],
+    "description": "a young boy playing",
+    "agent_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Oh, a photo! Let's talk about that first. I see a family and police officers with blue face paint are smiling together at Den Haag Centraal train station near a bus. What was happening here, and when was it?"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "When did you start playing, and how long did it take?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "When did you start playing with the boy, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Yeah, you see here, Young A boy five years old?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "The boy lost his mother. and I waited with the boy in the until his modder"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "I wasn't playing with it. The boy came to my bus. lost his mother. He was crying."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": "<PHOTO>",
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "f0c1755f-ddff-464f-b542-b81f6c18a933",
+      "note": "A family and police officers with blue face paint are smiling together at Den Haag Centraal train station near a bus.",
+      "fills": [
+        "with_whom",
+        "where",
+        "with_what"
+      ],
+      "gold": {
+        "with_whom": [
+          "a young boy"
+        ],
+        "where": [
+          "near Den Haag Centraal train station",
+          "near a bus",
+          "the Hague",
+          "Europe"
+        ],
+        "with_what": [
+          "a bus"
+        ]
+      }
+    }
+  },
+  "event2": {
+    "event_type": "household",
+    "event_label": "breakfast",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "breakfast"
+    ],
+    "description": "have breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "What time did breakfast start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I first went to the kitchen to have"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "And then I had a breakfast."
+      }
+    ],
+    "where": [],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "work",
+    "event_label": "shift",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "model",
+      "shift",
+      "coffee",
+      "ended shift"
+    ],
+    "description": "working",
+    "agent_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "Ah, alright. What did you do after waiting with a young boy?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "When did your shift start, and how long did it last?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "When did your shift start, and how long did it take?"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "Oh nice. What did you do between ten and five to eleven?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 25,
+        "utterance": "After the model arrived, I continued my shift until"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Shift started as"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "quarter past six."
+      },
+      {
+        "turn_id": 75,
+        "utterance": "I ended the shift at 12:30 quarter past six until 12."
+      }
+    ],
+    "where": [
+      "the workplace",
+      "the Hague"
+    ],
+    "when": [
+      "06:15",
+      "quarter past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "a coffee"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "social",
+    "event_label": "cheese sandwich",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "cheese sandwich"
+    ],
+    "description": "eating a cheese sandwich",
+    "agent_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "What did you do between quarter past six and quarter to twelve?"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "When did you have the cheese sandwich, and where were you?"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "When did you have the cheese sandwich, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 33,
+        "utterance": "with the other bus drivers and I had a cheese sandwich"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "I was in the canteen"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "cheese sandwich at 8:30"
+      }
+    ],
+    "where": [
+      "canteen",
+      "the Hague",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 90,
+    "with_what": [],
+    "with_whom": [
+      "other bus drivers"
+    ]
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "checking",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "my"
+    ],
+    "description": "checking",
+    "agent_turn": [
+      {
+        "turn_id": 54,
+        "utterance": "Okay! What did you do after lunch?"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "When did we start, and where were we?"
+      },
+      {
+        "turn_id": 58,
+        "utterance": "When did you start checking your family WhatsApp and watching football? Where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 55,
+        "utterance": "After that I checked my"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "family whatsapp and I watched the football"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "I was in the office and I did that at 10"
+      }
+    ],
+    "where": [
+      "office",
+      "the Hague",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 55,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "social",
+    "event_label": "watching football",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "football"
+    ],
+    "description": "watching football",
+    "agent_turn": [
+      {
+        "turn_id": 56,
+        "utterance": "When did we start, and where were we?"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "Nice. When did it start, and how long did watching the football last?"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "When did watching football start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 57,
+        "utterance": "family whatsapp and I watched the football"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "It lasted about"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "It started at 10.5. past one and I watched for 10 minutes"
+      }
+    ],
+    "where": [
+      "family whatsapp",
+      "the Hague",
+      "Europe"
+    ],
+    "when": [
+      "10:55",
+      "five to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": [
+      "family"
+    ]
+  },
+  "event7": {
+    "event_type": "work",
+    "event_label": "shift",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "first shift"
+    ],
+    "description": "first shift",
+    "agent_turn": [
+      {
+        "turn_id": 64,
+        "utterance": "Ah, alright. What did you do between half past eight and ten?"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "What time did your shift start, and where were you?"
+      },
+      {
+        "turn_id": 68,
+        "utterance": "What time did your shift start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 65,
+        "utterance": "my first shift"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "bus line 24. There were a lot of passengers."
+      },
+      {
+        "turn_id": 69,
+        "utterance": "The shift started to call"
+      }
+    ],
+    "where": [],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "travel",
+    "event_label": "bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "passengers",
+      "bus"
+    ],
+    "description": "bus line 24",
+    "agent_turn": [
+      {
+        "turn_id": 66,
+        "utterance": "What time did your shift start, and where were you?"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "Sounds good. What time did the bus start, and how long did it take?"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "What time did the bus start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 67,
+        "utterance": "bus line 24. There were a lot of passengers."
+      },
+      {
+        "turn_id": 71,
+        "utterance": "and I was in the bus. Bust number for 12 I'm the driver, you know?"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "So the bus started at"
+      }
+    ],
+    "where": [
+      "bus line 24",
+      "bus line 24 route",
+      "the Hague",
+      "Holland",
+      "Europe"
+    ],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "family",
+    "event_label": "waiting with a young boy",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "a young boy"
+    ],
+    "description": "waiting with a young boy",
+    "agent_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "When did you start playing, and how long did it take?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Okay! When did it start, and how long did you wait with the boy?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "When did it start, and how long did you wait with the boy?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "The boy lost his mother. and I waited with the boy in the until his modder"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "and I kept the boil until his mother arrived."
+      },
+      {
+        "turn_id": 21,
+        "utterance": "I started a quarter to 12. and I had to wait."
+      }
+    ],
+    "where": [
+      "near Den Haag Centraal train station",
+      "near a bus",
+      "the Hague",
+      "Europe"
+    ],
+    "when": [
+      "11:45",
+      "quarter to twelve",
+      "12 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "a young boy",
+      "a mother"
+    ]
+  },
+  "event10": {
+    "event_type": "social",
+    "event_label": "meeting a young boy",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "a young boy crying",
+      "a young boy",
+      "meeting a young boy"
+    ],
+    "description": "a young boy came to the bus",
+    "agent_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "When did you start playing with the boy, and how long did it take?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Nice. What time did it start, and how long did meeting the young boy take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "I wasn't playing with it. The boy came to my bus. lost his mother. He was crying."
+      },
+      {
+        "turn_id": 23,
+        "utterance": "It started at a quarter to 12 And at last it"
+      }
+    ],
+    "where": [
+      "near Den Haag Centraal train station",
+      "near a bus",
+      "canteen",
+      "the place of the incident",
+      "the Hague",
+      "Europe"
+    ],
+    "when": [
+      "11:45",
+      "quarter to twelve",
+      "12 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": [
+      "a young boy",
+      "a bus",
+      "Dennis",
+      "the mechanic",
+      "Priya"
+    ]
+  },
+  "event11": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "lunch"
+    ],
+    "description": "eating or drinking",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Oh nice. I see three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting. What was happening here, and when was it?"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "What time did it start, and where were we?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "What time did lunch start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "This was after lunch."
+      },
+      {
+        "turn_id": 41,
+        "utterance": "sitting there with Dennis, the mechanic, Priya, we were talking about talking about the incident"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "at 12:30 I was there in the canteen I had to"
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "12:30",
+      "half past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [],
+    "photo": {
+      "file": "01621a7c-8b1d-49e0-97bd-1782d2e468ad",
+      "note": "Three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting.",
+      "fills": [
+        "where"
+      ],
+      "gold": {
+        "where": [
+          "canteen",
+          "the canteen",
+          "the canteen of the Hague",
+          "the Hague",
+          "Europe"
+        ]
+      }
+    }
+  },
+  "event12": {
+    "event_type": "social",
+    "event_label": "meeting a young boy",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "Dennis",
+      "me",
+      "a young boy"
+    ],
+    "description": "sitting with Dennis",
+    "agent_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "Alright, thanks! What did you do between half past eight and quarter to twelve?"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "When did you start meeting Dennis, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 45,
+        "utterance": "and Dennis was sitting with me"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "I met Dennis at 12:30"
+      }
+    ],
+    "where": [
+      "anywhere",
+      "the Hague",
+      "Europe",
+      "family whatsapp"
+    ],
+    "when": [
+      "12:30",
+      "half past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Dennis",
+      "family"
+    ]
+  },
+  "event13": {
+    "event_type": "leisure",
+    "event_label": "coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "having a coffee",
+    "agent_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "Cool. What did you do between quarter past six and half past eight?"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "What time did the coffee start, and where were we?"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "What time did the coffee start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "The lunch was 30 minutes coffee together for 10"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "The coffee started"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "and we were in the canteen. that in the that I sent you"
+      }
+    ],
+    "where": [],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "kofi",
+      "name": "Kofi",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Kofi"
+        }
+      ]
+    },
+    {
+      "entity_id": "family",
+      "name": "family",
+      "type": "group",
+      "description": "Kofi's family",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "family"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "family"
+        }
+      ]
+    },
+    {
+      "entity_id": "a_mother",
+      "name": "a mother",
+      "type": "animal",
+      "description": "Kofi's mother",
+      "mentions": [
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "a mother"
+        }
+      ]
+    },
+    {
+      "entity_id": "a_young_boy",
+      "name": "a young boy",
+      "type": "animal",
+      "description": "Kofi's young boy",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "photo.gold.with_whom",
+          "mention": "a young boy"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "a young boy"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "a young boy"
+        }
+      ]
+    },
+    {
+      "entity_id": "dennis",
+      "name": "Dennis",
+      "type": "person",
+      "description": "Kofi's colleague",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "Dennis"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "Dennis"
+        }
+      ]
+    },
+    {
+      "entity_id": "priya",
+      "name": "Priya",
+      "type": "person",
+      "description": "Kofi's colleague",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "Priya"
+        }
+      ]
+    },
+    {
+      "entity_id": "the_mechanic",
+      "name": "the mechanic",
+      "type": "animal",
+      "description": "Kofi's mechanic",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "the mechanic"
+        }
+      ]
+    },
+    {
+      "entity_id": "other_bus_drivers",
+      "name": "other bus drivers",
+      "type": "group",
+      "description": "Kofi's other bus drivers",
+      "mentions": [
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "other bus drivers"
+        }
+      ]
+    },
+    {
+      "entity_id": "a_bus",
+      "name": "a bus",
+      "type": "animal",
+      "description": "Kofi's bus",
+      "mentions": [
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "a bus"
+        }
+      ]
+    }
+  ]
+}

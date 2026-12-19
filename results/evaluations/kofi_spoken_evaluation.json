@@ -1,0 +1,376 @@
+{
+  "gold": "../data/live_gold/day9_kofi_busdriver.json",
+  "system": "../conversations/2026-12-09_1529_kofi_group1_v0.5.5/day.json",
+  "event_threshold": 0.55,
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "modes": {
+    "exact": {
+      "events": {
+        "tp": 2.0,
+        "fp": 11.0,
+        "fn": 18.0,
+        "tn": null,
+        "precision": 0.154,
+        "recall": 0.1,
+        "f1": 0.121
+      },
+      "roles": {
+        "total": {
+          "tp": 9.0,
+          "fp": 52.0,
+          "fn": 120.0,
+          "tn": 0.0,
+          "precision": 0.148,
+          "recall": 0.07,
+          "f1": 0.095
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 13.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.133,
+          "f1": 0.143
+        },
+        "with_what": {
+          "tp": 1.0,
+          "fp": 1.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 0.5,
+          "recall": 0.05,
+          "f1": 0.091
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 6.0,
+          "fn": 14.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 2.0,
+          "fp": 8.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.2,
+          "recall": 0.1,
+          "f1": 0.133
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 4.0,
+          "fn": 20.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 5.433,
+          "fp": 69.567,
+          "fn": 141.567,
+          "tn": null,
+          "precision": 0.072,
+          "recall": 0.037,
+          "f1": 0.049
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "what": {
+          "tp": 0.0,
+          "fp": 21.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 2.0,
+          "fn": 29.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 12.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 1.433,
+          "fp": 8.567,
+          "fn": 18.567,
+          "tn": null,
+          "precision": 0.143,
+          "recall": 0.072,
+          "f1": 0.096
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 4.0,
+          "fn": 20.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event6",
+          "system": "event3",
+          "similarity": 0.75,
+          "gold_label": "driving the bus",
+          "system_label": "shift",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'shift' instead of 'driving the bus'; what 0.00 of 1 GOLD values matched: collected ['model', 'shift', 'coffee', 'ended shift'], GOLD ['bus line 24']; with_what 0.00 of 1 GOLD values matched: collected ['a coffee'], GOLD ['city bus']; with_whom: missing, GOLD ['passengers']; where 0.60: the best match is 'the Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'bus line 24 through The Hague'; how_long: missing, GOLD [135]"
+        },
+        {
+          "gold": "event12",
+          "system": "event11",
+          "similarity": 1.0,
+          "gold_label": "lunch",
+          "system_label": "lunch",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 1 GOLD values matched: collected ['lunch'], GOLD ['rice with chicken stew']; with_what: missing, GOLD ['lunch box', 'microwave']; with_whom: missing, GOLD ['mechanic Dennis']; where 0.83: the best match is 'canteen', GOLD value 2 of 6, which scores 5/6, the most specific GOLD value is 'canteen at the bus depot'; how_long: missing, GOLD [30]"
+        }
+      ],
+      "entity_alignment": {
+        "kofi": "kofi",
+        "dennis": "dennis",
+        "drivers": "other_bus_drivers",
+        "priya": "priya"
+      }
+    },
+    "jaccard": {
+      "events": {
+        "tp": 2.0,
+        "fp": 11.0,
+        "fn": 18.0,
+        "tn": null,
+        "precision": 0.154,
+        "recall": 0.1,
+        "f1": 0.121
+      },
+      "roles": {
+        "total": {
+          "tp": 9.0,
+          "fp": 52.0,
+          "fn": 120.0,
+          "tn": 0.0,
+          "precision": 0.148,
+          "recall": 0.07,
+          "f1": 0.095
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 13.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.133,
+          "f1": 0.143
+        },
+        "with_what": {
+          "tp": 1.0,
+          "fp": 1.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 0.5,
+          "recall": 0.05,
+          "f1": 0.091
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 6.0,
+          "fn": 14.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 2.0,
+          "fp": 8.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.2,
+          "recall": 0.1,
+          "f1": 0.133
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 4.0,
+          "fn": 20.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 5.433,
+          "fp": 69.567,
+          "fn": 141.567,
+          "tn": null,
+          "precision": 0.072,
+          "recall": 0.037,
+          "f1": 0.049
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "what": {
+          "tp": 0.0,
+          "fp": 21.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 2.0,
+          "fn": 29.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 12.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 1.433,
+          "fp": 8.567,
+          "fn": 18.567,
+          "tn": null,
+          "precision": 0.143,
+          "recall": 0.072,
+          "f1": 0.096
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 4.0,
+          "fn": 20.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event6",
+          "system": "event3",
+          "similarity": 0.75,
+          "gold_label": "driving the bus",
+          "system_label": "shift",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'shift' instead of 'driving the bus'; what 0.00 of 1 GOLD values matched: collected ['model', 'shift', 'coffee', 'ended shift'], GOLD ['bus line 24']; with_what 0.00 of 1 GOLD values matched: collected ['a coffee'], GOLD ['city bus']; with_whom: missing, GOLD ['passengers']; where 0.60: the best match is 'the Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'bus line 24 through The Hague'; how_long: missing, GOLD [135]"
+        },
+        {
+          "gold": "event12",
+          "system": "event11",
+          "similarity": 1.0,
+          "gold_label": "lunch",
+          "system_label": "lunch",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 1 GOLD values matched: collected ['lunch'], GOLD ['rice with chicken stew']; with_what: missing, GOLD ['lunch box', 'microwave']; with_whom: missing, GOLD ['mechanic Dennis']; where 0.83: the best match is 'canteen', GOLD value 2 of 6, which scores 5/6, the most specific GOLD value is 'canteen at the bus depot'; how_long: missing, GOLD [30]"
+        }
+      ],
+      "entity_alignment": {
+        "kofi": "kofi",
+        "dennis": "dennis",
+        "drivers": "other_bus_drivers",
+        "boys_mother": "a_mother",
+        "priya": "priya"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "gold": "../data/live_gold/day6_marieke_translator.json",
+  "system": "../conversations/2026-12-09_1516_marike_group1_v0.5.5/day.json",
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "nr_of_turns": 62,
+  "nr_of_agent_turns": 31,
+  "nr_of_user_turns": 31,
+  "counts": {
+    "nr_of_events": {
+      "total": 12.0,
+      "average_per_user_turn": 0.387,
+      "ratio_per_turn": 0.194
+    },
+    "nr_of_roles": {
+      "total": 66.0,
+      "average_per_user_turn": 2.129,
+      "ratio_per_turn": 1.065
+    },
+    "nr_of_correct_events_exact": {
+      "total": 4.0,
+      "average_per_user_turn": 0.129,
+      "ratio_per_turn": 0.065
+    },
+    "nr_of_correct_events_jaccard": {
+      "total": 5.0,
+      "average_per_user_turn": 0.161,
+      "ratio_per_turn": 0.081
+    },
+    "nr_of_correct_roles_exact": {
+      "total": 4.567,
+      "average_per_user_turn": 0.147,
+      "ratio_per_turn": 0.074
+    },
+    "nr_of_correct_roles_jaccard": {
+      "total": 9.312,
+      "average_per_user_turn": 0.3,
+      "ratio_per_turn": 0.15
+    }
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "waking up",
+      "bed",
+      "null"
+    ],
+    "description": "waking up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "Okay! Where did you wake up, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 7"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "talking at our kitchen table and it took 20 minutes."
+      }
+    ],
+    "where": [
+      "bed",
+      "null",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": [
+      "null"
+    ]
+  },
+  "event2": {
+    "event_type": "leisure",
+    "event_label": "reading",
+    "who": [
+      "Marike"
+    ],
+    "what": "<PHOTO>",
+    "description": "reading a book",
+    "agent_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "Alright, thanks! I see a cozy living room scene featuring a coffee table with an open box containing two copies of the book 'De stille zee', alongside a mug, a candle, and a vase of hydrangeas. What was happening here, and when was it?"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "When did you start reading, and how long did it take?"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "When did reading start, and how long did it take?"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Sounds good. What did you do between seven and half past nine?"
+      },
+      {
+        "turn_id": 58,
+        "utterance": "When did you start reading, and how long did it take?"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "When did you start reading, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Yes."
+      },
+      {
+        "turn_id": 33,
+        "utterance": "footprints of my translations arrived. brought them to me at 1345. And my name was on the cover."
+      },
+      {
+        "turn_id": 35,
+        "utterance": "I read it much later later before going to sleep at half past seven."
+      },
+      {
+        "turn_id": 57,
+        "utterance": "At that time I was reading the printed translations on the sofa."
+      },
+      {
+        "turn_id": 59,
+        "utterance": "I started reading it 1910. 30 And it took about two hours."
+      },
+      {
+        "turn_id": 61,
+        "utterance": "I started reading half past 7 and I was with Eric. on the software."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": "<PHOTO>",
+    "with_whom": [
+      "Eric"
+    ],
+    "photo": {
+      "file": "0c13b65d-c9bb-4f81-9793-d0b25683e94a",
+      "note": "A cozy living room scene featuring a coffee table with an open box containing two copies of the book 'De stille zee', alongside a mug, a candle, and a vase of hydrangeas.",
+      "fills": [
+        "where",
+        "what",
+        "with_what"
+      ],
+      "gold": {
+        "where": [
+          "living room of their house",
+          "sofa",
+          "and you can refer to me as she",
+          "Europe"
+        ],
+        "what": [
+          "a book",
+          "reading",
+          "printed translations"
+        ],
+        "with_what": [
+          "a mug",
+          "a candle",
+          "a vase of hydrangeas",
+          "sofa"
+        ]
+      }
+    }
+  },
+  "event3": {
+    "event_type": "leisure",
+    "event_label": "scrolling social media",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "social media"
+    ],
+    "description": "scrolling social media",
+    "agent_turn": [
+      {
+        "turn_id": 36,
+        "utterance": "Cool. What did you do between twenty past ten and quarter to six?"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "When did you start scrolling social media, and where were you?"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "When did you start scrolling social media, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Well, I scrolled social media, checked"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Instagram answered some messages, translated the chapter of my new book and I walked my dog in the park"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "who is Max and plates some balls with him."
+      }
+    ],
+    "where": [
+      "park",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "walking dog",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "walking a dog",
+      "walking dog",
+      "dog"
+    ],
+    "description": "walking a dog",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "When did you start scrolling social media, and where were you?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "Okay! When did you start walking your dog, and how long did it take?"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "What time did your walk start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "Instagram answered some messages, translated the chapter of my new book and I walked my dog in the park"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "It was 12. 30 and it took"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "45 minutes we went to a comfort park"
+      }
+    ],
+    "where": [
+      "park",
+      "Park",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "pet_care",
+    "event_label": "plates balls with Max",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "plates balls"
+    ],
+    "description": "plates balls with Max",
+    "agent_turn": [
+      {
+        "turn_id": 40,
+        "utterance": "When did you start scrolling social media, and how long did it take?"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "Nice. When did we start plates balls with Max, and where were we?"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "When did it start, and where were we?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 41,
+        "utterance": "who is Max and plates some balls with him."
+      },
+      {
+        "turn_id": 47,
+        "utterance": "It was in the Park"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "and while we were walking."
+      }
+    ],
+    "where": [],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "balls"
+    ],
+    "with_whom": [
+      "Max"
+    ]
+  },
+  "event6": {
+    "event_type": "social",
+    "event_label": "scrolling social media",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "social media",
+      "meeting a neighbor"
+    ],
+    "description": "scrolling social media",
+    "agent_turn": [
+      {
+        "turn_id": 62,
+        "utterance": "Oh nice. What did you do between half past nine and twenty past ten?"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "When did it start, and how long did scrolling social media take?"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "When did it start, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 63,
+        "utterance": "I was scrolling social media\n and I was in bed."
+      },
+      {
+        "turn_id": 65,
+        "utterance": "It took about half an hour It started half past"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "Well, it started at half past nine and I was with Eric."
+      }
+    ],
+    "where": [
+      "bed",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "09:30",
+      "half past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "Eric"
+    ]
+  },
+  "event7": {
+    "event_type": "social",
+    "event_label": "meeting a neighbor",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "drinks and conversation",
+      "listening",
+      "meeting a neighbor",
+      "talking"
+    ],
+    "description": "neighbor and I are talking",
+    "agent_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "Oh, a photo! Let's talk about that first. I see two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table. What was happening here, and when was it?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "What time did your meeting with Joke start, and how long did it take?"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Where were you, and how long did it take for your neighbor to visit?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "It was at 20 past 10 My neighbor, Joke,"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "just visited me for a coffee and return me my dish."
+      },
+      {
+        "turn_id": 13,
+        "utterance": "It was in my kitchen."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "10:20",
+      "twenty past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "fdfe84c5-579e-4b34-a9c0-d6fdda32d2a9",
+      "note": "Two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table.",
+      "fills": [
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "with_whom": [
+          "Joke",
+          "neighbor Joke",
+          "our neighbors",
+          "a neighbor",
+          "Eric"
+        ],
+        "where": [
+          "my house",
+          "and you can refer to me as she",
+          "Europe",
+          "kitchen",
+          "bed"
+        ]
+      }
+    }
+  },
+  "event8": {
+    "event_type": "social",
+    "event_label": "visit for coffee",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "visit for coffee",
+      "return dish",
+      "listening"
+    ],
+    "description": "visit for coffee",
+    "agent_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "What time did your meeting with Joke start, and how long did it take?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Nice. When did your coffee visit start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "just visited me for a coffee and return me my dish."
+      },
+      {
+        "turn_id": 17,
+        "utterance": "It started at 10 20 in the morning listening and we were in my house."
+      }
+    ],
+    "where": [
+      "my house",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "10:20",
+      "twenty past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Joke"
+    ]
+  },
+  "event9": {
+    "event_type": "household",
+    "event_label": "cooking",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "cooking"
+    ],
+    "description": "cooking in the kitchen",
+    "agent_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Where were you, and how long did it take for your neighbor to visit?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Ah, alright. When did cooking start, and how long did it take?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "How long did cooking take, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "It was in my kitchen."
+      },
+      {
+        "turn_id": 19,
+        "utterance": "I was cooking much later in the evening quarter to six."
+      },
+      {
+        "turn_id": 21,
+        "utterance": "It took 45 five minutes, and I've done it with my Eric and I have cooked chicken theory."
+      }
+    ],
+    "where": [
+      "kitchen of their house",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "17:45",
+      "quarter to six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "chicken theory"
+    ],
+    "with_whom": [
+      "Eric"
+    ]
+  },
+  "event10": {
+    "event_type": "social",
+    "event_label": "talking at our kitchen table",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "talking"
+    ],
+    "description": "talking at our kitchen table",
+    "agent_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "Okay! Where did you wake up, and how long did it take?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Sounds good. When did it start, and where were you?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "What time did you start talking at your kitchen table, and what did you use to do so?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "talking at our kitchen table and it took 20 minutes."
+      },
+      {
+        "turn_id": 23,
+        "utterance": "It started at 17 45 and I was in my kitchen."
+      },
+      {
+        "turn_id": 25,
+        "utterance": "We started having dinner at half past six."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": [
+      "our neighbors"
+    ]
+  },
+  "event11": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "dinner"
+    ],
+    "description": "having dinner",
+    "agent_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "What time did you start talking at your kitchen table, and what did you use to do so?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Oh nice. How long did dinner take, and who were you with?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "How long did dinner take, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 25,
+        "utterance": "We started having dinner at half past six."
+      },
+      {
+        "turn_id": 27,
+        "utterance": "had some red wine and toasted to my new book."
+      },
+      {
+        "turn_id": 29,
+        "utterance": "The dinner took about half an hour and I was with my husband Eric."
+      }
+    ],
+    "where": [
+      "kitchen of their house",
+      "and you can refer to me as she",
+      "Europe"
+    ],
+    "when": [
+      "18:30",
+      "half past six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "Eric"
+    ]
+  },
+  "event12": {
+    "event_type": "social",
+    "event_label": "checking social media",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "social media"
+    ],
+    "description": "checking social media",
+    "agent_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "Ah, alright. What did you do between half past seven and twenty past ten?"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "When did you check social media, and where were you?"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "Where were you and how long did it take you to check social media?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 51,
+        "utterance": "I have checked social media the Red Sun\n Kong Congratulations from my colleagues and friends about my new book."
+      },
+      {
+        "turn_id": 53,
+        "utterance": "I started checking it at 21:30"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "and I was in my bed."
+      }
+    ],
+    "where": [],
+    "when": [
+      "21:30",
+      "half past nine",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [
+      "Red Sun"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marike",
+      "name": "Marike",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Marike"
+        }
+      ]
+    },
+    {
+      "entity_id": "joke",
+      "name": "Joke",
+      "type": "person",
+      "description": "Marike's neighbor",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "photo.gold.with_whom",
+          "mention": "Joke"
+        },
+        {
+          "event": "event7",
+          "field": "photo.gold.with_whom",
+          "mention": "neighbor Joke"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "Joke"
+        }
+      ]
+    },
+    {
+      "entity_id": "our_neighbors",
+      "name": "our neighbors",
+      "type": "group",
+      "description": "Marike's neighbors",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "photo.gold.with_whom",
+          "mention": "our neighbors"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "our neighbors"
+        }
+      ]
+    },
+    {
+      "entity_id": "eric",
+      "name": "Eric",
+      "type": "person",
+      "description": "Marike's colleague",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "Eric"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "Eric"
+        },
+        {
+          "event": "event7",
+          "field": "photo.gold.with_whom",
+          "mention": "Eric"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "Eric"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "Eric"
+        }
+      ]
+    },
+    {
+      "entity_id": "max",
+      "name": "Max",
+      "type": "person",
+      "description": "Marike's colleague",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "Max"
+        }
+      ]
+    },
+    {
+      "entity_id": "null",
+      "name": "null",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "null"
+        }
+      ]
+    },
+    {
+      "entity_id": "a_neighbor",
+      "name": "a neighbor",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "photo.gold.with_whom",
+          "mention": "a neighbor"
+        }
+      ]
+    }
+  ]
+}

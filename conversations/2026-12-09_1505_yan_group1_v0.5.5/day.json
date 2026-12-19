@@ -1,0 +1,1275 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "my wife"
+    ],
+    "description": "woke up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "Yeah, I woke up at 6:30 with my wife."
+      }
+    ],
+    "where": [
+      "bedroom of my house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:30",
+      "half past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "my wife"
+    ]
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "breakfast",
+      "pancakes"
+    ],
+    "description": "had breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 20,
+        "utterance": "When did your walk with Bruno start, and how long did it take?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Oh nice. What time did breakfast start, and where were we?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 21,
+        "utterance": "new espresso machine And then we had breakfast."
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Breakfast started at 7:30am was at my kitchen table with"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "blueberries"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "leisure",
+    "event_label": "started at around 7:30",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "started at around 7:30",
+      "breakfast",
+      "started work"
+    ],
+    "description": "started at around 7:30",
+    "agent_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "When did your nice time with your wife start, and how long did it take?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Alright, thanks! Where were you and how long did it take?"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "Where were you during the activity that started at around 7:30?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 25,
+        "utterance": "started at around 7:30."
+      },
+      {
+        "turn_id": 29,
+        "utterance": "We had pancakes. with blueberries for breakfast."
+      },
+      {
+        "turn_id": 31,
+        "utterance": "There was breakfast. was in my kitchen."
+      }
+    ],
+    "where": [
+      "kitchen",
+      "kitchen of his house",
+      "his house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "pet_care",
+    "event_label": "walking",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "dog",
+      "walking in the dunes",
+      "walking my dog"
+    ],
+    "description": "walking a pet",
+    "agent_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "Cool. What did you do between nine and half past ten?"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "What time did you start walking, and where were you?"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "What time did you start walking, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 33,
+        "utterance": "Between nine and half past ten essentially Actually, I was with my dog\n uh"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "I met my\n friend Hans\n we were doing bird watching."
+      },
+      {
+        "turn_id": 37,
+        "utterance": "I was by the"
+      }
+    ],
+    "where": [
+      "dunes, sand dunes in Bergen",
+      "Bergen",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "my dog",
+      "dog"
+    ]
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "bird watching",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "bird watching"
+    ],
+    "description": "bird watching",
+    "agent_turn": [
+      {
+        "turn_id": 42,
+        "utterance": "What time did the activity start and how long did it take?"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "Ah, alright. How long did it take, and who were you bird watching with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 43,
+        "utterance": "Walking in the dunes bird watching"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "I was bird watching with Hans and Brie Bruno, my dog."
+      }
+    ],
+    "where": [
+      "dunes, sand dunes in Bergen",
+      "Bergen",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Hans",
+      "Brie Bruno"
+    ]
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "lunch"
+    ],
+    "description": "had lunch",
+    "agent_turn": [
+      {
+        "turn_id": 54,
+        "utterance": "Oh nice. What did you do in the afternoon?"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "Alright, thanks! When did you start lunch, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 55,
+        "utterance": "dunes in Bergen After this, I went back home to have lunch with my wife."
+      },
+      {
+        "turn_id": 61,
+        "utterance": "for 120 minutes."
+      }
+    ],
+    "where": [
+      "home",
+      "kitchen of his house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": [
+      "wife"
+    ]
+  },
+  "event7": {
+    "event_type": "leisure",
+    "event_label": "dunes, sand dunes in Bergen",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "dunes, sand dunes in Bergen"
+    ],
+    "description": "went to dunes, sand dunes in Bergen",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Okay! What did you do between half past seven and nine?"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "When did it start, and how long did the activity take?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "What time did the activity start and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "dunes, sand dunes in Bergen And then I started"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "around 9:00."
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Walking in the dunes bird watching"
+      }
+    ],
+    "where": [
+      "dunes, sand dunes in Bergen",
+      "Bergen",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "birdwatching",
+    "who": [
+      "Yan"
+    ],
+    "what": "<PHOTO>",
+    "description": "birdwatching",
+    "agent_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "Oh, a photo! Let's talk about that first. I see a large bird of prey, likely an eagle, is captured mid-flight as it dives into water to catch a fish, with sandy dunes and grassy vegetation in the background. What was happening here, and when was it?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "What time did birdwatching start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Yeah, it was in the morning I went to Bergen next to the And then I was birdwatching with my friend Han And then we captured white-tailed eagle fishing"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Yeah, I was bird watching from 9:00 a.m. am and And then we saw the email. 10:30"
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Han",
+      "Hans"
+    ],
+    "photo": {
+      "file": "540a9576-1149-4344-900a-c1ae8f7944b3",
+      "note": "A large bird of prey, likely an eagle, is captured mid-flight as it dives into water to catch a fish, with sandy dunes and grassy vegetation in the background.",
+      "fills": [
+        "where",
+        "what"
+      ],
+      "gold": {
+        "where": [
+          "Bergen",
+          "Alkmaar in the Netherlands",
+          "Europe"
+        ],
+        "what": [
+          "white-tailed eagle",
+          "birdwatching",
+          "email"
+        ]
+      }
+    }
+  },
+  "event9": {
+    "event_type": "leisure",
+    "event_label": "nice time",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "nice time"
+    ],
+    "description": "spending time",
+    "agent_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "When did you start walking, and how long did it take?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Sounds good. When did your nice time start, and how long did it take?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "When did your nice time with your wife start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "we return home. and I had a nice with my wife\n in our neighborhood"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Well, breakfast"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "started at around 7:30."
+      }
+    ],
+    "where": [
+      "neighborhood",
+      "dunes, sand dunes in Bergen",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "wife"
+    ]
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "apple pie",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "apple pie"
+    ],
+    "description": "eating a pie",
+    "agent_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "Nice. I see two men are enjoying coffee and cake at an outdoor table on a wooden deck overlooking the ocean, with a dog resting nearby. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 45,
+        "utterance": "started at 9:00 and ended around 11:00. After that I will went to have and apple pie with my friend Hans. see the picture I just sent you."
+      }
+    ],
+    "where": [],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "8598c56f-1562-4ba1-933f-beb50585ac83",
+      "note": "Two men are enjoying coffee and cake at an outdoor table on a wooden deck overlooking the ocean, with a dog resting nearby.",
+      "fills": [
+        "with_whom"
+      ],
+      "gold": {
+        "with_whom": [
+          "Hans"
+        ]
+      }
+    }
+  },
+  "event11": {
+    "event_type": "leisure",
+    "event_label": "nice time",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "nice time",
+      "walking"
+    ],
+    "description": "having a nice time",
+    "agent_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "Sounds good. What did you do after apple pie?"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "When did it start, and where were we?"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "When did it start, and where were we?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "It lasted two hours."
+      },
+      {
+        "turn_id": 51,
+        "utterance": "It started at"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "It started at 9:00 and it lasted for two hours.\n We were in the sand"
+      }
+    ],
+    "where": [
+      "sand",
+      "home",
+      "kitchen of his house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [],
+    "with_whom": [
+      "wife"
+    ]
+  },
+  "event12": {
+    "event_type": "leisure",
+    "event_label": "dunes in Bergen",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "dunes",
+      "dunes in Bergen"
+    ],
+    "description": "went to dunes in Bergen",
+    "agent_turn": [
+      {
+        "turn_id": 54,
+        "utterance": "Oh nice. What did you do in the afternoon?"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "What time did the dunes in Bergen activity start, and how long did it take?"
+      },
+      {
+        "turn_id": 58,
+        "utterance": "What time did the dunes in Bergen activity start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 55,
+        "utterance": "dunes in Bergen After this, I went back home to have lunch with my wife."
+      },
+      {
+        "turn_id": 57,
+        "utterance": "and the cheese and bread?"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "Dune started at 9 a.m.\n And he."
+      }
+    ],
+    "where": [
+      "dunes in Bergen",
+      "Bergen",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 90,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event13": {
+    "event_type": "social",
+    "event_label": "saw the email",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "birds",
+      "an email",
+      "saw the email"
+    ],
+    "description": "saw the email",
+    "agent_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "What time did birdwatching start, and how long did it take?"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Nice. How long did seeing the email take, and what was it about?"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "How long did the bird watching last, and what was that email about?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Yeah, I was bird watching from 9:00 a.m. am and And then we saw the email. 10:30"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "It was not an email, it was an e-mail. Eagle."
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Yeah, the bird watching was from 9 a.m. till 11 a.m."
+      }
+    ],
+    "where": [
+      "Bergen",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "Han"
+    ]
+  },
+  "event14": {
+    "event_type": "pet_care",
+    "event_label": "walking",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "Bruno",
+      "dog"
+    ],
+    "description": "walking a pet",
+    "agent_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "Ah, alright. What did you do between half past six and nine?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "When did you start walking, and how long did it take?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "When did your walk with Bruno start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "yeah then I walked\n my dog after waking up my dog Bruno. walking around the canal"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "we return home. and I had a nice with my wife\n in our neighborhood"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "new espresso machine And then we had breakfast."
+      }
+    ],
+    "where": [
+      "canal",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "Bruno"
+    ],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "leisure",
+    "event_label": "cheese and bread",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "cheese and bread"
+    ],
+    "description": "eating cheese and bread",
+    "agent_turn": [
+      {
+        "turn_id": 56,
+        "utterance": "What time did the dunes in Bergen activity start, and how long did it take?"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "Cool. When did the cheese and bread start, and where were we?"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "When did you have cheese and bread, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 57,
+        "utterance": "and the cheese and bread?"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "After lunch, Bruno When I had a nap in my"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "I was at home in my kitchen and I had it at 1pm"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event16": {
+    "event_type": "leisure",
+    "event_label": "nap",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "nap"
+    ],
+    "description": "having a nap",
+    "agent_turn": [
+      {
+        "turn_id": 62,
+        "utterance": "Cool. When did the cheese and bread start, and where were we?"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "Okay! What time did your nap start, and how long did it last?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 63,
+        "utterance": "After lunch, Bruno When I had a nap in my"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "My nap started at 1:30 p.m. and it lasted for 40 minutes."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 40,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event17": {
+    "event_type": "leisure",
+    "event_label": "in living room",
+    "who": [
+      "Yan"
+    ],
+    "what": [],
+    "description": "in living room",
+    "agent_turn": [
+      {
+        "turn_id": 68,
+        "utterance": "Nice. What did you do between half past ten and one?"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "When did it start in your living room, and how long did it take?"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "What time did your nap start, and how long did it last?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 69,
+        "utterance": "I was in my living room."
+      },
+      {
+        "turn_id": 71,
+        "utterance": "Yeah, my nap started at 1.30 p.m. and it lasted for forty five"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "After my nap, I went I went to the garden and read: the rest of the news"
+      }
+    ],
+    "where": [
+      "living room",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event18": {
+    "event_type": "leisure",
+    "event_label": "reading",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "the rest of the news"
+    ],
+    "description": "reading the rest of the news",
+    "agent_turn": [
+      {
+        "turn_id": 72,
+        "utterance": "What time did your nap start, and how long did it last?"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "Ah, alright. What time did your reading start, and how long did it take?"
+      },
+      {
+        "turn_id": 76,
+        "utterance": "What time did reading start and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 73,
+        "utterance": "After my nap, I went I went to the garden and read: the rest of the news"
+      },
+      {
+        "turn_id": 75,
+        "utterance": "It started at 2:15 and it ended at 3 p.m."
+      },
+      {
+        "turn_id": 77,
+        "utterance": "The same, 2:15 pm until 3 p.m. I am."
+      }
+    ],
+    "where": [
+      "garden",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:15",
+      "quarter past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event19": {
+    "event_type": "work",
+    "event_label": "started at around 2:15",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "work",
+      "reading",
+      "having cookies"
+    ],
+    "description": "started work",
+    "agent_turn": [
+      {
+        "turn_id": 74,
+        "utterance": "Ah, alright. What time did your reading start, and how long did it take?"
+      },
+      {
+        "turn_id": 78,
+        "utterance": "Sounds good. How long did the activity take, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 75,
+        "utterance": "It started at 2:15 and it ended at 3 p.m."
+      },
+      {
+        "turn_id": 79,
+        "utterance": "Then after reading my My wife, Elsa. arrived with our grandkids. mace and we had cookies in the garden together."
+      }
+    ],
+    "where": [
+      "garden",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:15",
+      "quarter past two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "grandkids"
+    ],
+    "with_whom": [
+      "Elsa"
+    ]
+  },
+  "event20": {
+    "event_type": "work",
+    "event_label": "ended at 3 p.m.",
+    "who": [
+      "Yan"
+    ],
+    "what": [
+      "work"
+    ],
+    "description": "ended work",
+    "agent_turn": [
+      {
+        "turn_id": 74,
+        "utterance": "Ah, alright. What time did your reading start, and how long did it take?"
+      },
+      {
+        "turn_id": 80,
+        "utterance": "Oh nice. How long did the activity take, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 75,
+        "utterance": "It started at 2:15 and it ended at 3 p.m."
+      },
+      {
+        "turn_id": 81,
+        "utterance": "Yeah, it was a about one hour"
+      }
+    ],
+    "where": [
+      "garden",
+      "Alkmaar in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "yan",
+      "name": "Yan",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Yan"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Yan"
+        }
+      ]
+    },
+    {
+      "entity_id": "wife",
+      "name": "wife",
+      "type": "person",
+      "description": "Yan's spouse",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "my wife"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "wife"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "wife"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "wife"
+        }
+      ]
+    },
+    {
+      "entity_id": "dog",
+      "name": "dog",
+      "type": "animal",
+      "description": "Yan's pet",
+      "mentions": [
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "my dog"
+        },
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "dog"
+        }
+      ]
+    },
+    {
+      "entity_id": "hans",
+      "name": "Hans",
+      "type": "person",
+      "description": "Yan's colleague",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "Hans"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "Hans"
+        },
+        {
+          "event": "event10",
+          "field": "photo.gold.with_whom",
+          "mention": "Hans"
+        }
+      ]
+    },
+    {
+      "entity_id": "brie_bruno",
+      "name": "Brie Bruno",
+      "type": "person",
+      "description": "Yan's colleague",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "Brie Bruno"
+        }
+      ]
+    },
+    {
+      "entity_id": "han",
+      "name": "Han",
+      "type": "person",
+      "description": "Yan's colleague",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "Han"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "Han"
+        }
+      ]
+    },
+    {
+      "entity_id": "elsa",
+      "name": "Elsa",
+      "type": "person",
+      "description": "Yan's colleague",
+      "mentions": [
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "Elsa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "scenario_id": "77e9a55a-5a00-4571-a53b-d56aac7ca7af",
+  "name": "Emma",
+  "agent": "group1",
+  "date": "2026-12-09 13:02",
+  "commit": "8f92fa6",
+  "version": "v0.5",
+  "note": "test chat 9 Dec, after the am/pm fix (8f92fa6)",
+  "nr_of_turns": 36,
+  "day_file": "day_emma_group1_t0.7_20261209_1302.json"
+}

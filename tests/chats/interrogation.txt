@@ -1,0 +1,11 @@
+# no "who were you with" for personal care, never ask again what was said, not the same question shape every time
+# (Sara, 2 Dec: "how long ... and who were you with?" 3 times in a row, "i told you already")
+My name is Sara, she/her.
+Breda, the Netherlands.
+I woke up at 7:25 and took a shower at 7:30, that took 30 minutes.
+Then I had breakfast at home from 8 to 8:30, with my mom on a video call.
+I left the house at 8:30 and took the bus to work.
+that's everything
+EXPECT not_asked=with_whom@shower
+EXPECT not_asked=how_long@breakfast
+EXPECT shower start=07:30 how_long=30

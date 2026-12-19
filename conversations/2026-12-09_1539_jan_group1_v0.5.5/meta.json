@@ -1,0 +1,11 @@
+{
+  "scenario_id": "aca23a12-6275-4191-b706-909f960958b7",
+  "name": "Jan",
+  "agent": "group1",
+  "date": "2026-12-09 15:39",
+  "commit": "430c854",
+  "version": "v0.5.5",
+  "note": "live evaluation 9 Dec, course simulated user (text), persona day13_jan_birdwatcher",
+  "nr_of_turns": 57,
+  "day_file": "day_jan_group1_t0.7_20261209_1539.json"
+}

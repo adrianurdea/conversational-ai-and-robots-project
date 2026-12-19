@@ -1,0 +1,552 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "wake up"
+    ],
+    "description": "wake up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "Where did you wake up, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "My day started at 7:30 and the first thing I did was wake up."
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Waking up took 10 minutes, I woke up in my student flat in Amsterdam Oost."
+      }
+    ],
+    "where": [
+      "student flat",
+      "flat",
+      "Amsterdam Oost",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "shower",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "shower"
+    ],
+    "description": "Emma had a shower",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Okay! What did you do after waking up?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "When did you start your shower, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "I had a shower for 20 minutes."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "I showered at 7:40 for twenty minutes. Nobody was with me, I was alone in the bathroom."
+      }
+    ],
+    "where": [
+      "bathroom of her house",
+      "bathroom",
+      "her house",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "07:40",
+      "twenty to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "breakfast",
+      "breakfast with Lotte"
+    ],
+    "description": "Emma had breakfast with her flatmate Lotte",
+    "agent_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Nice. What did you do after shower?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "What time did your breakfast with Lotte start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "I had breakfast with my flatmate Lotte for 20 minutes."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "The breakfast started at 8 AM and I finished at twenty past eight. I was in my Amsterdam flat, in a shared kitchen."
+      }
+    ],
+    "where": [
+      "shared kitchen of her Amsterdam flat"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": [
+      "Lotte"
+    ]
+  },
+  "event4": {
+    "event_type": "social",
+    "event_label": "coffee with the neighbour",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "coffee break",
+      "coffee",
+      "watching a series"
+    ],
+    "description": "coffee break",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "What time did your breakfast with Lotte start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "The breakfast started at 8 AM and I finished at twenty past eight. I was in my Amsterdam flat, in a shared kitchen."
+      }
+    ],
+    "where": [
+      "shared kitchen of her Amsterdam flat",
+      "university campus",
+      "the neighbour's house",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "08:20",
+      "twenty past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 25,
+    "with_what": [
+      "Jonas",
+      "Mila"
+    ],
+    "with_whom": [
+      "the neighbour"
+    ]
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "attending lecture",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "attending lecture"
+    ],
+    "description": "going to university for a lecture",
+    "agent_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Ah, alright. What did you do after breakfast?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "When did your lecture start, and how long did the entire day take?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "How long did it take to attend your lecture and what did you do afterward?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "I cycled to university for my lecture, then I had a coffee with Jonas and Mila. After that, we had lunch on the university campus, which was cute. And only after that, I did grocery shopping."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "The lecture started at 8:45. My overall day was quite long."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "the duration of the lecture was 75 minutes."
+      }
+    ],
+    "where": [
+      "university",
+      "university campus",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "08:45",
+      "quarter to nine",
+      "9 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 75,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "lunch"
+    ],
+    "description": "having lunch on the university campus",
+    "agent_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Ah, alright. What did you do after breakfast?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Sounds good. What time did lunch start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "I cycled to university for my lecture, then I had a coffee with Jonas and Mila. After that, we had lunch on the university campus, which was cute. And only after that, I did grocery shopping."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "Lunch started at 12, and it took 30 minutes."
+      }
+    ],
+    "where": [
+      "university campus",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "shopping",
+    "event_label": "grocery shopping",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "grocery shopping",
+      "food"
+    ],
+    "description": "doing grocery shopping",
+    "agent_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Ah, alright. What did you do after breakfast?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh nice. When did grocery shopping start, and how long did it take?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "When did grocery shopping start, and who were you with after lunch?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "I cycled to university for my lecture, then I had a coffee with Jonas and Mila. After that, we had lunch on the university campus, which was cute. And only after that, I did grocery shopping."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Immediately after lunch. It took 30 minutes to gather everything from the store. I had to buy food for tonight's dinner."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "It started at 12:30 and I was alone."
+      }
+    ],
+    "where": [
+      "university campus",
+      "grocery store",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "work",
+    "event_label": "signing an internship contract",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "internship agreement"
+    ],
+    "description": "signing an internship agreement",
+    "agent_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "I see a young woman is signing a document at a table while a smiling doctor in a lab coat observes her in a memory research lab. What was happening here, and when was it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "This was at 13:00. The woman is me and I signed an internship agreement with Dr. Bakker."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": "dd2cbbad-cf04-40a6-a178-5180e07ebc26",
+      "note": "A young woman is signing a document at a table while a smiling doctor in a lab coat observes her in a memory research lab.",
+      "fills": [
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "with_whom": [
+          "Dr. Bakker"
+        ],
+        "where": [
+          "memory research lab",
+          "Amsterdam",
+          "Europe"
+        ]
+      }
+    }
+  },
+  "event9": {
+    "event_type": "work",
+    "event_label": "doctor's visit",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "meeting his granddaughter"
+    ],
+    "description": "meeting his granddaughter",
+    "agent_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "I see a young woman is signing a document at a table while a smiling doctor in a lab coat observes her in a memory research lab. What was happening here, and when was it?"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Cool. What time did it start and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "This was at 13:00. The woman is me and I signed an internship agreement with Dr. Bakker."
+      },
+      {
+        "turn_id": 33,
+        "utterance": "As I said, it started at 13:00. I was at the city hospital, at the memory research lab."
+      }
+    ],
+    "where": [
+      "city hospital",
+      "memory research lab",
+      "Amsterdam",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "his granddaughter"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "emma",
+      "name": "Emma",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Emma"
+        }
+      ]
+    },
+    {
+      "entity_id": "lotte",
+      "name": "Lotte",
+      "type": "person",
+      "description": "Emma's friend",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "Lotte"
+        }
+      ]
+    },
+    {
+      "entity_id": "the_neighbour",
+      "name": "the neighbour",
+      "type": "group",
+      "description": "Emma's neighbor",
+      "mentions": [
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "the neighbour"
+        }
+      ]
+    },
+    {
+      "entity_id": "dr_bakker",
+      "name": "Dr. Bakker",
+      "type": "person",
+      "description": "Emma's colleague",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "photo.gold.with_whom",
+          "mention": "Dr. Bakker"
+        }
+      ]
+    },
+    {
+      "entity_id": "his_granddaughter",
+      "name": "his granddaughter",
+      "type": "person",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his granddaughter"
+        }
+      ]
+    }
+  ]
+}

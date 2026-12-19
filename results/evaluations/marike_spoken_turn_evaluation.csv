@@ -1,0 +1,65 @@
+Turn;Turn nr.;Speaker;Response;Event;nr_of_events;nr_of_roles;nr_of_correct_events_exact;nr_of_correct_events_jaccard;nr_of_correct_roles_exact;nr_of_correct_roles_jaccard
+turn5;0;AGENT;What time did your day start, and what was the first thing you did?;event1;;;;;;
+turn6;1;Marike;I woke up at 7;event1;1;5;1;1;1.167;1.167
+turn14;2;AGENT;Okay! Where did you wake up, and how long did it take?;event1,event10;;;;;;
+turn15;3;Marike;talking at our kitchen table and it took 20 minutes.;event1,event10;1;6;0;0;0.0;0.5
+turn30;4;AGENT;Alright, thanks! I see a cozy living room scene featuring a coffee table with an open box containing two copies of the book 'De stille zee', alongside a mug, a candle, and a vase of hydrangeas. What was happening here, and when was it?;event2;;;;;;
+turn31;5;Marike;Yes.;event2;1;2;0;0;0;0
+turn32;6;AGENT;When did you start reading, and how long did it take?;event2;;;;;;
+turn33;7;Marike;footprints of my translations arrived. brought them to me at 1345. And my name was on the cover.;event2;0;0;0;0;0;0
+turn34;8;AGENT;When did reading start, and how long did it take?;event2;;;;;;
+turn35;9;Marike;I read it much later later before going to sleep at half past seven.;event2;0;0;0;0;0;0
+turn56;10;AGENT;Sounds good. What did you do between seven and half past nine?;event2;;;;;;
+turn57;11;Marike;At that time I was reading the printed translations on the sofa.;event2;0;2;0;0;0;0
+turn58;12;AGENT;When did you start reading, and how long did it take?;event2;;;;;;
+turn59;13;Marike;I started reading it 1910. 30 And it took about two hours.;event2;0;0;0;0;0;0
+turn60;14;AGENT;When did you start reading, and who were you with?;event2;;;;;;
+turn61;15;Marike;I started reading half past 7 and I was with Eric. on the software.;event2;0;3;0;0;0;0
+turn36;16;AGENT;Cool. What did you do between twenty past ten and quarter to six?;event3;;;;;;
+turn37;17;Marike;Well, I scrolled social media, checked;event3;1;3;0;0;0;0
+turn38;18;AGENT;When did you start scrolling social media, and where were you?;event3,event4;;;;;;
+turn39;19;Marike;Instagram answered some messages, translated the chapter of my new book and I walked my dog in the park;event3,event4;1;4;0;0;0;0
+turn40;20;AGENT;When did you start scrolling social media, and how long did it take?;event3,event5;;;;;;
+turn41;21;Marike;who is Max and plates some balls with him.;event3,event5;1;5;0;0;0;0
+turn42;22;AGENT;Okay! When did you start walking your dog, and how long did it take?;event4;;;;;;
+turn43;23;Marike;It was 12. 30 and it took;event4;0;0;0;0;0;0
+turn44;24;AGENT;What time did your walk start, and how long did it take?;event4;;;;;;
+turn45;25;Marike;45 minutes we went to a comfort park;event4;0;2;0;0;0;0
+turn46;26;AGENT;Nice. When did we start plates balls with Max, and where were we?;event5;;;;;;
+turn47;27;Marike;It was in the Park;event5;0;0;0;0;0;0
+turn48;28;AGENT;When did it start, and where were we?;event5;;;;;;
+turn49;29;Marike;and while we were walking.;event5;0;0;0;0;0;0
+turn62;30;AGENT;Oh nice. What did you do between half past nine and twenty past ten?;event6;;;;;;
+turn63;31;Marike;"I was scrolling social media
+ and I was in bed.";event6;1;4;0;0;0;0
+turn64;32;AGENT;When did it start, and how long did scrolling social media take?;event6;;;;;;
+turn65;33;Marike;It took about half an hour It started half past;event6;0;0;0;0;0;0
+turn66;34;AGENT;When did it start, and who were you with?;event6;;;;;;
+turn67;35;Marike;Well, it started at half past nine and I was with Eric.;event6;0;2;0;0;0;0
+turn8;36;AGENT;Oh, a photo! Let's talk about that first. I see two women are sitting at a blue wooden table in a kitchen, enjoying drinks and having a conversation while a dog rests under the table. What was happening here, and when was it?;event7;;;;;;
+turn9;37;Marike;It was at 20 past 10 My neighbor, Joke,;event7;1;4;0;0;0;0
+turn10;38;AGENT;What time did your meeting with Joke start, and how long did it take?;event7,event8;;;;;;
+turn11;39;Marike;just visited me for a coffee and return me my dish.;event7,event8;1;2;0;1;0;1.0
+turn12;40;AGENT;Where were you, and how long did it take for your neighbor to visit?;event7,event9;;;;;;
+turn13;41;Marike;It was in my kitchen.;event7,event9;1;4;1;1;0.2;0.611
+turn16;42;AGENT;Nice. When did your coffee visit start, and where were you?;event8;;;;;;
+turn17;43;Marike;It started at 10 20 in the morning listening and we were in my house.;event8;0;3;0;0;0;1.967
+turn18;44;AGENT;Ah, alright. When did cooking start, and how long did it take?;event9;;;;;;
+turn19;45;Marike;I was cooking much later in the evening quarter to six.;event9;0;2;0;0;1.0;1.0
+turn20;46;AGENT;How long did cooking take, and who were you with?;event9;;;;;;
+turn21;47;Marike;It took 45 five minutes, and I've done it with my Eric and I have cooked chicken theory.;event9;0;2;0;0;0.0;0.0
+turn22;48;AGENT;Sounds good. When did it start, and where were you?;event10;;;;;;
+turn23;49;Marike;It started at 17 45 and I was in my kitchen.;event10;0;1;0;0;0;0
+turn24;50;AGENT;What time did you start talking at your kitchen table, and what did you use to do so?;event10,event11;;;;;;
+turn25;51;Marike;We started having dinner at half past six.;event10,event11;1;4;1;1;1.2;2.067
+turn26;52;AGENT;Oh nice. How long did dinner take, and who were you with?;event11;;;;;;
+turn27;53;Marike;had some red wine and toasted to my new book.;event11;0;0;0;0;0;0
+turn28;54;AGENT;How long did dinner take, and who were you with?;event11;;;;;;
+turn29;55;Marike;The dinner took about half an hour and I was with my husband Eric.;event11;0;2;0;0;0.0;0.0
+turn50;56;AGENT;Ah, alright. What did you do between half past seven and twenty past ten?;event12;;;;;;
+turn51;57;Marike;"I have checked social media the Red Sun
+ Kong Congratulations from my colleagues and friends about my new book.";event12;1;3;1;1;0.0;0.0
+turn52;58;AGENT;When did you check social media, and where were you?;event12;;;;;;
+turn53;59;Marike;I started checking it at 21:30;event12;0;1;0;0;1.0;1.0
+turn54;60;AGENT;Where were you and how long did it take you to check social media?;event12;;;;;;
+turn55;61;Marike;and I was in my bed.;event12;0;0;0;0;0;0

@@ -1,0 +1,986 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "woke up",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "woke up"
+    ],
+    "description": "woke up",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What time did your day start, and what was the first thing you did?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Where did you wake up, and how long did it take?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Where did you wake up, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "My day started at 10:00 AM today. woke up today."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "I woke up in my bed in the"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "And it took me minutes to proper"
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "wake up",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "get out of bed",
+      "wake up"
+    ],
+    "description": "get out of bed",
+    "agent_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Okay! What did you do after woke up?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "What time did you wake up, and how long did it take to get out of bed?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "How long did it take you to wake up, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "get out of bed."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "woke up at 10 a.m. and it It took me 30"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "to fully wake up."
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "health",
+    "event_label": "take medicine",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "take a medicine"
+    ],
+    "description": "take a medicine",
+    "agent_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "Nice. What time did you start getting out of bed, and how long did it take?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Ah, alright. How long did the shot take, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 20,
+        "utterance": "I had a shot. at 10:00. 30 a.m."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "It wasn't a shot. It was a shower. I was alone and it 30 minutes."
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "household",
+    "event_label": "get out of bed",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "get out of bed"
+    ],
+    "description": "get out of bed",
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "What time did you wake up, and how long did it take to get out of bed?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Nice. What time did you start getting out of bed, and how long did it take?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "What time did you start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "woke up at 10 a.m. and it It took me 30"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "I had a shot. at 10:00. 30 a.m."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "And that shower took me approximately 30 minutes on the clock."
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "personal_care",
+    "event_label": "shower",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "shower"
+    ],
+    "description": "took 30 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 21,
+        "utterance": "What time did you start, and how long did it take?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Sounds good. What time did the shower start, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "And that shower took me approximately 30 minutes on the clock."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "The shower started at 10. 30\n and I I was alone in the shower. Although I wish I wasn't."
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "social",
+    "event_label": "social",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "breakfast"
+    ],
+    "description": "meeting friends for fun",
+    "agent_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Alright, thanks! What time did your breakfast start, and who were you with?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Cool. When did your social activity start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "was with my boyfriend, Lucas."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "at 10:30 an hour I was with my boyfriend, Luca."
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "Lucas"
+    ],
+    "with_whom": [
+      "my boyfriend"
+    ]
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "breakfast"
+    ],
+    "description": "had breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "Oh nice. What did you do after shower?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "What time did your breakfast start, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 28,
+        "utterance": "I had breakfast for an hour."
+      },
+      {
+        "turn_id": 30,
+        "utterance": "my breakfast started at 11 and I"
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "Lucas"
+    ],
+    "with_whom": [
+      "my boyfriend"
+    ]
+  },
+  "event8": {
+    "event_type": "work",
+    "event_label": "lecture",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "lecture"
+    ],
+    "description": "had a lecture",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Okay! What did you do after breakfast?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "What time did your lecture start, and how long did it take?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "How long did it take to get to your lecture, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "After breakfast I cycled to university where I I had my lecture. your class."
+      },
+      {
+        "turn_id": 40,
+        "utterance": "My lecture started at 11:00."
+      },
+      {
+        "turn_id": 42,
+        "utterance": "And it took nine 20 minutes."
+      }
+    ],
+    "where": [
+      "university",
+      "I live in Amsterdam in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "leisure",
+    "event_label": "eating",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "breakfast"
+    ],
+    "description": "had breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "Oh nice. What did you do after shower?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Alright, thanks! What time did your breakfast start, and who were you with?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "What time did your breakfast start, and who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 28,
+        "utterance": "I had breakfast for an hour."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "was with my boyfriend, Lucas."
+      },
+      {
+        "turn_id": 34,
+        "utterance": "My breakfast started"
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "leisure",
+    "event_label": "get coffee",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "get coffee",
+    "agent_turn": [
+      {
+        "turn_id": 43,
+        "utterance": "Nice. What did you do in the afternoon?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Where did you get coffee, and how long did it take?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Where did you get coffee, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "thing I did in the afternoon was us to get coffee"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "with my former boss. Afterwards, I"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "did some grocery shopping and I went and saw a movie."
+      }
+    ],
+    "where": [],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "social",
+    "event_label": "meeting with former boss",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "meeting"
+    ],
+    "description": "meeting with former boss",
+    "agent_turn": [
+      {
+        "turn_id": 45,
+        "utterance": "Where did you get coffee, and how long did it take?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Ah, alright. When did it start, and where were you during the meeting with your former boss?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "What time did the meeting start, and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 46,
+        "utterance": "with my former boss. Afterwards, I"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "The meeting with my boss started 30\n and we were at the university campus. cafeteria."
+      },
+      {
+        "turn_id": 52,
+        "utterance": "The meeting started at 1:00 30 and 30 minutes. So until"
+      }
+    ],
+    "where": [
+      "university campus cafeteria",
+      "I live in Amsterdam in the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "former boss",
+      "boss"
+    ]
+  },
+  "event12": {
+    "event_type": "shopping",
+    "event_label": "grocery shopping",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "groceries"
+    ],
+    "description": "did some grocery shopping",
+    "agent_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "Where did you get coffee, and how long did it take?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "Sounds good. What time did grocery shopping start and how long did it take?"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "What time did grocery shopping start and how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "did some grocery shopping and I went and saw a movie."
+      },
+      {
+        "turn_id": 54,
+        "utterance": "p.m."
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Groceries, shopping, started at 2:00. PM And it took hour because I had so many groceries"
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event13": {
+    "event_type": "leisure",
+    "event_label": "see a movie",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "a movie",
+      "movie"
+    ],
+    "description": "I went and saw a movie",
+    "agent_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "Where did you get coffee, and how long did it take?"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "Oh nice. When did it start, and how long did it take to see the movie?"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "How long did it take to see the movie, and who did you go with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "did some grocery shopping and I went and saw a movie."
+      },
+      {
+        "turn_id": 58,
+        "utterance": "The movie started at 3 p.m. and"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "lasted 125 minutes."
+      }
+    ],
+    "where": [
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 125,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event14": {
+    "event_type": "leisure",
+    "event_label": "wait",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "wait"
+    ],
+    "description": "wait",
+    "agent_turn": [
+      {
+        "turn_id": 61,
+        "utterance": "Alright, thanks! What did you do between two and three?"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "When did you start waiting, and where were you?"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "When did it start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 62,
+        "utterance": "I actually just waited"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "for the movie to start.\n I was was talking with my mom on the phone for the Entirely of that"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "The call started at 3:00 p.m. and I was at the university. campus"
+      }
+    ],
+    "where": [],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "communication",
+    "event_label": "call",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "talking"
+    ],
+    "description": "talking on the phone",
+    "agent_turn": [
+      {
+        "turn_id": 63,
+        "utterance": "When did you start waiting, and where were you?"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "Cool. What time did the movie start, and where were you?"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "What time did the movie start, and where were you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 64,
+        "utterance": "for the movie to start.\n I was was talking with my mom on the phone for the Entirely of that"
+      },
+      {
+        "turn_id": 68,
+        "utterance": "As I've told you before, the movie started at 4 p.m. and"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "festival of all."
+      }
+    ],
+    "where": [],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "mom"
+    ]
+  },
+  "event16": {
+    "event_type": "leisure",
+    "event_label": "festival",
+    "who": [
+      "Alex"
+    ],
+    "what": [
+      "festival"
+    ],
+    "description": "festival",
+    "agent_turn": [
+      {
+        "turn_id": 69,
+        "utterance": "What time did the movie start, and where were you?"
+      },
+      {
+        "turn_id": 71,
+        "utterance": "Okay! When did the festival start, and where were we?"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "When did the festival start, and where were we?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 70,
+        "utterance": "festival of all."
+      },
+      {
+        "turn_id": 72,
+        "utterance": "the festival actually"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "started last week but the I wanted to see was"
+      }
+    ],
+    "where": [],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event17": {
+    "event_type": "travel",
+    "event_label": "travel",
+    "who": [
+      "Alex"
+    ],
+    "what": [],
+    "description": "went somewhere",
+    "agent_turn": [
+      {
+        "turn_id": 75,
+        "utterance": "Nice. What did you do between twelve and one?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 76,
+        "utterance": "And I was in Rotterdam for it."
+      }
+    ],
+    "where": [
+      "Rotterdam",
+      "Europe",
+      "I live in Amsterdam in the Netherlands"
+    ],
+    "when": [
+      "17:00",
+      "5 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "alex",
+      "name": "Alex",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Alex"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Alex"
+        }
+      ]
+    },
+    {
+      "entity_id": "boss",
+      "name": "boss",
+      "type": "group",
+      "description": "Alex's current superior",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "boss"
+        }
+      ]
+    },
+    {
+      "entity_id": "former_boss",
+      "name": "former boss",
+      "type": "group",
+      "description": "Alex's previous superior",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "former boss"
+        }
+      ]
+    },
+    {
+      "entity_id": "mom",
+      "name": "mom",
+      "type": "animal",
+      "description": "Alex's mother",
+      "mentions": [
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "mom"
+        }
+      ]
+    },
+    {
+      "entity_id": "boyfriend",
+      "name": "boyfriend",
+      "type": "person",
+      "description": "Alex's boyfriend",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "my boyfriend"
+        },
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "my boyfriend"
+        }
+      ]
+    }
+  ]
+}

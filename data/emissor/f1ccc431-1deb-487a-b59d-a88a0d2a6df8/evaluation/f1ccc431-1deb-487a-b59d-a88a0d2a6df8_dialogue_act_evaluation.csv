@@ -1,0 +1,67 @@
+Scenario;Turn;Speaker;Response;dialogue_act;da_confidence;da_score
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;f72bf3cc-d621-43c1-8dc2-531c63a006fb;LEOLANI;How are you doing? Do you want to talk to me?;open_question_factual;0.24086540937423706;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;925c7323-cb52-4dce-81f7-7eacbfcd40f0;SPEAKER;yes;pos_answer;0.512624979019165;4
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;b8be6e0f-1f2d-4762-8164-8a82cd688653;LEOLANI;Hi! I'd love to hear about your day. What's your name, and should I say he, she or they?;open_question_factual;0.510302722454071;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;2225bae9-3689-58b0-974b-021092f3e5a0;SPEAKER;My name is Kofi and you can and say he.;statement;0.4769544005393982;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;3b6bc1ae-4964-4065-91a6-e5bddcb957e0;LEOLANI;Nice to meet you, Kofi! And which town and country do you live in?;open_question_factual;0.3558025062084198;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;162bbee6-58de-5d7b-bff1-c0f8d132e3c5;SPEAKER;I live in the Hague.;statement;0.8140047788619995;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;1140d0b9-aeb0-474e-ae3c-9aa516bbd8be;LEOLANI;What time did your day start, and what was the first thing you did?;open_question_factual;0.7989346981048584;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;41f3de4c-6178-5e85-a9b7-068ca6cf24e4;SPEAKER;Well my day started very;statement;0.8790594935417175;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;5b95aa05-1fee-47ca-b153-700430f211cf;LEOLANI;What did you do in the morning?;open_question_factual;0.8517197966575623;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;907e8742-ab26-573a-bbb2-fbb861b48c64;SPEAKER;I first went to the kitchen to have;statement;0.7632399201393127;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;9220dbd5-85e5-4301-87a2-7c9fc683c143;LEOLANI;What time did breakfast start, and where were you?;open_question_factual;0.7876277565956116;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;51573b29-314a-5419-9a53-2b3f0b2756e9;SPEAKER;And then I had a breakfast.;statement;0.9657405614852905;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;7aafa3fb-c1d9-47cd-83c8-cede9d9e09a3;LEOLANI;Oh, a photo! Let's talk about that first. I see a family and police officers with blue face paint are smiling together at Den Haag Centraal train station near a bus. What was happening here, and when was it?;statement;0.458269864320755;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;8927603f-637a-5200-88a4-b78194593cbe;SPEAKER;Yeah, you see here, Young A boy five years old?;statement;0.7193535566329956;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;3ca70933-cfa1-57af-8fae-f54e3794f260;SPEAKER;The boy lost his mother. and I waited with the boy in the until his modder;statement;0.9646880626678467;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;fd0cf4f2-8d14-4d51-9d28-d811dd58861e;LEOLANI;When did you start playing with the boy, and how long did it take?;open_question_factual;0.4700939357280731;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;6526fd22-5b36-5e6c-b806-d6218a0a3540;SPEAKER;I wasn't playing with it. The boy came to my bus. lost his mother. He was crying.;statement;0.9223283529281616;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;02bcf119-49f7-51c2-a36b-aa20293200f5;SPEAKER;and I kept the boil until his mother arrived.;statement;0.9279120564460754;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ce8ba485-de16-471f-8e59-439271b267d6;LEOLANI;When did it start, and how long did you wait with the boy?;open_question_factual;0.5348504781723022;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;090b5ded-b299-5881-9c7a-59741f932817;SPEAKER;I started a quarter to 12. and I had to wait.;statement;0.9617719650268555;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;fa5bae40-e3e6-426a-bd64-40bbc70734d7;LEOLANI;Nice. What time did it start, and how long did meeting the young boy take?;open_question_factual;0.6029386520385742;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;03a90243-c4be-5e2d-b802-273680d73185;SPEAKER;It started at a quarter to 12 And at last it;statement;0.744614839553833;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;a15ce405-61be-4723-a09e-879c1ac466c3;LEOLANI;Ah, alright. What did you do after waiting with a young boy?;open_question_factual;0.18530499935150146;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ddcbc955-1566-5b3f-a10b-b79d67d1af10;SPEAKER;After the model arrived, I continued my shift until;statement;0.33687129616737366;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;812d52ac-d191-4670-a20d-ed20d580fbeb;LEOLANI;When did your shift start, and how long did it last?;open_question_factual;0.7998989820480347;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;64ae7ef0-8e63-585b-93ca-5581dda0c481;SPEAKER;Shift started as;statement;0.7996099591255188;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;cb16f6a2-0abc-5714-a57d-c27a5255c7aa;SPEAKER;quarter past six.;statement;0.7793377041816711;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;a2cd0a5b-095d-4bf2-8142-5e6a83e2ab1b;LEOLANI;Sounds good. What did you do between quarter past six and quarter to twelve?;open_question_factual;0.3527291715145111;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;b9f00f47-4668-55a1-9fbf-3f3834fdde20;SPEAKER;I had my first shift I had a coffee break.;statement;0.9499064683914185;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;0f3de535-7b49-53ba-b3fd-44240bfb360e;SPEAKER;with the other bus drivers and I had a cheese sandwich;statement;0.9743105173110962;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;c5da6cb3-baa4-4c01-a583-17b2a65d2337;LEOLANI;When did you have the cheese sandwich, and where were you?;open_question_factual;0.8223643898963928;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;40a78101-fb51-5c10-a292-eb0b5cdec40e;SPEAKER;I was in the canteen;statement;0.9548342823982239;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;708c23bb-f8d8-572b-9f55-57c5475c5ce8;SPEAKER;cheese sandwich at 8:30;statement;0.9736425280570984;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;c58df230-1459-4d7a-9db2-e87e64951321;LEOLANI;Oh nice. I see three people with blue face paint are smiling and chatting while holding mugs at a table in an office setting. What was happening here, and when was it?;open_question_factual;0.4568120241165161;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;40a53ad2-5c2d-5627-9d29-92bdd5fb8274;SPEAKER;This was after lunch.;statement;0.7902669906616211;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;1adedc3d-aba6-52d0-9662-bb11e574e692;SPEAKER;sitting there with Dennis, the mechanic, Priya, we were talking about talking about the incident;statement;0.9722424745559692;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;54d1131c-c6e0-457e-a35b-c57d82f73519;LEOLANI;What time did lunch start, and where were you?;open_question_factual;0.7039008736610413;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;82f6276e-1924-53ea-8085-9fad028ca15a;SPEAKER;at 12:30 I was there in the canteen I had to;statement;0.9410059452056885;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;d74991bd-e44b-53bc-a771-fb66c1badc67;SPEAKER;and Dennis was sitting with me;statement;0.9493475556373596;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;55a660ae-3cc0-4d22-b678-53202a3663be;LEOLANI;When did you start meeting Dennis, and how long did it take?;open_question_factual;0.8172329068183899;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ed5a0b66-8c5b-54ef-b0df-980f9c518058;SPEAKER;I met Dennis at 12:30;statement;0.9635462760925293;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;f5404323-bbf4-5b95-b6f9-86e3e95e66ca;SPEAKER;The lunch was 30 minutes coffee together for 10;statement;0.9684087038040161;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ad958b41-aabe-4156-b40f-33804f985e33;LEOLANI;What time did the coffee start, and where were we?;open_question_factual;0.8621581196784973;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;321c1d59-d660-591d-9318-6d107fa81e17;SPEAKER;The coffee started;statement;0.7406980395317078;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;a99b010c-75d6-581d-950c-69a2fa5cc6ed;SPEAKER;and we were in the canteen. that in the that I sent you;statement;0.9703376889228821;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;3b3d48ec-b70f-4221-a552-ae865daacd23;LEOLANI;Okay! What did you do after lunch?;open_question_factual;0.7113650441169739;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;7cb91110-5153-5dd1-9afe-97c8a1442c61;SPEAKER;After that I checked my;statement;0.794379472732544;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;9674c5c1-7b29-5d9c-aa21-c30947ca7581;SPEAKER;family whatsapp and I watched the football;statement;0.9720160365104675;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;059c0610-ab4f-469a-a138-a5fe36fffa24;LEOLANI;When did you start checking your family WhatsApp and watching football? Where were you?;open_question_factual;0.6866744756698608;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ddb0215d-764e-597c-a0d0-c6ce1f911119;SPEAKER;I was in the office and I did that at 10;statement;0.8001595735549927;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;c9d0548a-9ab4-45ef-b95f-75dc10fc81a7;LEOLANI;Nice. When did it start, and how long did watching the football last?;open_question_factual;0.6912715435028076;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;01db6235-2ed0-5bb9-a550-0fbd06a96167;SPEAKER;It lasted about;statement;0.7655940651893616;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;963c1c3d-e03b-4065-b113-2231bc8cf1c1;LEOLANI;When did watching football start, and how long did it take?;open_question_factual;0.8287639617919922;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;88ad985f-8058-52a5-ac2f-dc65f178f44c;SPEAKER;It started at 10.5. past one and I watched for 10 minutes;statement;0.9615449905395508;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;14a3ef1d-975b-4f9a-99a6-39021b47c8f1;LEOLANI;Ah, alright. What did you do between half past eight and ten?;open_question_factual;0.37104812264442444;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;bf6ff3b1-9bd4-5354-8859-abff76fdfe77;SPEAKER;my first shift;statement;0.7954397201538086;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ecc3c378-b065-4495-86d0-6dce0af0b8ba;LEOLANI;What time did your shift start, and where were you?;open_question_factual;0.8417984843254089;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;39c760c8-27b3-55d9-a2f4-e26aeeac45a4;SPEAKER;bus line 24. There were a lot of passengers.;statement;0.9287318587303162;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;3c3c979e-b46f-5a9c-be38-5c41c162f3ab;SPEAKER;The shift started to call;statement;0.7976187467575073;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;e1f3bb8e-039b-5668-8ef2-454eafd60dd5;SPEAKER;and I was in the bus. Bust number for 12 I'm the driver, you know?;statement;0.9812051057815552;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;47e2a70c-6010-412a-bc79-72a4be68444f;LEOLANI;What time did the bus start, and how long did it take?;statement;0.5772051811218262;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;3a2aece4-1246-5c34-8505-d4e831bdfa31;SPEAKER;So the bus started at;statement;0.719478964805603;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;5054a2a1-4a07-5950-a1ff-e4eb4fb915f0;SPEAKER;I ended the shift at 12:30 quarter past six until 12.;statement;0.956058919429779;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;b1964626-130c-490f-8f0f-09ba3de1725c;LEOLANI;How long was your shift, and who did you work with?;open_question_factual;0.8024812936782837;3
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;ccd72815-e1cd-5af8-9f4e-bfdcb8fb0f53;SPEAKER;Bye;closing;0.8798232674598694;0
+f1ccc431-1deb-487a-b59d-a88a0d2a6df8;e8a5f880-e457-457b-83fc-88b64c5459d2;LEOLANI;Bye;closing;0.9398913383483887;0
